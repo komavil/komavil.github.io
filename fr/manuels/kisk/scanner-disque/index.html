@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Analyser un disque — Manuel de kisk</title>
+<meta name="description" content="Branchez un disque et envoyez son contenu à kisk, sans rien écrire dessus.">
+<link rel="canonical" href="https://komavil.eu/fr/manuels/kisk/scanner-disque/">
+<link rel="alternate" hreflang="fr" href="https://komavil.eu/fr/manuels/kisk/scanner-disque/">
+<link rel="alternate" hreflang="en" href="https://komavil.eu/en/manuals/kisk/scan-drive/">
+<link rel="alternate" hreflang="x-default" href="https://komavil.eu/en/manuals/kisk/scan-drive/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="komavil">
+<meta property="og:title" content="Analyser un disque — Manuel de kisk">
+<meta property="og:description" content="Branchez un disque et envoyez son contenu à kisk, sans rien écrire dessus.">
+<meta property="og:url" content="https://komavil.eu/fr/manuels/kisk/scanner-disque/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-scanner-fr.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script>/* thème choisi avant le premier rendu : pas de flash */(function(){try{var t=localStorage.getItem('komavil-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<nav class="gn" aria-label="komavil"><div class="w">
+  <a class="brand" href="/fr/">komavil</a>
+  <a href="/fr/kabel/">kabel</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/ask/">ask</a><a href="/fr/manuels/" class="cur">Assistance</a>
+  <div class="tools">
+    <div class="th" role="radiogroup" aria-label="Thème">
+      <button data-t="auto" role="radio" title="Auto : suit le système" aria-label="Auto : suit le système"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6"/><path d="M8 2a6 6 0 0 0 0 12z" fill="currentColor"/></svg></button>
+      <button data-t="light" role="radio" title="Clair" aria-label="Clair"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></svg></button>
+      <button data-t="dark" role="radio" title="Sombre" aria-label="Sombre"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5 5.8 5.8 0 1 0 13.5 9.6z"/></svg></button>
+    </div>
+    <div class="lg" aria-label="Langue"><a data-l="fr" href="/fr/manuels/kisk/scanner-disque/" class="on" aria-current="true" hreflang="fr" lang="fr">FR</a><a data-l="en" href="/en/manuals/kisk/scan-drive/" hreflang="en" lang="en">EN</a></div>
+    <button class="menu-b" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h14M2 12h14"/></svg></button>
+  </div>
+</div></nav>
+<div class="menu-p"><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kabel/">kabel</a><a href="/fr/kisk/">kisk</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/ask/">ask</a><a href="/fr/klab/">klab</a><a href="/fr/manuels/">Assistance</a></div>
+<div id="contenu">
+<div class="hb"><p class="crumb"><a href="/fr/manuels/">Assistance</a> › <a href="/fr/manuels/kisk/">kisk</a> › Utilisation</p><h1><a href="/fr/manuels/kisk/"><img class="sg sg-h im-l" src="/assets/medias/kisk-clair.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy"><img class="sg sg-h im-d" src="/assets/medias/kisk-sombre.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy">Manuel de kisk</a></h1><form class="sbox" role="search" action="/fr/recherche/" method="get" data-live data-app="kisk"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="stroke:var(--ink2)" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="champ"><input type="search" name="q" required autocomplete="off" aria-label="Rechercher dans les manuels"><span class="ph" aria-hidden="true">Rechercher dans les manuels</span></span></label><div class="sres" role="listbox"></div></form><p class="sel">Manuels : <a href="/fr/manuels/kstore/">kstore</a> · <a href="/fr/manuels/kyslog/">kyslog</a> · <a href="/fr/manuels/kabel/">kabel</a> · <a href="/fr/manuels/kisk/" class="on">kisk</a> · <a href="/fr/manuels/kom/">kom</a> · <a href="/fr/manuels/kconnect/">kconnect</a> · <a href="/fr/manuels/kastel/">kastel</a> · <a href="/fr/manuels/kbmc/">kbmc</a> · <a href="/fr/manuels/kassette/">kassette</a> · <a href="/fr/manuels/kigrate/">kigrate</a> · <a href="/fr/manuels/kstore-vcenter/">kstore-vcenter</a> · <a href="/fr/manuels/konfora/">konfora</a> · <a href="/fr/manuels/kertivo/">kertivo</a> · <a href="/fr/manuels/kartovia/">kartovia</a> · <a href="/fr/manuels/kompendo/">kompendo</a> · <a href="/fr/manuels/ksignet/">ksignet</a> · <a href="/fr/manuels/kliche/">kliche</a> · <a href="/fr/manuels/kuvago/">kuvago</a> · <a href="/fr/manuels/ask/">ask</a> · <a href="/fr/manuels/klab/">klab</a> &nbsp;—&nbsp; Version <b>Bientôt</b></p></div><div class="w man"><details class="toc" open><summary>Sommaire du manuel</summary><nav aria-label="Manuel de kisk"><a class="back" href="/fr/kisk/">kisk</a><h4>Prise en main</h4><a href="/fr/manuels/kisk/decouvrir/">Découvrir kisk</a><h4>Installation</h4><a href="/fr/manuels/kisk/installer/">Installer avec Docker Compose</a><a href="/fr/manuels/kisk/premiere-connexion/">Premier démarrage</a><h4>Utilisation</h4><a href="/fr/manuels/kisk/scanner-disque/" class="cur" aria-current="page">Analyser un disque</a><a href="/fr/manuels/kisk/nas-partages/">Inventorier un NAS et ses partages</a><a href="/fr/manuels/kisk/fiche-disque/">Organiser les disques</a><a href="/fr/manuels/kisk/rechercher/">Rechercher un fichier</a><a href="/fr/manuels/kisk/etiquettes/">Imprimer des étiquettes</a><h4>Administration</h4><a href="/fr/manuels/kisk/acces/">Configurer l&#x27;accès</a><a href="/fr/manuels/kisk/mettre-a-jour/">Mettre à jour kisk</a><h4>Interface et réseau</h4><a href="/fr/manuels/kisk/ports/">Ports et flux réseau</a><a href="/fr/manuels/kisk/theme-a-propos/">Thème clair ou sombre, et À propos</a><h4>Aide</h4><a href="/fr/manuels/kisk/depannage/">Dépannage et questions fréquentes</a><h4>Prérequis et base de connaissances</h4><a href="/fr/kisk/prerequis/">Prérequis</a><a href="/fr/kisk/kb/">Base de connaissances</a></nav></details><article class="art"><p class="kick">Utilisation</p><h1>Analyser un disque</h1><p class="lede">Branchez un disque et envoyez son contenu à kisk, sans rien écrire dessus.</p><nav class="inart" aria-label="Dans cet article"><b>Dans cet article</b><a href="#avant-de-commencer">Avant de commencer</a><a href="#sous-linux">Sous Linux</a><a href="#sous-windows">Sous Windows</a><a href="#verifier">Vérifier</a><a href="#ce-que-fait-le-scanner">Ce que fait le scanner</a></nav><h2 id="avant-de-commencer">Avant de commencer</h2>
+<ul><li>Le disque branché sur un PC Linux ou Windows.</li><li>L'URL de kisk et le jeton du scanner (<code>KISK_TOKEN</code>).</li><li>Linux : Python 3.9 ou plus. Windows : PowerShell 5.1 ou plus.</li></ul>
+<p>Le scanner se télécharge depuis la page <strong>Scanner un disque</strong> de votre kisk. Saisissez-y le jeton dans <strong>Jeton d'ingestion</strong> : les commandes affichées le reprennent, prêtes à copier. Le jeton reste dans la page et n'est pas enregistré.</p>
+<figure><img src="/assets/medias/kisk-scanner-fr.png" alt="Page « Scanner un disque » : serveur, jeton et commandes Linux et Windows" loading="lazy"><figcaption>Page « Scanner un disque » : serveur, jeton et commandes Linux et Windows</figcaption></figure>
+<h2 id="sous-linux">Sous Linux</h2>
+<ol><li>Téléchargez le scanner :</li></ol>
+<pre><code>curl -fsSO &lt;KISK_URL&gt;/api/v1/scanner/kisk-scan.py</code></pre>
+<ol start="2" style="counter-reset:s 1"><li>Listez les disques détectés, sans rien envoyer :</li></ol>
+<pre><code>python3 kisk-scan.py --list</code></pre>
+<ol start="3" style="counter-reset:s 2"><li>Analysez et envoyez tous les disques branchés :</li></ol>
+<pre><code>python3 kisk-scan.py --server &lt;KISK_URL&gt; --token &lt;JETON&gt;</code></pre>
+<h2 id="sous-windows">Sous Windows</h2>
+<ol><li>Téléchargez <code>kisk-scan.ps1</code> depuis la page <strong>Scanner un disque</strong>.</li><li>Lancez-le dans PowerShell :</li></ol>
+<pre><code>powershell -ExecutionPolicy Bypass -File kisk-scan.ps1 -Server &lt;KISK_URL&gt; -Token &lt;JETON&gt;</code></pre>
+<h2 id="verifier">Vérifier</h2>
+<p>Le disque apparaît dans <strong>Disques</strong> avec son code <code>KD-…</code>, sa capacité et la date de sa dernière analyse.</p>
+<figure><img src="/assets/medias/kisk-disques-fr.png" alt="Liste des disques après analyse" loading="lazy"><figcaption>Liste des disques après analyse</figcaption></figure>
+<h2 id="ce-que-fait-le-scanner">Ce que fait le scanner</h2>
+<ul><li>Linux : monte la partition en lecture seule avec <code>udisksctl … -o ro</code> si besoin, puis la démonte.</li><li>Windows : analyse les volumes qui ont une lettre de lecteur.</li><li>Une nouvelle analyse remplace l'index du disque ; l'historique des analyses est conservé.</li></ul>
+<div class="note"><b>Remarque</b>Un disque sans numéro de série ni UUID de système de fichiers est refusé : kisk ne peut pas l'identifier.</div>
+<div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/kisk/fiche-disque/">Organiser les disques</a><a href="/fr/manuels/kisk/depannage/">Dépannage et questions fréquentes</a></div><div class="pn"><a href="/fr/manuels/kisk/premiere-connexion/"><span>Précédent</span>Premier démarrage</a><a href="/fr/manuels/kisk/nas-partages/" style="text-align:right"><span>Suivant</span>Inventorier un NAS et ses partages</a></div></article></div>
+</div>
+<footer><div class="w">
+  <p class="note-f">Toutes les applis présentées sont des logiciels libres sous licence AGPL-3.0-or-later. Les mesures citées proviennent de la documentation publiée avec chaque projet.</p>
+  <div class="cols">
+    <div><h5>Télécharger</h5><a data-kr="kabel" href="https://github.com/komavil/kabel/releases/tag/v0.0.1-alpha">kabel <span data-kv="kabel">0.0.1-alpha</span></a><a data-kr="kom" href="https://github.com/komavil/kom/releases/tag/v0.0.1-alpha">kom <span data-kv="kom">0.0.1-alpha</span></a><a data-kr="kconnect" href="https://github.com/komavil/kconnect/releases/tag/v0.0.1-alpha">kconnect <span data-kv="kconnect">0.0.1-alpha</span></a><a data-kr="ask" href="https://github.com/komavil/ask/releases/tag/v0.0.1-alpha">ask <span data-kv="ask">0.0.1-alpha</span></a></div>
+    <div><h5>Bientôt</h5><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kisk/">kisk</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/klab/">klab</a></div>
+    <div><h5>komavil</h5><a href="/fr/a-propos/">À propos</a><a href="/fr/ports/">Ports</a><a href="/fr/licences/">Licences et confidentialité</a><a href="/fr/recherche/">Recherche</a><a href="mailto:info@komavil.eu">Contact</a></div>
+  </div>
+  <div class="legal"><span>komavil · logiciels libres, code source sur GitHub</span><span><a href="/fr/" lang="fr">Français</a> · <a href="/en/" lang="en">English</a></span></div>
+</div></footer>
+<script type="application/json" id="k-rel">{"kabel":{"v":"0.0.1-alpha","o":"komavil"},"kom":{"v":"0.0.1-alpha","o":"komavil"},"kconnect":{"v":"0.0.1-alpha","o":"komavil"},"ask":{"v":"0.0.1-alpha","o":"komavil"}}</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

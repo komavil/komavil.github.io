@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Installer kconnect — Manuel de kconnect</title>
+<meta name="description" content="Installez kconnect sous Linux, sur un Raspberry Pi 4 ou sous Windows, puis vérifiez les fichiers téléchargés.">
+<link rel="canonical" href="https://komavil.eu/fr/manuels/kconnect/installer/">
+<link rel="alternate" hreflang="fr" href="https://komavil.eu/fr/manuels/kconnect/installer/">
+<link rel="alternate" hreflang="en" href="https://komavil.eu/en/manuals/kconnect/install/">
+<link rel="alternate" hreflang="x-default" href="https://komavil.eu/en/manuals/kconnect/install/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="komavil">
+<meta property="og:title" content="Installer kconnect — Manuel de kconnect">
+<meta property="og:description" content="Installez kconnect sous Linux, sur un Raspberry Pi 4 ou sous Windows, puis vérifiez les fichiers téléchargés.">
+<meta property="og:url" content="https://komavil.eu/fr/manuels/kconnect/installer/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script>/* thème choisi avant le premier rendu : pas de flash */(function(){try{var t=localStorage.getItem('komavil-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<nav class="gn" aria-label="komavil"><div class="w">
+  <a class="brand" href="/fr/">komavil</a>
+  <a href="/fr/kabel/">kabel</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/ask/">ask</a><a href="/fr/manuels/" class="cur">Assistance</a>
+  <div class="tools">
+    <div class="th" role="radiogroup" aria-label="Thème">
+      <button data-t="auto" role="radio" title="Auto : suit le système" aria-label="Auto : suit le système"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6"/><path d="M8 2a6 6 0 0 0 0 12z" fill="currentColor"/></svg></button>
+      <button data-t="light" role="radio" title="Clair" aria-label="Clair"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></svg></button>
+      <button data-t="dark" role="radio" title="Sombre" aria-label="Sombre"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5 5.8 5.8 0 1 0 13.5 9.6z"/></svg></button>
+    </div>
+    <div class="lg" aria-label="Langue"><a data-l="fr" href="/fr/manuels/kconnect/installer/" class="on" aria-current="true" hreflang="fr" lang="fr">FR</a><a data-l="en" href="/en/manuals/kconnect/install/" hreflang="en" lang="en">EN</a></div>
+    <button class="menu-b" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h14M2 12h14"/></svg></button>
+  </div>
+</div></nav>
+<div class="menu-p"><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kabel/">kabel</a><a href="/fr/kisk/">kisk</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/ask/">ask</a><a href="/fr/klab/">klab</a><a href="/fr/manuels/">Assistance</a></div>
+<div id="contenu">
+<div class="hb"><p class="crumb"><a href="/fr/manuels/">Assistance</a> › <a href="/fr/manuels/kconnect/">kconnect</a> › Installation</p><h1><a href="/fr/manuels/kconnect/"><img class="sg sg-h im-l" src="/assets/medias/kconnect-clair.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy"><img class="sg sg-h im-d" src="/assets/medias/kconnect-sombre.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy">Manuel de kconnect</a></h1><form class="sbox" role="search" action="/fr/recherche/" method="get" data-live data-app="kconnect"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="stroke:var(--ink2)" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="champ"><input type="search" name="q" required autocomplete="off" aria-label="Rechercher dans les manuels"><span class="ph" aria-hidden="true">Rechercher dans les manuels</span></span></label><div class="sres" role="listbox"></div></form><p class="sel">Manuels : <a href="/fr/manuels/kstore/">kstore</a> · <a href="/fr/manuels/kyslog/">kyslog</a> · <a href="/fr/manuels/kabel/">kabel</a> · <a href="/fr/manuels/kisk/">kisk</a> · <a href="/fr/manuels/kom/">kom</a> · <a href="/fr/manuels/kconnect/" class="on">kconnect</a> · <a href="/fr/manuels/kastel/">kastel</a> · <a href="/fr/manuels/kbmc/">kbmc</a> · <a href="/fr/manuels/kassette/">kassette</a> · <a href="/fr/manuels/kigrate/">kigrate</a> · <a href="/fr/manuels/kstore-vcenter/">kstore-vcenter</a> · <a href="/fr/manuels/konfora/">konfora</a> · <a href="/fr/manuels/kertivo/">kertivo</a> · <a href="/fr/manuels/kartovia/">kartovia</a> · <a href="/fr/manuels/kompendo/">kompendo</a> · <a href="/fr/manuels/ksignet/">ksignet</a> · <a href="/fr/manuels/kliche/">kliche</a> · <a href="/fr/manuels/kuvago/">kuvago</a> · <a href="/fr/manuels/ask/">ask</a> · <a href="/fr/manuels/klab/">klab</a> &nbsp;—&nbsp; Version <b><span data-kv="kconnect">0.0.1-alpha</span></b></p></div><div class="w man"><details class="toc" open><summary>Sommaire du manuel</summary><nav aria-label="Manuel de kconnect"><a class="back" href="/fr/kconnect/">kconnect</a><h4>Prise en main</h4><a href="/fr/manuels/kconnect/decouvrir/">Découvrir kconnect</a><h4>Installation</h4><a href="/fr/manuels/kconnect/installer/" class="cur" aria-current="page">Installer kconnect</a><a href="/fr/manuels/kconnect/premier-lancement/">Premier lancement et coffre</a><h4>Connexions</h4><a href="/fr/manuels/kconnect/connexions/">Organiser les connexions</a><a href="/fr/manuels/kconnect/ssh/">Se connecter en SSH ou Telnet</a><a href="/fr/manuels/kconnect/cles-ssh/">Gérer les clés SSH</a><a href="/fr/manuels/kconnect/identifiants/">Partager des identifiants</a><h4>Fichiers et bureau à distance</h4><a href="/fr/manuels/kconnect/fichiers/">Transférer des fichiers</a><a href="/fr/manuels/kconnect/rdp/">Ouvrir un bureau à distance</a><a href="/fr/manuels/kconnect/web/">Ouvrir une page web</a><a href="/fr/manuels/kconnect/pangolin/">Joindre des ressources privées avec Pangolin</a><h4>Données et réglages</h4><a href="/fr/manuels/kconnect/importer/">Importer PuTTY et FileZilla</a><a href="/fr/manuels/kconnect/portable/">Utiliser le mode portable</a><a href="/fr/manuels/kconnect/langue-theme/">Langue et thème</a><a href="/fr/manuels/kconnect/mises-a-jour/">Mettre à jour et désinstaller</a><h4>Référence</h4><a href="/fr/manuels/kconnect/ports/">Ports et flux réseau</a><a href="/fr/manuels/kconnect/a-propos/">À propos</a><h4>Aide</h4><a href="/fr/manuels/kconnect/depannage/">Dépannage</a><a href="/fr/manuels/kconnect/faq/">Questions fréquentes</a><h4>Prérequis et base de connaissances</h4><a href="/fr/kconnect/prerequis/">Prérequis</a><a href="/fr/kconnect/kb/">Base de connaissances</a></nav></details><article class="art"><p class="kick">Installation</p><h1>Installer kconnect</h1><p class="lede">Installez kconnect sous Linux, sur un Raspberry Pi 4 ou sous Windows, puis vérifiez les fichiers téléchargés.</p><nav class="inart" aria-label="Dans cet article"><b>Dans cet article</b><a href="#avant-de-commencer">Avant de commencer</a><a href="#debian-et-ubuntu-paquet-deb">Debian et Ubuntu : paquet .deb</a><a href="#raspberry-pi-4">Raspberry Pi 4</a><a href="#windows-installateur">Windows : installateur</a><a href="#windows-installation-silencieuse">Windows : installation silencieuse</a><a href="#windows-version-portable">Windows : version portable</a><a href="#verifier-les-fichiers-telecharges">Vérifier les fichiers téléchargés</a><a href="#verifier">Vérifier</a></nav><p>Téléchargez les fichiers depuis la <a href="https://github.com/komavil/kconnect/releases/latest">dernière version publiée</a>.</p>
+<h2 id="avant-de-commencer">Avant de commencer</h2>
+<ul><li>Linux : Debian 12 ou plus, Ubuntu 24.04 ou plus, ou Raspberry Pi OS 64 bits. Pour l'onglet Web, la bibliothèque WebKitGTK 4.1.</li><li>Windows : Windows 10, 11 ou Windows Server, x64 (testé sur Windows Server 2025). L'onglet Web a besoin du moteur WebView2, préinstallé sur Windows 11 et Windows Server 2025 ; ailleurs, installez le runtime Evergreen de Microsoft.</li><li>Aucun droit administrateur pour l'installateur Windows. Le paquet <code>.deb</code> s'installe avec <code>sudo</code>.</li></ul>
+<h2 id="debian-et-ubuntu-paquet-deb">Debian et Ubuntu : paquet .deb</h2>
+<ol><li>Téléchargez <code>kconnect_0.0.1-alpha_amd64.deb</code>.</li><li>Installez-le :<p><code>`</code></p><p>sudo apt install ./kconnect_0.0.1-alpha_amd64.deb</p><p><code>`</code></p></li><li>Ouvrez kconnect depuis le menu des applications, ou tapez <code>kconnect</code>.</li></ol>
+<p>Le paquet recommande <code>libwebkit2gtk-4.1-0</code>, nécessaire à l'onglet Web. Sans elle, kconnect démarre et l'onglet Web affiche la commande d'installation :</p>
+<pre><code>sudo apt install libwebkit2gtk-4.1-0</code></pre>
+<h2 id="raspberry-pi-4">Raspberry Pi 4</h2>
+<p>Installez de la même façon <code>kconnect_0.0.1-alpha_arm64.deb</code>. Debian 13 ou Raspberry Pi OS 64 bits est requis.</p>
+<h2 id="windows-installateur">Windows : installateur</h2>
+<ol><li>Téléchargez <code>kconnect-0.0.1-alpha-windows-x64-setup.exe</code>.</li><li>Double-cliquez le fichier, puis confirmez l'installation pour l'utilisateur courant.</li><li>Ouvrez kconnect depuis le menu Démarrer.</li></ol>
+<p>kconnect s'installe dans <code>%LOCALAPPDATA%\Programs\kconnect</code>, sans droits administrateur, avec un raccourci dans le menu Démarrer.</p>
+<div class="note w"><b>Important</b>Les exécutables Windows ne sont pas signés. Au premier lancement, SmartScreen peut afficher un avertissement : cliquez sur <strong>Informations complémentaires</strong>, puis <strong>Exécuter quand même</strong>.</div>
+<h2 id="windows-installation-silencieuse">Windows : installation silencieuse</h2>
+<div class="tw"><table><thead><tr><th>Action</th><th>Commande</th></tr></thead><tbody><tr><td>Installer sans question</td><td><code>kconnect-0.0.1-alpha-windows-x64-setup.exe /S</code></td></tr><tr><td>Désinstaller sans question</td><td><code>&quot;%LOCALAPPDATA%\Programs\kconnect\kconnect-uninstall.exe&quot; /uninstall /S</code></td></tr></tbody></table></div>
+<p>La commande exacte de désinstallation silencieuse est aussi enregistrée dans Windows (valeur <code>QuietUninstallString</code> de l'entrée kconnect, sous <code>HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall</code>).</p>
+<h2 id="windows-version-portable">Windows : version portable</h2>
+<ol><li>Téléchargez <code>kconnect-0.0.1-alpha-windows-x64-portable.zip</code>.</li><li>Décompressez l'archive où vous voulez, par exemple sur une clé USB.</li><li>Lancez <code>kconnect.exe</code>.</li></ol>
+<p>Le zip contient déjà le dossier <code>kconnect-data</code> : tout est enregistré à côté du programme.</p>
+<h2 id="verifier-les-fichiers-telecharges">Vérifier les fichiers téléchargés</h2>
+<p>Placez <code>SHA256SUMS</code> à côté des fichiers téléchargés.</p>
+<div class="tw"><table><thead><tr><th>Système</th><th>Commande</th><th>Résultat attendu</th></tr></thead><tbody><tr><td>Linux</td><td><code>sha256sum -c SHA256SUMS --ignore-missing</code></td><td><code>OK</code> après chaque fichier</td></tr><tr><td>Windows (PowerShell)</td><td><code>Get-FileHash -Algorithm SHA256 &lt;fichier&gt;</code></td><td>la même valeur que dans <code>SHA256SUMS</code></td></tr></tbody></table></div>
+<h2 id="verifier">Vérifier</h2>
+<p><strong>À propos</strong> affiche le numéro de version installé.</p>
+<div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/kconnect/premier-lancement/">Premier lancement et coffre</a><a href="/fr/manuels/kconnect/portable/">Utiliser le mode portable</a><a href="/fr/manuels/kconnect/mises-a-jour/">Mettre à jour et désinstaller</a></div><div class="pn"><a href="/fr/manuels/kconnect/decouvrir/"><span>Précédent</span>Découvrir kconnect</a><a href="/fr/manuels/kconnect/premier-lancement/" style="text-align:right"><span>Suivant</span>Premier lancement et coffre</a></div></article></div>
+</div>
+<footer><div class="w">
+  <p class="note-f">Toutes les applis présentées sont des logiciels libres sous licence AGPL-3.0-or-later. Les mesures citées proviennent de la documentation publiée avec chaque projet.</p>
+  <div class="cols">
+    <div><h5>Télécharger</h5><a data-kr="kabel" href="https://github.com/komavil/kabel/releases/tag/v0.0.1-alpha">kabel <span data-kv="kabel">0.0.1-alpha</span></a><a data-kr="kom" href="https://github.com/komavil/kom/releases/tag/v0.0.1-alpha">kom <span data-kv="kom">0.0.1-alpha</span></a><a data-kr="kconnect" href="https://github.com/komavil/kconnect/releases/tag/v0.0.1-alpha">kconnect <span data-kv="kconnect">0.0.1-alpha</span></a><a data-kr="ask" href="https://github.com/komavil/ask/releases/tag/v0.0.1-alpha">ask <span data-kv="ask">0.0.1-alpha</span></a></div>
+    <div><h5>Bientôt</h5><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kisk/">kisk</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/klab/">klab</a></div>
+    <div><h5>komavil</h5><a href="/fr/a-propos/">À propos</a><a href="/fr/ports/">Ports</a><a href="/fr/licences/">Licences et confidentialité</a><a href="/fr/recherche/">Recherche</a><a href="mailto:info@komavil.eu">Contact</a></div>
+  </div>
+  <div class="legal"><span>komavil · logiciels libres, code source sur GitHub</span><span><a href="/fr/" lang="fr">Français</a> · <a href="/en/" lang="en">English</a></span></div>
+</div></footer>
+<script type="application/json" id="k-rel">{"kabel":{"v":"0.0.1-alpha","o":"komavil"},"kom":{"v":"0.0.1-alpha","o":"komavil"},"kconnect":{"v":"0.0.1-alpha","o":"komavil"},"ask":{"v":"0.0.1-alpha","o":"komavil"}}</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

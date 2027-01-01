@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Présenter un volume en iSCSI ou NVMe over TCP — Manuel de kstore</title>
+<meta name="description" content="Donnez un disque bloc à un hyperviseur ou à un serveur.">
+<link rel="canonical" href="https://komavil.eu/fr/manuels/kstore/iscsi-nvme/">
+<link rel="alternate" hreflang="fr" href="https://komavil.eu/fr/manuels/kstore/iscsi-nvme/">
+<link rel="alternate" hreflang="en" href="https://komavil.eu/en/manuals/kstore/iscsi-nvme/">
+<link rel="alternate" hreflang="x-default" href="https://komavil.eu/en/manuals/kstore/iscsi-nvme/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="komavil">
+<meta property="og:title" content="Présenter un volume en iSCSI ou NVMe over TCP — Manuel de kstore">
+<meta property="og:description" content="Donnez un disque bloc à un hyperviseur ou à un serveur.">
+<meta property="og:url" content="https://komavil.eu/fr/manuels/kstore/iscsi-nvme/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-cible-fr.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script>/* thème choisi avant le premier rendu : pas de flash */(function(){try{var t=localStorage.getItem('komavil-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<nav class="gn" aria-label="komavil"><div class="w">
+  <a class="brand" href="/fr/">komavil</a>
+  <a href="/fr/kabel/">kabel</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/ask/">ask</a><a href="/fr/manuels/" class="cur">Assistance</a>
+  <div class="tools">
+    <div class="th" role="radiogroup" aria-label="Thème">
+      <button data-t="auto" role="radio" title="Auto : suit le système" aria-label="Auto : suit le système"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6"/><path d="M8 2a6 6 0 0 0 0 12z" fill="currentColor"/></svg></button>
+      <button data-t="light" role="radio" title="Clair" aria-label="Clair"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></svg></button>
+      <button data-t="dark" role="radio" title="Sombre" aria-label="Sombre"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5 5.8 5.8 0 1 0 13.5 9.6z"/></svg></button>
+    </div>
+    <div class="lg" aria-label="Langue"><a data-l="fr" href="/fr/manuels/kstore/iscsi-nvme/" class="on" aria-current="true" hreflang="fr" lang="fr">FR</a><a data-l="en" href="/en/manuals/kstore/iscsi-nvme/" hreflang="en" lang="en">EN</a></div>
+    <button class="menu-b" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h14M2 12h14"/></svg></button>
+  </div>
+</div></nav>
+<div class="menu-p"><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kabel/">kabel</a><a href="/fr/kisk/">kisk</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/ask/">ask</a><a href="/fr/klab/">klab</a><a href="/fr/manuels/">Assistance</a></div>
+<div id="contenu">
+<div class="hb"><p class="crumb"><a href="/fr/manuels/">Assistance</a> › <a href="/fr/manuels/kstore/">kstore</a> › Partages</p><h1><a href="/fr/manuels/kstore/"><img class="sg sg-h im-l" src="/assets/medias/kstore-clair.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy"><img class="sg sg-h im-d" src="/assets/medias/kstore-sombre.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy">Manuel de kstore</a></h1><form class="sbox" role="search" action="/fr/recherche/" method="get" data-live data-app="kstore"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="stroke:var(--ink2)" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="champ"><input type="search" name="q" required autocomplete="off" aria-label="Rechercher dans les manuels"><span class="ph" aria-hidden="true">Rechercher dans les manuels</span></span></label><div class="sres" role="listbox"></div></form><p class="sel">Manuels : <a href="/fr/manuels/kstore/" class="on">kstore</a> · <a href="/fr/manuels/kyslog/">kyslog</a> · <a href="/fr/manuels/kabel/">kabel</a> · <a href="/fr/manuels/kisk/">kisk</a> · <a href="/fr/manuels/kom/">kom</a> · <a href="/fr/manuels/kconnect/">kconnect</a> · <a href="/fr/manuels/kastel/">kastel</a> · <a href="/fr/manuels/kbmc/">kbmc</a> · <a href="/fr/manuels/kassette/">kassette</a> · <a href="/fr/manuels/kigrate/">kigrate</a> · <a href="/fr/manuels/kstore-vcenter/">kstore-vcenter</a> · <a href="/fr/manuels/konfora/">konfora</a> · <a href="/fr/manuels/kertivo/">kertivo</a> · <a href="/fr/manuels/kartovia/">kartovia</a> · <a href="/fr/manuels/kompendo/">kompendo</a> · <a href="/fr/manuels/ksignet/">ksignet</a> · <a href="/fr/manuels/kliche/">kliche</a> · <a href="/fr/manuels/kuvago/">kuvago</a> · <a href="/fr/manuels/ask/">ask</a> · <a href="/fr/manuels/klab/">klab</a> &nbsp;—&nbsp; Version <b>Bientôt</b></p></div><div class="w man"><details class="toc" open><summary>Sommaire du manuel</summary><nav aria-label="Manuel de kstore"><a class="back" href="/fr/kstore/">kstore</a><h4>Prise en main</h4><a href="/fr/manuels/kstore/decouvrir/">Découvrir kstore</a><a href="/fr/manuels/kstore/configuration/">Configuration requise</a><h4>Installation et démarrage</h4><a href="/fr/manuels/kstore/installer-iso/">Installer depuis l&#x27;ISO</a><a href="/fr/manuels/kstore/installer-ova/">Installer la machine virtuelle OVA</a><a href="/fr/manuels/kstore/installer-usb/">Installer sur une clé USB</a><a href="/fr/manuels/kstore/premiere-connexion/">Première connexion</a><a href="/fr/manuels/kstore/se-connecter-ssh/">Console et SSH</a><h4>Stockage</h4><a href="/fr/manuels/kstore/disques/">Gérer les disques</a><a href="/fr/manuels/kstore/creer-volume/">Créer un volume</a><a href="/fr/manuels/kstore/instantanes/">Planifier des instantanés</a><h4>Partages</h4><a href="/fr/manuels/kstore/partager-nfs-smb/">Partager en NFS et SMB</a><a href="/fr/manuels/kstore/iscsi-nvme/" class="cur" aria-current="page">Présenter un volume en iSCSI ou NVMe over TCP</a><a href="/fr/manuels/kstore/replication-s3/">Stockage objet S3 et réplication hors site</a><a href="/fr/manuels/kstore/integration-vcenter/">Intégration vCenter</a><h4>Accès et sécurité</h4><a href="/fr/manuels/kstore/utilisateurs-annuaire/">Utilisateurs, Active Directory et Keycloak</a><a href="/fr/manuels/kstore/plan-reseau/">Modifications sûres et réseau</a><a href="/fr/manuels/kstore/fichier-configuration/">Fichier de configuration et kstore-config</a><h4>Haute disponibilité</h4><a href="/fr/manuels/kstore/haute-disponibilite/">Haute disponibilité</a><h4>Exploitation</h4><a href="/fr/manuels/kstore/mettre-a-jour/">Mettre à jour kstore</a><a href="/fr/manuels/kstore/systeme-immuable/">Système immuable</a><a href="/fr/manuels/kstore/journaux-alertes/">Journaux, alertes et métriques</a><a href="/fr/manuels/kstore/sauvegarde-application/">Sauvegarder et restaurer kstore</a><a href="/fr/manuels/kstore/materiel-qnap/">Matériel QNAP TS-x59 Pro</a><h4>Interface et réseau</h4><a href="/fr/manuels/kstore/ports/">Ports et flux réseau</a><a href="/fr/manuels/kstore/theme-a-propos/">Thème clair ou sombre, et À propos</a><h4>Aide</h4><a href="/fr/manuels/kstore/depannage/">Dépannage</a><a href="/fr/manuels/kstore/faq/">Questions fréquentes</a><h4>Prérequis et base de connaissances</h4><a href="/fr/kstore/prerequis/">Prérequis</a><a href="/fr/kstore/kb/">Base de connaissances</a></nav></details><article class="art"><p class="kick">Partages</p><h1>Présenter un volume en iSCSI ou NVMe over TCP</h1><p class="lede">Donnez un disque bloc à un hyperviseur ou à un serveur.</p><nav class="inart" aria-label="Dans cet article"><b>Dans cet article</b><a href="#avant-de-commencer">Avant de commencer</a><a href="#creer-une-cible-iscsi">Créer une cible iSCSI</a><a href="#creer-un-sous-systeme-nvme-over-tcp">Créer un sous-système NVMe over TCP</a><a href="#verifier">Vérifier</a><a href="#agreger-la-capacite-de-plusieurs-machines">Agréger la capacité de plusieurs machines</a></nav><h2 id="avant-de-commencer">Avant de commencer</h2>
+<ul><li>Un volume bloc.</li><li>L'identifiant de l'initiateur du client : IQN pour iSCSI, NQN pour NVMe.</li></ul>
+<h2 id="creer-une-cible-iscsi">Créer une cible iSCSI</h2>
+<ol><li>Ouvrez <strong>Partages › iSCSI / NVMe</strong>.</li><li>Cliquez sur <strong>Nouvelle cible</strong>, choisissez <strong>Cible iSCSI</strong>, puis associez-lui le volume bloc.</li></ol>
+<figure><img src="/assets/medias/kstore-dlg-cible-fr.png" alt="Assistant « Nouvelle cible », étape Type" loading="lazy"><figcaption>Assistant « Nouvelle cible », étape Type</figcaption></figure>
+<ol start="3" style="counter-reset:s 2"><li>Autorisez l'initiateur du client.</li><li>Activez, si besoin, CHAP ou CHAP mutuel.</li><li>Relisez le plan, puis appliquez-le.</li></ol>
+<h2 id="creer-un-sous-systeme-nvme-over-tcp">Créer un sous-système NVMe over TCP</h2>
+<ol><li>Dans <strong>Partages › iSCSI / NVMe</strong>, créez un sous-système NVMe.</li><li>Associez le volume bloc et autorisez l'hôte du client.</li><li>Relisez le plan, puis appliquez-le.</li></ol>
+<h2 id="verifier">Vérifier</h2>
+<p>Sur le client, lancez une découverte vers l'adresse de kstore : la cible ou le sous-système apparaît, et le disque se présente après connexion.</p>
+<figure><img src="/assets/medias/kstore-bloc-fr.png" alt="Partages › iSCSI / NVMe : une cible iSCSI avec sa LUN" loading="lazy"><figcaption>Partages › iSCSI / NVMe : une cible iSCSI avec sa LUN</figcaption></figure>
+<h2 id="agreger-la-capacite-de-plusieurs-machines">Agréger la capacité de plusieurs machines</h2>
+<p>Un nœud de tête peut regrouper ses propres disques avec des disques exportés en iSCSI par des nœuds membres, et servir le tout sur une seule adresse. Deux agrégats peuvent former une grappe actif / passif. Ce réglage se trouve dans <strong>Réseau et cluster › Agrégation</strong>.</p>
+<figure><img src="/assets/medias/kstore-agregation-fr.png" alt="Réseau et cluster › Agrégation" loading="lazy"><figcaption>Réseau et cluster › Agrégation</figcaption></figure>
+<div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/kstore/creer-volume/">Créer un volume</a><a href="/fr/manuels/kstore/haute-disponibilite/">Haute disponibilité</a></div><div class="pn"><a href="/fr/manuels/kstore/partager-nfs-smb/"><span>Précédent</span>Partager en NFS et SMB</a><a href="/fr/manuels/kstore/replication-s3/" style="text-align:right"><span>Suivant</span>Stockage objet S3 et réplication hors site</a></div></article></div>
+</div>
+<footer><div class="w">
+  <p class="note-f">Toutes les applis présentées sont des logiciels libres sous licence AGPL-3.0-or-later. Les mesures citées proviennent de la documentation publiée avec chaque projet.</p>
+  <div class="cols">
+    <div><h5>Télécharger</h5><a data-kr="kabel" href="https://github.com/komavil/kabel/releases/tag/v0.0.1-alpha">kabel <span data-kv="kabel">0.0.1-alpha</span></a><a data-kr="kom" href="https://github.com/komavil/kom/releases/tag/v0.0.1-alpha">kom <span data-kv="kom">0.0.1-alpha</span></a><a data-kr="kconnect" href="https://github.com/komavil/kconnect/releases/tag/v0.0.1-alpha">kconnect <span data-kv="kconnect">0.0.1-alpha</span></a><a data-kr="ask" href="https://github.com/komavil/ask/releases/tag/v0.0.1-alpha">ask <span data-kv="ask">0.0.1-alpha</span></a></div>
+    <div><h5>Bientôt</h5><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kisk/">kisk</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/klab/">klab</a></div>
+    <div><h5>komavil</h5><a href="/fr/a-propos/">À propos</a><a href="/fr/ports/">Ports</a><a href="/fr/licences/">Licences et confidentialité</a><a href="/fr/recherche/">Recherche</a><a href="mailto:info@komavil.eu">Contact</a></div>
+  </div>
+  <div class="legal"><span>komavil · logiciels libres, code source sur GitHub</span><span><a href="/fr/" lang="fr">Français</a> · <a href="/en/" lang="en">English</a></span></div>
+</div></footer>
+<script type="application/json" id="k-rel">{"kabel":{"v":"0.0.1-alpha","o":"komavil"},"kom":{"v":"0.0.1-alpha","o":"komavil"},"kconnect":{"v":"0.0.1-alpha","o":"komavil"},"ask":{"v":"0.0.1-alpha","o":"komavil"}}</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

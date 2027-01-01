@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Mises à jour et désinstallation — Manuel de kabel</title>
+<meta name="description" content="Recevez les nouvelles versions sur accord, et désinstallez proprement.">
+<link rel="canonical" href="https://komavil.eu/fr/manuels/kabel/mises-a-jour/">
+<link rel="alternate" hreflang="fr" href="https://komavil.eu/fr/manuels/kabel/mises-a-jour/">
+<link rel="alternate" hreflang="en" href="https://komavil.eu/en/manuals/kabel/updates/">
+<link rel="alternate" hreflang="x-default" href="https://komavil.eu/en/manuals/kabel/updates/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="komavil">
+<meta property="og:title" content="Mises à jour et désinstallation — Manuel de kabel">
+<meta property="og:description" content="Recevez les nouvelles versions sur accord, et désinstallez proprement.">
+<meta property="og:url" content="https://komavil.eu/fr/manuels/kabel/mises-a-jour/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kabel-a-propos-fr.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script>/* thème choisi avant le premier rendu : pas de flash */(function(){try{var t=localStorage.getItem('komavil-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<nav class="gn" aria-label="komavil"><div class="w">
+  <a class="brand" href="/fr/">komavil</a>
+  <a href="/fr/kabel/">kabel</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/ask/">ask</a><a href="/fr/manuels/" class="cur">Assistance</a>
+  <div class="tools">
+    <div class="th" role="radiogroup" aria-label="Thème">
+      <button data-t="auto" role="radio" title="Auto : suit le système" aria-label="Auto : suit le système"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6"/><path d="M8 2a6 6 0 0 0 0 12z" fill="currentColor"/></svg></button>
+      <button data-t="light" role="radio" title="Clair" aria-label="Clair"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></svg></button>
+      <button data-t="dark" role="radio" title="Sombre" aria-label="Sombre"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5 5.8 5.8 0 1 0 13.5 9.6z"/></svg></button>
+    </div>
+    <div class="lg" aria-label="Langue"><a data-l="fr" href="/fr/manuels/kabel/mises-a-jour/" class="on" aria-current="true" hreflang="fr" lang="fr">FR</a><a data-l="en" href="/en/manuals/kabel/updates/" hreflang="en" lang="en">EN</a></div>
+    <button class="menu-b" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h14M2 12h14"/></svg></button>
+  </div>
+</div></nav>
+<div class="menu-p"><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kabel/">kabel</a><a href="/fr/kisk/">kisk</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/ask/">ask</a><a href="/fr/klab/">klab</a><a href="/fr/manuels/">Assistance</a></div>
+<div id="contenu">
+<div class="hb"><p class="crumb"><a href="/fr/manuels/">Assistance</a> › <a href="/fr/manuels/kabel/">kabel</a> › Maintenance</p><h1><a href="/fr/manuels/kabel/"><img class="sg sg-h im-l" src="/assets/medias/kabel-clair.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy"><img class="sg sg-h im-d" src="/assets/medias/kabel-sombre.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy">Manuel de kabel</a></h1><form class="sbox" role="search" action="/fr/recherche/" method="get" data-live data-app="kabel"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="stroke:var(--ink2)" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="champ"><input type="search" name="q" required autocomplete="off" aria-label="Rechercher dans les manuels"><span class="ph" aria-hidden="true">Rechercher dans les manuels</span></span></label><div class="sres" role="listbox"></div></form><p class="sel">Manuels : <a href="/fr/manuels/kstore/">kstore</a> · <a href="/fr/manuels/kyslog/">kyslog</a> · <a href="/fr/manuels/kabel/" class="on">kabel</a> · <a href="/fr/manuels/kisk/">kisk</a> · <a href="/fr/manuels/kom/">kom</a> · <a href="/fr/manuels/kconnect/">kconnect</a> · <a href="/fr/manuels/kastel/">kastel</a> · <a href="/fr/manuels/kbmc/">kbmc</a> · <a href="/fr/manuels/kassette/">kassette</a> · <a href="/fr/manuels/kigrate/">kigrate</a> · <a href="/fr/manuels/kstore-vcenter/">kstore-vcenter</a> · <a href="/fr/manuels/konfora/">konfora</a> · <a href="/fr/manuels/kertivo/">kertivo</a> · <a href="/fr/manuels/kartovia/">kartovia</a> · <a href="/fr/manuels/kompendo/">kompendo</a> · <a href="/fr/manuels/ksignet/">ksignet</a> · <a href="/fr/manuels/kliche/">kliche</a> · <a href="/fr/manuels/kuvago/">kuvago</a> · <a href="/fr/manuels/ask/">ask</a> · <a href="/fr/manuels/klab/">klab</a> &nbsp;—&nbsp; Version <b><span data-kv="kabel">0.0.1-alpha</span></b></p></div><div class="w man"><details class="toc" open><summary>Sommaire du manuel</summary><nav aria-label="Manuel de kabel"><a class="back" href="/fr/kabel/">kabel</a><h4>Prise en main</h4><a href="/fr/manuels/kabel/decouvrir/">Découvrir kabel</a><h4>Installation</h4><a href="/fr/manuels/kabel/installer/">Installer kabel</a><a href="/fr/manuels/kabel/connecter-imprimante/">Connecter l&#x27;imprimante D110</a><h4>Imprimer</h4><a href="/fr/manuels/kabel/imprimer/">Imprimer une étiquette</a><a href="/fr/manuels/kabel/drapeaux-u11/">Imprimer un drapeau de câble U11</a><a href="/fr/manuels/kabel/lots/">Imprimer en série : incrément et lots</a><a href="/fr/manuels/kabel/modeles/">Créer et modifier un modèle</a><a href="/fr/manuels/kabel/historique/">Historique et réimpression</a><h4>Maintenance</h4><a href="/fr/manuels/kabel/mises-a-jour/" class="cur" aria-current="page">Mises à jour et désinstallation</a><h4>Interface et réseau</h4><a href="/fr/manuels/kabel/ports/">Ports et flux réseau</a><a href="/fr/manuels/kabel/theme-a-propos/">Thème clair ou sombre, et À propos</a><h4>Aide</h4><a href="/fr/manuels/kabel/depannage/">Dépannage, confidentialité et questions fréquentes</a><h4>Prérequis et base de connaissances</h4><a href="/fr/kabel/prerequis/">Prérequis</a><a href="/fr/kabel/kb/">Base de connaissances</a></nav></details><article class="art"><p class="kick">Maintenance</p><h1>Mises à jour et désinstallation</h1><p class="lede">Recevez les nouvelles versions sur accord, et désinstallez proprement.</p><nav class="inart" aria-label="Dans cet article"><b>Dans cet article</b><a href="#les-mises-a-jour-sont-sur-accord">Les mises à jour sont sur accord</a><a href="#installer-une-mise-a-jour">Installer une mise à jour</a><a href="#verifier">Vérifier</a><a href="#desinstaller">Désinstaller</a></nav><h2 id="les-mises-a-jour-sont-sur-accord">Les mises à jour sont sur accord</h2>
+<p>Au premier lancement, kabel demande s'il peut vérifier les mises à jour toutes les 24 heures. Tant que vous n'avez pas répondu <strong>Oui</strong>, kabel ne fait <strong>aucune requête réseau automatique</strong>. Changez ce choix dans <strong>À propos › Mises à jour</strong>. <strong>Rechercher maintenant</strong> reste toujours disponible.</p>
+<figure><img src="/assets/medias/kabel-a-propos-fr.png" alt="À propos : version, licence, confidentialité, mises à jour et langue de l&#x27;interface" loading="lazy"><figcaption>À propos : version, licence, confidentialité, mises à jour et langue de l'interface</figcaption></figure>
+<h2 id="installer-une-mise-a-jour">Installer une mise à jour</h2>
+<p>Quand une version est trouvée, un bandeau propose <strong>Mettre à jour</strong> :</p>
+<div class="tw"><table><thead><tr><th>Forme</th><th>Ce qui se passe</th></tr></thead><tbody><tr><td>Windows installé</td><td>kabel télécharge l'installateur signé de la dernière version, vérifie sa signature minisign, l'installe et redémarre. Les données sont conservées</td></tr><tr><td>Windows portable</td><td>kabel ouvre la page de la version. Remplacez <code>kabel.exe</code> et gardez <code>kabel-data\</code></td></tr><tr><td>Android</td><td>kabel ouvre le nouvel APK. Android l'installe par-dessus l'ancien, données conservées</td></tr><tr><td>Application web</td><td>Le service worker récupère la nouvelle version ; <strong>Mettre à jour</strong> recharge la page</td></tr></tbody></table></div>
+<h2 id="verifier">Vérifier</h2>
+<p><strong>À propos</strong> affiche le nouveau numéro de version.</p>
+<h2 id="desinstaller">Désinstaller</h2>
+<ul><li><strong>Windows (installateur)</strong> : <strong>Paramètres › Applications › Applications installées › kabel › Désinstaller</strong>. Les modèles et l'historique restent dans <code>%LOCALAPPDATA%\io.github.gregoryrochevirt.kabel</code> ; supprimez ce dossier pour les effacer aussi.</li><li><strong>Windows (portable)</strong> : supprimez le dossier <code>kabel</code>, programme et <code>kabel-data</code> compris.</li><li><strong>Android</strong> : appui long sur l'icône, puis <strong>Désinstaller</strong>. Android efface les données avec l'appli.</li><li><strong>Application web</strong> : désinstallez-la depuis le menu <strong>Applications</strong> du navigateur, puis effacez les données du site.</li></ul>
+<p>kabel ne modifie rien d'autre sur le système : ni service, ni pilote, ni entrée au démarrage, ni réglage système.</p>
+<div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/kabel/installer/">Installer kabel</a><a href="/fr/manuels/kabel/depannage/">Dépannage, confidentialité et questions fréquentes</a></div><div class="pn"><a href="/fr/manuels/kabel/historique/"><span>Précédent</span>Historique et réimpression</a><a href="/fr/manuels/kabel/ports/" style="text-align:right"><span>Suivant</span>Ports et flux réseau</a></div></article></div>
+</div>
+<footer><div class="w">
+  <p class="note-f">Toutes les applis présentées sont des logiciels libres sous licence AGPL-3.0-or-later. Les mesures citées proviennent de la documentation publiée avec chaque projet.</p>
+  <div class="cols">
+    <div><h5>Télécharger</h5><a data-kr="kabel" href="https://github.com/komavil/kabel/releases/tag/v0.0.1-alpha">kabel <span data-kv="kabel">0.0.1-alpha</span></a><a data-kr="kom" href="https://github.com/komavil/kom/releases/tag/v0.0.1-alpha">kom <span data-kv="kom">0.0.1-alpha</span></a><a data-kr="kconnect" href="https://github.com/komavil/kconnect/releases/tag/v0.0.1-alpha">kconnect <span data-kv="kconnect">0.0.1-alpha</span></a><a data-kr="ask" href="https://github.com/komavil/ask/releases/tag/v0.0.1-alpha">ask <span data-kv="ask">0.0.1-alpha</span></a></div>
+    <div><h5>Bientôt</h5><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kisk/">kisk</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/klab/">klab</a></div>
+    <div><h5>komavil</h5><a href="/fr/a-propos/">À propos</a><a href="/fr/ports/">Ports</a><a href="/fr/licences/">Licences et confidentialité</a><a href="/fr/recherche/">Recherche</a><a href="mailto:info@komavil.eu">Contact</a></div>
+  </div>
+  <div class="legal"><span>komavil · logiciels libres, code source sur GitHub</span><span><a href="/fr/" lang="fr">Français</a> · <a href="/en/" lang="en">English</a></span></div>
+</div></footer>
+<script type="application/json" id="k-rel">{"kabel":{"v":"0.0.1-alpha","o":"komavil"},"kom":{"v":"0.0.1-alpha","o":"komavil"},"kconnect":{"v":"0.0.1-alpha","o":"komavil"},"ask":{"v":"0.0.1-alpha","o":"komavil"}}</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Troubleshooting — kstore-vcenter User Guide</title>
+<meta name="description" content="Known problems, their cause and the fix.">
+<link rel="canonical" href="https://komavil.eu/en/manuals/kstore-vcenter/troubleshooting/">
+<link rel="alternate" hreflang="fr" href="https://komavil.eu/fr/manuels/kstore-vcenter/depannage/">
+<link rel="alternate" hreflang="en" href="https://komavil.eu/en/manuals/kstore-vcenter/troubleshooting/">
+<link rel="alternate" hreflang="x-default" href="https://komavil.eu/en/manuals/kstore-vcenter/troubleshooting/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="komavil">
+<meta property="og:title" content="Troubleshooting — kstore-vcenter User Guide">
+<meta property="og:description" content="Known problems, their cause and the fix.">
+<meta property="og:url" content="https://komavil.eu/en/manuals/kstore-vcenter/troubleshooting/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script>/* thème choisi avant le premier rendu : pas de flash */(function(){try{var t=localStorage.getItem('komavil-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Skip to content</a>
+<nav class="gn" aria-label="komavil"><div class="w">
+  <a class="brand" href="/en/">komavil</a>
+  <a href="/en/kabel/">kabel</a><a href="/en/kom/">kom</a><a href="/en/kconnect/">kconnect</a><a href="/en/ask/">ask</a><a href="/en/manuals/" class="cur">Support</a>
+  <div class="tools">
+    <div class="th" role="radiogroup" aria-label="Theme">
+      <button data-t="auto" role="radio" title="Auto: follows the system" aria-label="Auto: follows the system"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6"/><path d="M8 2a6 6 0 0 0 0 12z" fill="currentColor"/></svg></button>
+      <button data-t="light" role="radio" title="Light" aria-label="Light"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></svg></button>
+      <button data-t="dark" role="radio" title="Dark" aria-label="Dark"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5 5.8 5.8 0 1 0 13.5 9.6z"/></svg></button>
+    </div>
+    <div class="lg" aria-label="Language"><a data-l="fr" href="/fr/manuels/kstore-vcenter/depannage/" hreflang="fr" lang="fr">FR</a><a data-l="en" href="/en/manuals/kstore-vcenter/troubleshooting/" class="on" aria-current="true" hreflang="en" lang="en">EN</a></div>
+    <button class="menu-b" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h14M2 12h14"/></svg></button>
+  </div>
+</div></nav>
+<div class="menu-p"><a href="/en/kstore/">kstore</a><a href="/en/kyslog/">kyslog</a><a href="/en/kabel/">kabel</a><a href="/en/kisk/">kisk</a><a href="/en/kom/">kom</a><a href="/en/kconnect/">kconnect</a><a href="/en/kastel/">kastel</a><a href="/en/kbmc/">kbmc</a><a href="/en/kassette/">kassette</a><a href="/en/kigrate/">kigrate</a><a href="/en/kstore-vcenter/">kstore-vcenter</a><a href="/en/konfora/">konfora</a><a href="/en/kertivo/">kertivo</a><a href="/en/kartovia/">kartovia</a><a href="/en/kompendo/">kompendo</a><a href="/en/ksignet/">ksignet</a><a href="/en/kliche/">kliche</a><a href="/en/kuvago/">kuvago</a><a href="/en/ask/">ask</a><a href="/en/klab/">klab</a><a href="/en/manuals/">Support</a></div>
+<div id="contenu">
+<div class="hb"><p class="crumb"><a href="/en/manuals/">Support</a> › <a href="/en/manuals/kstore-vcenter/">kstore-vcenter</a> › Reference and help</p><h1><a href="/en/manuals/kstore-vcenter/"><img class="sg sg-h im-l" src="/assets/medias/kstore-vcenter-clair.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy"><img class="sg sg-h im-d" src="/assets/medias/kstore-vcenter-sombre.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy">kstore-vcenter User Guide</a></h1><form class="sbox" role="search" action="/en/search/" method="get" data-live data-app="kstore-vcenter"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="stroke:var(--ink2)" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="champ"><input type="search" name="q" required autocomplete="off" aria-label="Search the manuals"><span class="ph" aria-hidden="true">Search the manuals</span></span></label><div class="sres" role="listbox"></div></form><p class="sel">Manuals : <a href="/en/manuals/kstore/">kstore</a> · <a href="/en/manuals/kyslog/">kyslog</a> · <a href="/en/manuals/kabel/">kabel</a> · <a href="/en/manuals/kisk/">kisk</a> · <a href="/en/manuals/kom/">kom</a> · <a href="/en/manuals/kconnect/">kconnect</a> · <a href="/en/manuals/kastel/">kastel</a> · <a href="/en/manuals/kbmc/">kbmc</a> · <a href="/en/manuals/kassette/">kassette</a> · <a href="/en/manuals/kigrate/">kigrate</a> · <a href="/en/manuals/kstore-vcenter/" class="on">kstore-vcenter</a> · <a href="/en/manuals/konfora/">konfora</a> · <a href="/en/manuals/kertivo/">kertivo</a> · <a href="/en/manuals/kartovia/">kartovia</a> · <a href="/en/manuals/kompendo/">kompendo</a> · <a href="/en/manuals/ksignet/">ksignet</a> · <a href="/en/manuals/kliche/">kliche</a> · <a href="/en/manuals/kuvago/">kuvago</a> · <a href="/en/manuals/ask/">ask</a> · <a href="/en/manuals/klab/">klab</a> &nbsp;—&nbsp; Version <b>Coming soon</b></p></div><div class="w man"><details class="toc" open><summary>Manual contents</summary><nav aria-label="kstore-vcenter User Guide"><a class="back" href="/en/kstore-vcenter/">kstore-vcenter</a><h4>Getting started</h4><a href="/en/manuals/kstore-vcenter/discover/">Discover the kstore vCenter Plugin</a><a href="/en/manuals/kstore-vcenter/requirements/">System requirements</a><h4>Installation and first start</h4><a href="/en/manuals/kstore-vcenter/install/">Deploy the appliance</a><a href="/en/manuals/kstore-vcenter/register/">Register the plugin in vCenter</a><a href="/en/manuals/kstore-vcenter/permissions/">User permissions</a><a href="/en/manuals/kstore-vcenter/add-kstore/">Add a kstore system</a><h4>Using the plugin</h4><a href="/en/manuals/kstore-vcenter/global-view/">kstore global view</a><a href="/en/manuals/kstore-vcenter/create-datastore/">Create a datastore</a><a href="/en/manuals/kstore-vcenter/datastore/">Manage a datastore</a><a href="/en/manuals/kstore-vcenter/deploy-kstore/">Deploy kstore as a VM</a><a href="/en/manuals/kstore-vcenter/physical-server/">Deploy on a physical server</a><a href="/en/manuals/kstore-vcenter/deploy-cluster/">Deploy a kstore cluster</a><a href="/en/manuals/kstore-vcenter/best-practices/">ESXi host best practices</a><h4>Administration</h4><a href="/en/manuals/kstore-vcenter/app-backup/">Application backup</a><a href="/en/manuals/kstore-vcenter/ports/">Network ports and flows</a><a href="/en/manuals/kstore-vcenter/update/">Move to a new version</a><a href="/en/manuals/kstore-vcenter/immutable-system/">Immutable system</a><a href="/en/manuals/kstore-vcenter/theme-about/">Language, theme and About</a><h4>Reference and help</h4><a href="/en/manuals/kstore-vcenter/tested/">Compatibility and tests</a><a href="/en/manuals/kstore-vcenter/troubleshooting/" class="cur" aria-current="page">Troubleshooting</a><a href="/en/manuals/kstore-vcenter/faq/">Frequently asked questions</a><h4>Requirements and knowledge base</h4><a href="/en/kstore-vcenter/requirements/">Requirements</a><a href="/en/kstore-vcenter/kb/">Knowledge base</a></nav></details><article class="art"><p class="kick">Reference and help</p><h1>Troubleshooting</h1><p class="lede">Known problems, their cause and the fix.</p><nav class="inart" aria-label="In this article"><b>In this article</b><a href="#kstore-version-too-old-when-adding-a-system">&quot;kstore &lt;version&gt; too old&quot; when adding a system</a><a href="#token-refused-or-vsphere-api-missing">Token refused, or vSphere API missing</a><a href="#adding-an-ha-cluster-is-refused">Adding an HA cluster is refused</a><a href="#nopermission-when-registering-the-plugin">NoPermission when registering the plugin</a><a href="#the-kstore-entry-does-not-appear-in-the-menu">The kstore entry does not appear in the ☰ menu</a><a href="#invalid-certificate-when-deploying-the-ova">&quot;Invalid certificate&quot; when deploying the OVA</a><a href="#changed-ovf-properties-ignored-alert">&quot;Changed OVF properties ignored&quot; alert</a><a href="#a-host-storage-rescan-is-very-slow">A host storage rescan is very slow</a><a href="#reverting-a-snapshot-is-refused">Reverting a snapshot is refused</a><a href="#physical-server-the-wizard-stops-at-the-pre-check">Physical server: the wizard stops at the pre-check</a><a href="#a-deployed-kstore-was-not-added-to-the-plugin">A deployed kstore was not added to the plugin</a><a href="#an-update-an-a-b-switch-or-a-cleanup-is-refused">An update, an A/B switch or a cleanup is refused</a><a href="#forgotten-admin-password">Forgotten admin password</a></nav><h2 id="kstore-version-too-old-when-adding-a-system">"kstore &lt;version&gt; too old" when adding a system</h2>
+<p><strong>Cause</strong>: the plugin reads the kstore version on <code>/api/health</code> and refuses versions without the vSphere API.</p>
+<p><strong>Solution</strong>: update kstore (kstore Updates page), then try again.</p>
+<h2 id="token-refused-or-vsphere-api-missing">Token refused, or vSphere API missing</h2>
+<p><strong>Cause</strong>: the token no longer exists or does not have the <strong>vsphere</strong> role (401 / 403 refusal), or the kstore version has no vSphere API (404).</p>
+<p><strong>Solution</strong>: create a <strong>vsphere</strong> role token on the node, then <strong>Change Token...</strong>; update kstore if the API is missing.</p>
+<h2 id="adding-an-ha-cluster-is-refused">Adding an HA cluster is refused</h2>
+<p><strong>Cause</strong>: there are not as many tokens as addresses, or only one node of the cluster was entered.</p>
+<p><strong>Solution</strong>: enter the management addresses of both nodes and one token per node, in the same order, separated by a comma.</p>
+<h2 id="nopermission-when-registering-the-plugin"><em>NoPermission</em> when registering the plugin</h2>
+<p><strong>Cause</strong>: the registration account lacks the required privileges; the page shows the account and the privilege refused by vCenter.</p>
+<p><strong>Solution</strong>: give that account the <strong>Administrator</strong> role, or a role with <code>Extension.Register</code>, <code>Extension.Update</code> and <code>Extension.Unregister</code>, on the vCenter root (<em>Administration › Access Control › Global Permissions</em>), with <strong>Propagate to children</strong>.</p>
+<h2 id="the-kstore-entry-does-not-appear-in-the-menu">The kstore entry does not appear in the ☰ menu</h2>
+<p><strong>Cause</strong>: the vSphere Client has not been reloaded, or the appliance address or certificate changed since registration.</p>
+<p><strong>Solution</strong>: sign out and back in; check the state in <em>Administration › Solutions › Client Plugins</em>; otherwise, click <strong>Register</strong> in the <strong>vCenter</strong> tab of the appliance.</p>
+<h2 id="invalid-certificate-when-deploying-the-ova">"Invalid certificate" when deploying the OVA</h2>
+<p><strong>Cause</strong>: the OVA signing certificate is self-signed.</p>
+<p><strong>Solution</strong>: this is expected; compare its fingerprint with the one in <strong>Deploy the appliance</strong>, then <strong>Ignore</strong> and <strong>Next</strong>.</p>
+<h2 id="changed-ovf-properties-ignored-alert">"Changed OVF properties ignored" alert</h2>
+<p><strong>Cause</strong>: OVF properties were changed after the first boot; they are read only once.</p>
+<p><strong>Solution</strong>: change the name, network and syslog from the <strong>Immutable system</strong> tab, the admin password from <strong>Access &amp; security</strong> or from the console.</p>
+<h2 id="a-host-storage-rescan-is-very-slow">A host storage rescan is very slow</h2>
+<p><strong>Cause</strong>: the iSCSI adapter keeps targets that no longer answer; with <code>LoginTimeout</code> at 60 s, each one delays the rescan.</p>
+<p><strong>Solution</strong>: remove the unreachable static or dynamic targets from the adapter.</p>
+<h2 id="reverting-a-snapshot-is-refused">Reverting a snapshot is refused</h2>
+<p><strong>Cause</strong>: a VM of the datastore is powered on.</p>
+<p><strong>Solution</strong>: power off the VMs of the datastore, then run <strong>Revert...</strong> again.</p>
+<h2 id="physical-server-the-wizard-stops-at-the-pre-check">Physical server: the wizard stops at the pre-check</h2>
+<p><strong>Cause</strong>: the virtual media license is missing (iDRAC Enterprise or Datacenter, iLO Advanced), or the kstore ISO is too old.</p>
+<p><strong>Solution</strong>: install the license on the BMC; use the ISO of the latest kstore version.</p>
+<h2 id="a-deployed-kstore-was-not-added-to-the-plugin">A deployed kstore was not added to the plugin</h2>
+<p><strong>Cause</strong>: the kstore version did not know the "vSphere" token role yet, or kstore was unreachable from the appliance.</p>
+<p><strong>Solution</strong>: fix the cause (kstore update, network), then <strong>Complete Addition</strong> in <strong>kstore › Operations</strong>.</p>
+<h2 id="an-update-an-a-b-switch-or-a-cleanup-is-refused">An update, an A/B switch or a cleanup is refused</h2>
+<p><strong>Cause</strong>: a plugin operation, a backup or a restore is running.</p>
+<p><strong>Solution</strong>: wait for the end of the operation; a scheduled cleanup is postponed automatically.</p>
+<h2 id="forgotten-admin-password">Forgotten admin password</h2>
+<p><strong>Solution</strong>: On the machine's screen, press <strong>Enter</strong>, log in as <code>root</code>, then choose <strong>Reset administrator access</strong>.</p>
+<div class="seealso"><h2>See also</h2><a href="/en/manuals/kstore-vcenter/faq/">Frequently asked questions</a><a href="/en/manuals/kstore-vcenter/tested/">Compatibility and tests</a></div><div class="pn"><a href="/en/manuals/kstore-vcenter/tested/"><span>Previous</span>Compatibility and tests</a><a href="/en/manuals/kstore-vcenter/faq/" style="text-align:right"><span>Next</span>Frequently asked questions</a></div></article></div>
+</div>
+<footer><div class="w">
+  <p class="note-f">Every app shown here is free software under the AGPL-3.0-or-later license. Figures quoted come from the documentation published with each project.</p>
+  <div class="cols">
+    <div><h5>Download</h5><a data-kr="kabel" href="https://github.com/komavil/kabel/releases/tag/v0.0.1-alpha">kabel <span data-kv="kabel">0.0.1-alpha</span></a><a data-kr="kom" href="https://github.com/komavil/kom/releases/tag/v0.0.1-alpha">kom <span data-kv="kom">0.0.1-alpha</span></a><a data-kr="kconnect" href="https://github.com/komavil/kconnect/releases/tag/v0.0.1-alpha">kconnect <span data-kv="kconnect">0.0.1-alpha</span></a><a data-kr="ask" href="https://github.com/komavil/ask/releases/tag/v0.0.1-alpha">ask <span data-kv="ask">0.0.1-alpha</span></a></div>
+    <div><h5>Coming soon</h5><a href="/en/kstore/">kstore</a><a href="/en/kyslog/">kyslog</a><a href="/en/kisk/">kisk</a><a href="/en/kastel/">kastel</a><a href="/en/kbmc/">kbmc</a><a href="/en/kassette/">kassette</a><a href="/en/kigrate/">kigrate</a><a href="/en/kstore-vcenter/">kstore-vcenter</a><a href="/en/konfora/">konfora</a><a href="/en/kertivo/">kertivo</a><a href="/en/kartovia/">kartovia</a><a href="/en/kompendo/">kompendo</a><a href="/en/ksignet/">ksignet</a><a href="/en/kliche/">kliche</a><a href="/en/kuvago/">kuvago</a><a href="/en/klab/">klab</a></div>
+    <div><h5>komavil</h5><a href="/en/about/">About</a><a href="/en/ports/">Ports</a><a href="/en/licenses/">Licenses and privacy</a><a href="/en/search/">Search</a><a href="mailto:info@komavil.eu">Contact</a></div>
+  </div>
+  <div class="legal"><span>komavil · free software, source code on GitHub</span><span><a href="/fr/" lang="fr">Français</a> · <a href="/en/" lang="en">English</a></span></div>
+</div></footer>
+<script type="application/json" id="k-rel">{"kabel":{"v":"0.0.1-alpha","o":"komavil"},"kom":{"v":"0.0.1-alpha","o":"komavil"},"kconnect":{"v":"0.0.1-alpha","o":"komavil"},"ask":{"v":"0.0.1-alpha","o":"komavil"}}</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

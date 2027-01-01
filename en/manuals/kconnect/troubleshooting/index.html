@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Troubleshooting — kconnect User Guide</title>
+<meta name="description" content="Known problems, their cause and their solution.">
+<link rel="canonical" href="https://komavil.eu/en/manuals/kconnect/troubleshooting/">
+<link rel="alternate" hreflang="fr" href="https://komavil.eu/fr/manuels/kconnect/depannage/">
+<link rel="alternate" hreflang="en" href="https://komavil.eu/en/manuals/kconnect/troubleshooting/">
+<link rel="alternate" hreflang="x-default" href="https://komavil.eu/en/manuals/kconnect/troubleshooting/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="komavil">
+<meta property="og:title" content="Troubleshooting — kconnect User Guide">
+<meta property="og:description" content="Known problems, their cause and their solution.">
+<meta property="og:url" content="https://komavil.eu/en/manuals/kconnect/troubleshooting/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script>/* thème choisi avant le premier rendu : pas de flash */(function(){try{var t=localStorage.getItem('komavil-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Skip to content</a>
+<nav class="gn" aria-label="komavil"><div class="w">
+  <a class="brand" href="/en/">komavil</a>
+  <a href="/en/kabel/">kabel</a><a href="/en/kom/">kom</a><a href="/en/kconnect/">kconnect</a><a href="/en/ask/">ask</a><a href="/en/manuals/" class="cur">Support</a>
+  <div class="tools">
+    <div class="th" role="radiogroup" aria-label="Theme">
+      <button data-t="auto" role="radio" title="Auto: follows the system" aria-label="Auto: follows the system"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6"/><path d="M8 2a6 6 0 0 0 0 12z" fill="currentColor"/></svg></button>
+      <button data-t="light" role="radio" title="Light" aria-label="Light"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></svg></button>
+      <button data-t="dark" role="radio" title="Dark" aria-label="Dark"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5 5.8 5.8 0 1 0 13.5 9.6z"/></svg></button>
+    </div>
+    <div class="lg" aria-label="Language"><a data-l="fr" href="/fr/manuels/kconnect/depannage/" hreflang="fr" lang="fr">FR</a><a data-l="en" href="/en/manuals/kconnect/troubleshooting/" class="on" aria-current="true" hreflang="en" lang="en">EN</a></div>
+    <button class="menu-b" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h14M2 12h14"/></svg></button>
+  </div>
+</div></nav>
+<div class="menu-p"><a href="/en/kstore/">kstore</a><a href="/en/kyslog/">kyslog</a><a href="/en/kabel/">kabel</a><a href="/en/kisk/">kisk</a><a href="/en/kom/">kom</a><a href="/en/kconnect/">kconnect</a><a href="/en/kastel/">kastel</a><a href="/en/kbmc/">kbmc</a><a href="/en/kassette/">kassette</a><a href="/en/kigrate/">kigrate</a><a href="/en/kstore-vcenter/">kstore-vcenter</a><a href="/en/konfora/">konfora</a><a href="/en/kertivo/">kertivo</a><a href="/en/kartovia/">kartovia</a><a href="/en/kompendo/">kompendo</a><a href="/en/ksignet/">ksignet</a><a href="/en/kliche/">kliche</a><a href="/en/kuvago/">kuvago</a><a href="/en/ask/">ask</a><a href="/en/klab/">klab</a><a href="/en/manuals/">Support</a></div>
+<div id="contenu">
+<div class="hb"><p class="crumb"><a href="/en/manuals/">Support</a> › <a href="/en/manuals/kconnect/">kconnect</a> › Help</p><h1><a href="/en/manuals/kconnect/"><img class="sg sg-h im-l" src="/assets/medias/kconnect-clair.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy"><img class="sg sg-h im-d" src="/assets/medias/kconnect-sombre.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy">kconnect User Guide</a></h1><form class="sbox" role="search" action="/en/search/" method="get" data-live data-app="kconnect"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="stroke:var(--ink2)" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="champ"><input type="search" name="q" required autocomplete="off" aria-label="Search the manuals"><span class="ph" aria-hidden="true">Search the manuals</span></span></label><div class="sres" role="listbox"></div></form><p class="sel">Manuals : <a href="/en/manuals/kstore/">kstore</a> · <a href="/en/manuals/kyslog/">kyslog</a> · <a href="/en/manuals/kabel/">kabel</a> · <a href="/en/manuals/kisk/">kisk</a> · <a href="/en/manuals/kom/">kom</a> · <a href="/en/manuals/kconnect/" class="on">kconnect</a> · <a href="/en/manuals/kastel/">kastel</a> · <a href="/en/manuals/kbmc/">kbmc</a> · <a href="/en/manuals/kassette/">kassette</a> · <a href="/en/manuals/kigrate/">kigrate</a> · <a href="/en/manuals/kstore-vcenter/">kstore-vcenter</a> · <a href="/en/manuals/konfora/">konfora</a> · <a href="/en/manuals/kertivo/">kertivo</a> · <a href="/en/manuals/kartovia/">kartovia</a> · <a href="/en/manuals/kompendo/">kompendo</a> · <a href="/en/manuals/ksignet/">ksignet</a> · <a href="/en/manuals/kliche/">kliche</a> · <a href="/en/manuals/kuvago/">kuvago</a> · <a href="/en/manuals/ask/">ask</a> · <a href="/en/manuals/klab/">klab</a> &nbsp;—&nbsp; Version <b><span data-kv="kconnect">0.0.1-alpha</span></b></p></div><div class="w man"><details class="toc" open><summary>Manual contents</summary><nav aria-label="kconnect User Guide"><a class="back" href="/en/kconnect/">kconnect</a><h4>Getting started</h4><a href="/en/manuals/kconnect/discover/">Discover kconnect</a><h4>Installation</h4><a href="/en/manuals/kconnect/install/">Install kconnect</a><a href="/en/manuals/kconnect/first-launch/">First launch and vault</a><h4>Connections</h4><a href="/en/manuals/kconnect/connections/">Organize connections</a><a href="/en/manuals/kconnect/ssh/">Connect over SSH or Telnet</a><a href="/en/manuals/kconnect/ssh-keys/">Manage SSH keys</a><a href="/en/manuals/kconnect/credentials/">Share credentials</a><h4>Files and remote desktop</h4><a href="/en/manuals/kconnect/files/">Transfer files</a><a href="/en/manuals/kconnect/rdp/">Open a remote desktop</a><a href="/en/manuals/kconnect/web/">Open a web page</a><a href="/en/manuals/kconnect/pangolin/">Reach private resources with Pangolin</a><h4>Data and settings</h4><a href="/en/manuals/kconnect/import/">Import PuTTY and FileZilla</a><a href="/en/manuals/kconnect/portable/">Use portable mode</a><a href="/en/manuals/kconnect/language-theme/">Language and theme</a><a href="/en/manuals/kconnect/update/">Update and uninstall</a><h4>Reference</h4><a href="/en/manuals/kconnect/ports/">Ports and network flows</a><a href="/en/manuals/kconnect/about/">About</a><h4>Help</h4><a href="/en/manuals/kconnect/troubleshooting/" class="cur" aria-current="page">Troubleshooting</a><a href="/en/manuals/kconnect/faq/">Frequently asked questions</a><h4>Requirements and knowledge base</h4><a href="/en/kconnect/requirements/">Requirements</a><a href="/en/kconnect/kb/">Knowledge base</a></nav></details><article class="art"><p class="kick">Help</p><h1>Troubleshooting</h1><p class="lede">Known problems, their cause and their solution.</p><nav class="inart" aria-label="In this article"><b>In this article</b><a href="#the-web-tab-shows-an-install-command">The Web tab shows an install command</a><a href="#windows-blocks-the-launch-smartscreen">Windows blocks the launch (SmartScreen)</a><a href="#warning-the-host-key-of-has-changed">&quot;WARNING: the host key of … has changed&quot;</a><a href="#lost-master-password-or-unreadable-vault">Lost master password or unreadable vault</a><a href="#active-mode-ftp-does-not-list-folders-behind-nat">Active-mode FTP does not list folders behind NAT</a><a href="#the-rdp-image-is-slow-or-hardware-decoding-fails">The RDP image is slow or hardware decoding fails</a><a href="#the-pangolin-client-is-not-connected">&quot;the Pangolin client is not connected&quot;</a><a href="#the-tun-interface-is-not-created">The TUN interface is not created</a></nav><h2 id="the-web-tab-shows-an-install-command">The Web tab shows an install command</h2>
+<p><strong>Cause</strong>: the WebKitGTK 4.1 library is missing on Linux.</p>
+<p><strong>Solution</strong>: <code>sudo apt install libwebkit2gtk-4.1-0</code>, then restart kconnect.</p>
+<h2 id="windows-blocks-the-launch-smartscreen">Windows blocks the launch (SmartScreen)</h2>
+<p><strong>Cause</strong>: the Windows executables are not code-signed.</p>
+<p><strong>Solution</strong>: click <strong>More info</strong>, then <strong>Run anyway</strong>. Check the file with <code>SHA256SUMS</code> first.</p>
+<h2 id="warning-the-host-key-of-has-changed">"WARNING: the host key of … has changed"</h2>
+<p><strong>Cause</strong>: the server presents a key different from the saved one. The server was reinstalled, or the connection is being intercepted.</p>
+<p><strong>Solution</strong>: check the new fingerprint with the server administrator. If it is legitimate, delete the line shown from the <code>known_hosts</code> file in the data folder, then reconnect and accept the new key.</p>
+<h2 id="lost-master-password-or-unreadable-vault">Lost master password or unreadable vault</h2>
+<p><strong>Cause</strong>: the master password is stored nowhere.</p>
+<p><strong>Solution</strong>: the vault cannot be recovered. If you have an exported vault, create a new vault, then <strong>Settings › Vault › Import</strong> with the export password. Otherwise, enter the secrets again. Connections, which contain no secret, are untouched.</p>
+<h2 id="active-mode-ftp-does-not-list-folders-behind-nat">Active-mode FTP does not list folders behind NAT</h2>
+<p><strong>Cause</strong>: in active mode, the server opens the data connection to the workstation; a NAT or a firewall blocks it.</p>
+<p><strong>Solution</strong>: tick <strong>Passive mode</strong> in the connection, or use SFTP or FTPES.</p>
+<h2 id="the-rdp-image-is-slow-or-hardware-decoding-fails">The RDP image is slow or hardware decoding fails</h2>
+<p><strong>Cause</strong>: the video driver does not support H.264 decoding, or hardware decoding fails.</p>
+<p><strong>Solution</strong>: <strong>Settings › RDP video</strong> shows which decoder is used. On the first hardware error, kconnect switches to the software decoder by itself. To force it, start kconnect with <code>KCONNECT_VAAPI=0</code>, <code>KCONNECT_MF=0</code> or <code>KCONNECT_V4L2=0</code>. Untick <strong>H.264 graphics pipeline (EGFX)</strong> to go back to the classic image.</p>
+<h2 id="the-pangolin-client-is-not-connected">"the Pangolin client is not connected"</h2>
+<p><strong>Cause</strong>: a connection ticked "via Pangolin" is opened while the client is not connected.</p>
+<p><strong>Solution</strong>: open <strong>Settings › Pangolin client</strong>, then <strong>Connect</strong>.</p>
+<h2 id="the-tun-interface-is-not-created">The TUN interface is not created</h2>
+<p><strong>Cause</strong>: missing rights.</p>
+<p><strong>Solution</strong>: on Linux, <code>sudo setcap cap_net_admin+ep /usr/bin/kconnect</code>; on Windows, run kconnect as administrator. Without TUN, the SOCKS5 proxy is enough and needs no rights.</p>
+<div class="seealso"><h2>See also</h2><a href="/en/manuals/kconnect/faq/">Frequently asked questions</a><a href="/en/manuals/kconnect/ports/">Ports and network flows</a></div><div class="pn"><a href="/en/manuals/kconnect/about/"><span>Previous</span>About</a><a href="/en/manuals/kconnect/faq/" style="text-align:right"><span>Next</span>Frequently asked questions</a></div></article></div>
+</div>
+<footer><div class="w">
+  <p class="note-f">Every app shown here is free software under the AGPL-3.0-or-later license. Figures quoted come from the documentation published with each project.</p>
+  <div class="cols">
+    <div><h5>Download</h5><a data-kr="kabel" href="https://github.com/komavil/kabel/releases/tag/v0.0.1-alpha">kabel <span data-kv="kabel">0.0.1-alpha</span></a><a data-kr="kom" href="https://github.com/komavil/kom/releases/tag/v0.0.1-alpha">kom <span data-kv="kom">0.0.1-alpha</span></a><a data-kr="kconnect" href="https://github.com/komavil/kconnect/releases/tag/v0.0.1-alpha">kconnect <span data-kv="kconnect">0.0.1-alpha</span></a><a data-kr="ask" href="https://github.com/komavil/ask/releases/tag/v0.0.1-alpha">ask <span data-kv="ask">0.0.1-alpha</span></a></div>
+    <div><h5>Coming soon</h5><a href="/en/kstore/">kstore</a><a href="/en/kyslog/">kyslog</a><a href="/en/kisk/">kisk</a><a href="/en/kastel/">kastel</a><a href="/en/kbmc/">kbmc</a><a href="/en/kassette/">kassette</a><a href="/en/kigrate/">kigrate</a><a href="/en/kstore-vcenter/">kstore-vcenter</a><a href="/en/konfora/">konfora</a><a href="/en/kertivo/">kertivo</a><a href="/en/kartovia/">kartovia</a><a href="/en/kompendo/">kompendo</a><a href="/en/ksignet/">ksignet</a><a href="/en/kliche/">kliche</a><a href="/en/kuvago/">kuvago</a><a href="/en/klab/">klab</a></div>
+    <div><h5>komavil</h5><a href="/en/about/">About</a><a href="/en/ports/">Ports</a><a href="/en/licenses/">Licenses and privacy</a><a href="/en/search/">Search</a><a href="mailto:info@komavil.eu">Contact</a></div>
+  </div>
+  <div class="legal"><span>komavil · free software, source code on GitHub</span><span><a href="/fr/" lang="fr">Français</a> · <a href="/en/" lang="en">English</a></span></div>
+</div></footer>
+<script type="application/json" id="k-rel">{"kabel":{"v":"0.0.1-alpha","o":"komavil"},"kom":{"v":"0.0.1-alpha","o":"komavil"},"kconnect":{"v":"0.0.1-alpha","o":"komavil"},"ask":{"v":"0.0.1-alpha","o":"komavil"}}</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

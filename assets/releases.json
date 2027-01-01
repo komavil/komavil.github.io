@@ -1,0 +1,148 @@
+{
+ "ask": {
+  "date": "2026-12-29",
+  "depot": true,
+  "fichiers": [
+   "SHA256SUMS",
+   "ask-0.0.1-alpha-windows-x64.exe",
+   "ask_0.0.1-alpha_amd64.deb"
+  ],
+  "liens": {
+   "SHA256SUMS": "https://github.com/komavil/ask/releases/download/v0.0.1-alpha/SHA256SUMS",
+   "ask-0.0.1-alpha-windows-x64.exe": "https://github.com/komavil/ask/releases/download/v0.0.1-alpha/ask-0.0.1-alpha-windows-x64.exe",
+   "ask_0.0.1-alpha_amd64.deb": "https://github.com/komavil/ask/releases/download/v0.0.1-alpha/ask_0.0.1-alpha_amd64.deb"
+  },
+  "org": "komavil",
+  "tag": "v0.0.1-alpha",
+  "url": "https://github.com/komavil/ask/releases/tag/v0.0.1-alpha",
+  "version": "0.0.1-alpha"
+ },
+ "kabel": {
+  "date": "2026-12-29",
+  "depot": true,
+  "fichiers": [
+   "SHA256SUMS",
+   "kabel-0.0.1-alpha-android.apk",
+   "kabel-0.0.1-alpha-windows-x64-portable.zip",
+   "kabel-0.0.1-alpha-windows-x64-setup.exe",
+   "kabel-0.0.1-alpha-windows-x64-setup.exe.sig",
+   "latest.json"
+  ],
+  "liens": {
+   "SHA256SUMS": "https://github.com/komavil/kabel/releases/download/v0.0.1-alpha/SHA256SUMS",
+   "kabel-0.0.1-alpha-android.apk": "https://github.com/komavil/kabel/releases/download/v0.0.1-alpha/kabel-0.0.1-alpha-android.apk",
+   "kabel-0.0.1-alpha-windows-x64-portable.zip": "https://github.com/komavil/kabel/releases/download/v0.0.1-alpha/kabel-0.0.1-alpha-windows-x64-portable.zip",
+   "kabel-0.0.1-alpha-windows-x64-setup.exe": "https://github.com/komavil/kabel/releases/download/v0.0.1-alpha/kabel-0.0.1-alpha-windows-x64-setup.exe",
+   "kabel-0.0.1-alpha-windows-x64-setup.exe.sig": "https://github.com/komavil/kabel/releases/download/v0.0.1-alpha/kabel-0.0.1-alpha-windows-x64-setup.exe.sig",
+   "latest.json": "https://github.com/komavil/kabel/releases/download/v0.0.1-alpha/latest.json"
+  },
+  "org": "komavil",
+  "tag": "v0.0.1-alpha",
+  "url": "https://github.com/komavil/kabel/releases/tag/v0.0.1-alpha",
+  "version": "0.0.1-alpha"
+ },
+ "kartovia": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kassette": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kastel": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kbmc": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kconnect": {
+  "date": "2026-12-29",
+  "depot": true,
+  "fichiers": [
+   "SHA256SUMS",
+   "kconnect-0.0.1-alpha-windows-x64-portable.zip",
+   "kconnect-0.0.1-alpha-windows-x64-setup.exe",
+   "kconnect_0.0.1-alpha_amd64.deb",
+   "kconnect_0.0.1-alpha_arm64.deb"
+  ],
+  "liens": {
+   "SHA256SUMS": "https://github.com/komavil/kconnect/releases/download/v0.0.1-alpha/SHA256SUMS",
+   "kconnect-0.0.1-alpha-windows-x64-portable.zip": "https://github.com/komavil/kconnect/releases/download/v0.0.1-alpha/kconnect-0.0.1-alpha-windows-x64-portable.zip",
+   "kconnect-0.0.1-alpha-windows-x64-setup.exe": "https://github.com/komavil/kconnect/releases/download/v0.0.1-alpha/kconnect-0.0.1-alpha-windows-x64-setup.exe",
+   "kconnect_0.0.1-alpha_amd64.deb": "https://github.com/komavil/kconnect/releases/download/v0.0.1-alpha/kconnect_0.0.1-alpha_amd64.deb",
+   "kconnect_0.0.1-alpha_arm64.deb": "https://github.com/komavil/kconnect/releases/download/v0.0.1-alpha/kconnect_0.0.1-alpha_arm64.deb"
+  },
+  "org": "komavil",
+  "tag": "v0.0.1-alpha",
+  "url": "https://github.com/komavil/kconnect/releases/tag/v0.0.1-alpha",
+  "version": "0.0.1-alpha"
+ },
+ "kertivo": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kigrate": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kisk": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "klab": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kliche": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kom": {
+  "date": "2026-12-29",
+  "depot": true,
+  "fichiers": [
+   "SHA256SUMS",
+   "kom-win64.zip",
+   "kom.exe"
+  ],
+  "liens": {
+   "SHA256SUMS": "https://github.com/komavil/kom/releases/download/v0.0.1-alpha/SHA256SUMS",
+   "kom-win64.zip": "https://github.com/komavil/kom/releases/download/v0.0.1-alpha/kom-win64.zip",
+   "kom.exe": "https://github.com/komavil/kom/releases/download/v0.0.1-alpha/kom.exe"
+  },
+  "org": "komavil",
+  "tag": "v0.0.1-alpha",
+  "url": "https://github.com/komavil/kom/releases/tag/v0.0.1-alpha",
+  "version": "0.0.1-alpha"
+ },
+ "kompendo": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "konfora": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "ksignet": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kstore": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kstore-vcenter": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kuvago": {
+  "depot": true,
+  "org": "komavil"
+ },
+ "kyslog": {
+  "depot": true,
+  "org": "komavil"
+ }
+}

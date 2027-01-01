@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Découvrir klab — Manuel de klab</title>
+<meta name="description" content="Un portail de labs à la demande pour VMware Cloud Director.">
+<link rel="canonical" href="https://komavil.eu/fr/manuels/klab/decouvrir/">
+<link rel="alternate" hreflang="fr" href="https://komavil.eu/fr/manuels/klab/decouvrir/">
+<link rel="alternate" hreflang="en" href="https://komavil.eu/en/manuals/klab/decouvrir/">
+<link rel="alternate" hreflang="x-default" href="https://komavil.eu/en/manuals/klab/decouvrir/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="komavil">
+<meta property="og:title" content="Découvrir klab — Manuel de klab">
+<meta property="og:description" content="Un portail de labs à la demande pour VMware Cloud Director.">
+<meta property="og:url" content="https://komavil.eu/fr/manuels/klab/decouvrir/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://komavil.eu/assets/medias/klab-tableau-de-bord-clair-fr.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script>/* thème choisi avant le premier rendu : pas de flash */(function(){try{var t=localStorage.getItem('komavil-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<nav class="gn" aria-label="komavil"><div class="w">
+  <a class="brand" href="/fr/">komavil</a>
+  <a href="/fr/kabel/">kabel</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/ask/">ask</a><a href="/fr/manuels/" class="cur">Assistance</a>
+  <div class="tools">
+    <div class="th" role="radiogroup" aria-label="Thème">
+      <button data-t="auto" role="radio" title="Auto : suit le système" aria-label="Auto : suit le système"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6"/><path d="M8 2a6 6 0 0 0 0 12z" fill="currentColor"/></svg></button>
+      <button data-t="light" role="radio" title="Clair" aria-label="Clair"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></svg></button>
+      <button data-t="dark" role="radio" title="Sombre" aria-label="Sombre"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5 5.8 5.8 0 1 0 13.5 9.6z"/></svg></button>
+    </div>
+    <div class="lg" aria-label="Langue"><a data-l="fr" href="/fr/manuels/klab/decouvrir/" class="on" aria-current="true" hreflang="fr" lang="fr">FR</a><a data-l="en" href="/en/manuals/klab/decouvrir/" hreflang="en" lang="en">EN</a></div>
+    <button class="menu-b" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h14M2 12h14"/></svg></button>
+  </div>
+</div></nav>
+<div class="menu-p"><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kabel/">kabel</a><a href="/fr/kisk/">kisk</a><a href="/fr/kom/">kom</a><a href="/fr/kconnect/">kconnect</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/ask/">ask</a><a href="/fr/klab/">klab</a><a href="/fr/manuels/">Assistance</a></div>
+<div id="contenu">
+<div class="hb"><p class="crumb"><a href="/fr/manuels/">Assistance</a> › <a href="/fr/manuels/klab/">klab</a> › Prise en main</p><h1><a href="/fr/manuels/klab/"><img class="sg sg-h im-l" src="/assets/medias/klab-clair.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy"><img class="sg sg-h im-d" src="/assets/medias/klab-sombre.svg" alt="" aria-hidden="true" width="44" height="44" loading="lazy">Manuel de klab</a></h1><form class="sbox" role="search" action="/fr/recherche/" method="get" data-live data-app="klab"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="stroke:var(--ink2)" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="champ"><input type="search" name="q" required autocomplete="off" aria-label="Rechercher dans les manuels"><span class="ph" aria-hidden="true">Rechercher dans les manuels</span></span></label><div class="sres" role="listbox"></div></form><p class="sel">Manuels : <a href="/fr/manuels/kstore/">kstore</a> · <a href="/fr/manuels/kyslog/">kyslog</a> · <a href="/fr/manuels/kabel/">kabel</a> · <a href="/fr/manuels/kisk/">kisk</a> · <a href="/fr/manuels/kom/">kom</a> · <a href="/fr/manuels/kconnect/">kconnect</a> · <a href="/fr/manuels/kastel/">kastel</a> · <a href="/fr/manuels/kbmc/">kbmc</a> · <a href="/fr/manuels/kassette/">kassette</a> · <a href="/fr/manuels/kigrate/">kigrate</a> · <a href="/fr/manuels/kstore-vcenter/">kstore-vcenter</a> · <a href="/fr/manuels/konfora/">konfora</a> · <a href="/fr/manuels/kertivo/">kertivo</a> · <a href="/fr/manuels/kartovia/">kartovia</a> · <a href="/fr/manuels/kompendo/">kompendo</a> · <a href="/fr/manuels/ksignet/">ksignet</a> · <a href="/fr/manuels/kliche/">kliche</a> · <a href="/fr/manuels/kuvago/">kuvago</a> · <a href="/fr/manuels/ask/">ask</a> · <a href="/fr/manuels/klab/" class="on">klab</a> &nbsp;—&nbsp; Version <b>Bientôt</b></p></div><div class="w man"><details class="toc" open><summary>Sommaire du manuel</summary><nav aria-label="Manuel de klab"><a class="back" href="/fr/klab/">klab</a><h4>Prise en main</h4><a href="/fr/manuels/klab/decouvrir/" class="cur" aria-current="page">Découvrir klab</a><a href="/fr/manuels/klab/configuration/">Configuration requise</a><h4>Installation</h4><a href="/fr/manuels/klab/installer/">Installer klab</a><a href="/fr/manuels/klab/premiere-connexion/">Premier démarrage</a><h4>Utiliser les labs</h4><a href="/fr/manuels/klab/utiliser-un-lab/">Démarrer et utiliser un lab</a><a href="/fr/manuels/klab/snapshots/">Snapshots du lab</a><h4>Administration</h4><a href="/fr/manuels/klab/sessions-labs/">Sessions et labs</a><a href="/fr/manuels/klab/reglages/">Réglages du portail</a><a href="/fr/manuels/klab/acces-roles/">Comptes et accès</a><a href="/fr/manuels/klab/sauvegarde-appli/">Sauvegarder klab</a><a href="/fr/manuels/klab/ports/">Ports et flux réseau</a><a href="/fr/manuels/klab/systeme-immuable/">Système immuable</a><a href="/fr/manuels/klab/mettre-a-jour/">Mettre à jour</a><h4>Aide</h4><a href="/fr/manuels/klab/limites/">Limites connues</a><a href="/fr/manuels/klab/depannage/">Dépannage</a><a href="/fr/manuels/klab/faq/">Questions fréquentes</a><h4>Prérequis et base de connaissances</h4><a href="/fr/klab/prerequis/">Prérequis</a><a href="/fr/klab/kb/">Base de connaissances</a></nav></details><article class="art"><p class="kick">Prise en main</p><h1>Découvrir klab</h1><p class="lede">Un portail de labs à la demande pour VMware Cloud Director.</p><p>Choisissez un lab, démarrez-le, utilisez son bureau Windows dans le navigateur.</p>
+<figure><img src="/assets/medias/klab-tableau-de-bord-clair-fr.png" alt="Catalogue de labs" loading="lazy"><figcaption>Catalogue de labs</figcaption></figure>
+<div class="tw"><table><thead><tr><th>Fonction</th><th>Usage</th></tr></thead><tbody><tr><td>Catalogue</td><td>les labs ouverts à votre groupe</td></tr><tr><td>Démarrage</td><td>suivi en direct, file d'attente si tout est pris</td></tr><tr><td>Bureau</td><td>bureau Windows du lab dans le navigateur</td></tr><tr><td>Accès</td><td>adresses et mots de passe des machines du lab</td></tr><tr><td>Snapshots</td><td>créer, revenir, supprimer</td></tr><tr><td>Administration</td><td>sessions, file d'attente, fiches des labs</td></tr></tbody></table></div>
+<div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/klab/configuration/">Configuration requise</a><a href="/fr/manuels/klab/installer/">Installer klab</a><a href="/fr/manuels/klab/utiliser-un-lab/">Démarrer et utiliser un lab</a></div><div class="pn"><span></span><a href="/fr/manuels/klab/configuration/" style="text-align:right"><span>Suivant</span>Configuration requise</a></div></article></div>
+</div>
+<footer><div class="w">
+  <p class="note-f">Toutes les applis présentées sont des logiciels libres sous licence AGPL-3.0-or-later. Les mesures citées proviennent de la documentation publiée avec chaque projet.</p>
+  <div class="cols">
+    <div><h5>Télécharger</h5><a data-kr="kabel" href="https://github.com/komavil/kabel/releases/tag/v0.0.1-alpha">kabel <span data-kv="kabel">0.0.1-alpha</span></a><a data-kr="kom" href="https://github.com/komavil/kom/releases/tag/v0.0.1-alpha">kom <span data-kv="kom">0.0.1-alpha</span></a><a data-kr="kconnect" href="https://github.com/komavil/kconnect/releases/tag/v0.0.1-alpha">kconnect <span data-kv="kconnect">0.0.1-alpha</span></a><a data-kr="ask" href="https://github.com/komavil/ask/releases/tag/v0.0.1-alpha">ask <span data-kv="ask">0.0.1-alpha</span></a></div>
+    <div><h5>Bientôt</h5><a href="/fr/kstore/">kstore</a><a href="/fr/kyslog/">kyslog</a><a href="/fr/kisk/">kisk</a><a href="/fr/kastel/">kastel</a><a href="/fr/kbmc/">kbmc</a><a href="/fr/kassette/">kassette</a><a href="/fr/kigrate/">kigrate</a><a href="/fr/kstore-vcenter/">kstore-vcenter</a><a href="/fr/konfora/">konfora</a><a href="/fr/kertivo/">kertivo</a><a href="/fr/kartovia/">kartovia</a><a href="/fr/kompendo/">kompendo</a><a href="/fr/ksignet/">ksignet</a><a href="/fr/kliche/">kliche</a><a href="/fr/kuvago/">kuvago</a><a href="/fr/klab/">klab</a></div>
+    <div><h5>komavil</h5><a href="/fr/a-propos/">À propos</a><a href="/fr/ports/">Ports</a><a href="/fr/licences/">Licences et confidentialité</a><a href="/fr/recherche/">Recherche</a><a href="mailto:info@komavil.eu">Contact</a></div>
+  </div>
+  <div class="legal"><span>komavil · logiciels libres, code source sur GitHub</span><span><a href="/fr/" lang="fr">Français</a> · <a href="/en/" lang="en">English</a></span></div>
+</div></footer>
+<script type="application/json" id="k-rel">{"kabel":{"v":"0.0.1-alpha","o":"komavil"},"kom":{"v":"0.0.1-alpha","o":"komavil"},"kconnect":{"v":"0.0.1-alpha","o":"komavil"},"ask":{"v":"0.0.1-alpha","o":"komavil"}}</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
