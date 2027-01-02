@@ -20,7 +20,7 @@
 <meta property="og:description" content="Créez le premier compte administrateur avec le code de premier accès.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kisk/premiere-connexion/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-premier-demarrage-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-premier-demarrage-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,12 +47,12 @@
 <ul><li>Le code de premier accès : affiché par <code>installer.sh</code>, dans <code>docker logs kisk</code>, ou dans le fichier <code>&lt;données&gt;/secrets/enroll-code</code>.</li><li>Une application d'authentification TOTP, si vous activez la double authentification.</li></ul>
 <h2 id="les-etapes-de-l-assistant">Les étapes de l'assistant</h2>
 <ol><li>Ouvrez l'URL de kisk. Choisissez la langue et le thème en haut de l'assistant si besoin.</li><li><strong>Code de premier accès</strong> : saisissez le code, puis cliquez sur <strong>Continuer</strong>.</li></ol>
-<figure><img src="/assets/medias/kisk-premier-demarrage-fr.png" alt="Étape 1 : le code de premier accès" loading="lazy"><figcaption>Étape 1 : le code de premier accès</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kisk-premier-demarrage-clair-fr.png" alt="Étape 1 : le code de premier accès" loading="lazy"><img class="im-d" src="/assets/medias/kisk-premier-demarrage-sombre-fr.png" alt="Étape 1 : le code de premier accès" loading="lazy"><figcaption>Étape 1 : le code de premier accès</figcaption></figure>
 <ol start="3" style="counter-reset:s 2"><li><strong>Compte administrateur</strong> : gardez l'identifiant proposé (<code>kisk-admin</code>) ou changez-le, puis saisissez le mot de passe (12 caractères minimum) et sa confirmation.</li><li><strong>Double authentification</strong> : facultative, recommandée. Scannez le QR code ou saisissez la clé secrète affichée à côté, puis le code à 6 chiffres. Décochez <strong>Activer la double authentification (TOTP)</strong> pour un mot de passe seul : vous pourrez l'activer plus tard dans <strong>Mon compte</strong>.</li><li><strong>Accès centralisé</strong> : facultatif. Reliez kisk à Keycloak ou à Active Directory, ou cliquez sur <strong>Passer</strong>.</li><li><strong>Terminé</strong> : l'assistant récapitule le compte et la commande de secours.</li></ol>
 <p>L'assistant propose aussi <strong>Restaurer une sauvegarde</strong> : un fichier <code>.kbak</code> ou une destination de sauvegarde, avec sa phrase de passe.</p>
 <h2 id="verifier">Vérifier</h2>
 <p>La connexion demande l'identifiant et le mot de passe, puis le code TOTP si la double authentification est active. Le tableau de bord s'affiche ensuite.</p>
-<figure><img src="/assets/medias/kisk-connexion-fr.png" alt="Écran de connexion de kisk" loading="lazy"><figcaption>Écran de connexion de kisk</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kisk-connexion-clair-fr.png" alt="Écran de connexion de kisk" loading="lazy"><img class="im-d" src="/assets/medias/kisk-connexion-sombre-fr.png" alt="Écran de connexion de kisk" loading="lazy"><figcaption>Écran de connexion de kisk</figcaption></figure>
 <h2 id="langue">Langue</h2>
 <p>Choisissez le français ou l'anglais dans le menu utilisateur ou sur l'écran de connexion. Par défaut, kisk suit la langue du navigateur.</p>
 <h2 id="mot-de-passe-perdu">Mot de passe perdu</h2>

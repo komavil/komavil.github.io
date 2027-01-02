@@ -20,7 +20,7 @@
 <meta property="og:description" content="Give a block disk to a hypervisor or a server.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kstore/iscsi-nvme/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-cible-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-cible-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,16 +47,16 @@
 <ul><li>A block volume.</li><li>The client initiator identifier: IQN for iSCSI, NQN for NVMe.</li></ul>
 <h2 id="create-an-iscsi-target">Create an iSCSI target</h2>
 <ol><li>Open <strong>Shares › iSCSI / NVMe</strong>.</li><li>Click <strong>New target</strong>, choose <strong>iSCSI target</strong>, then attach the block volume.</li></ol>
-<figure><img src="/assets/medias/kstore-dlg-cible-en.png" alt="&quot;New target&quot; wizard, Type step" loading="lazy"><figcaption>"New target" wizard, Type step</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-dlg-cible-clair-en.png" alt="&quot;New target&quot; wizard, Type step" loading="lazy"><img class="im-d" src="/assets/medias/kstore-dlg-cible-sombre-en.png" alt="&quot;New target&quot; wizard, Type step" loading="lazy"><figcaption>"New target" wizard, Type step</figcaption></figure>
 <ol start="3" style="counter-reset:s 2"><li>Allow the client initiator.</li><li>Turn on CHAP or mutual CHAP if needed.</li><li>Review the plan, then apply it.</li></ol>
 <h2 id="create-an-nvme-over-tcp-subsystem">Create an NVMe over TCP subsystem</h2>
 <ol><li>In <strong>Shares › iSCSI / NVMe</strong>, create an NVMe subsystem.</li><li>Attach the block volume and allow the client host.</li><li>Review the plan, then apply it.</li></ol>
 <h2 id="check-that-it-worked">Check that it worked</h2>
 <p>On the client, run a discovery against the kstore address: the target or subsystem appears, and the disk shows up after connecting.</p>
-<figure><img src="/assets/medias/kstore-bloc-en.png" alt="Shares › iSCSI / NVMe: an iSCSI target with its LUN" loading="lazy"><figcaption>Shares › iSCSI / NVMe: an iSCSI target with its LUN</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-bloc-clair-en.png" alt="Shares › iSCSI / NVMe: an iSCSI target with its LUN" loading="lazy"><img class="im-d" src="/assets/medias/kstore-bloc-sombre-en.png" alt="Shares › iSCSI / NVMe: an iSCSI target with its LUN" loading="lazy"><figcaption>Shares › iSCSI / NVMe: an iSCSI target with its LUN</figcaption></figure>
 <h2 id="pool-capacity-from-several-machines">Pool capacity from several machines</h2>
 <p>A head node can pool its own disks with disks exported over iSCSI by member nodes, and serve them on one address. Two aggregates can form an active / passive cluster. This is set in <strong>Network and cluster › Aggregation</strong>.</p>
-<figure><img src="/assets/medias/kstore-agregation-en.png" alt="Network and cluster › Aggregation" loading="lazy"><figcaption>Network and cluster › Aggregation</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-agregation-clair-en.png" alt="Network and cluster › Aggregation" loading="lazy"><img class="im-d" src="/assets/medias/kstore-agregation-sombre-en.png" alt="Network and cluster › Aggregation" loading="lazy"><figcaption>Network and cluster › Aggregation</figcaption></figure>
 <div class="seealso"><h2>See also</h2><a href="/en/manuals/kstore/create-volume/">Create a volume</a><a href="/en/manuals/kstore/high-availability/">High availability</a></div><div class="pn"><a href="/en/manuals/kstore/share-nfs-smb/"><span>Previous</span>Share over NFS and SMB</a><a href="/en/manuals/kstore/s3-replication/" style="text-align:right"><span>Next</span>S3 object storage and off-site replication</a></div></article></div>
 </div>
 <footer><div class="w">

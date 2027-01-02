@@ -20,7 +20,7 @@
 <meta property="og:description" content="Donnez un disque bloc à un hyperviseur ou à un serveur.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kstore/iscsi-nvme/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-cible-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-cible-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,16 +47,16 @@
 <ul><li>Un volume bloc.</li><li>L'identifiant de l'initiateur du client : IQN pour iSCSI, NQN pour NVMe.</li></ul>
 <h2 id="creer-une-cible-iscsi">Créer une cible iSCSI</h2>
 <ol><li>Ouvrez <strong>Partages › iSCSI / NVMe</strong>.</li><li>Cliquez sur <strong>Nouvelle cible</strong>, choisissez <strong>Cible iSCSI</strong>, puis associez-lui le volume bloc.</li></ol>
-<figure><img src="/assets/medias/kstore-dlg-cible-fr.png" alt="Assistant « Nouvelle cible », étape Type" loading="lazy"><figcaption>Assistant « Nouvelle cible », étape Type</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-dlg-cible-clair-fr.png" alt="Assistant « Nouvelle cible », étape Type" loading="lazy"><img class="im-d" src="/assets/medias/kstore-dlg-cible-sombre-fr.png" alt="Assistant « Nouvelle cible », étape Type" loading="lazy"><figcaption>Assistant « Nouvelle cible », étape Type</figcaption></figure>
 <ol start="3" style="counter-reset:s 2"><li>Autorisez l'initiateur du client.</li><li>Activez, si besoin, CHAP ou CHAP mutuel.</li><li>Relisez le plan, puis appliquez-le.</li></ol>
 <h2 id="creer-un-sous-systeme-nvme-over-tcp">Créer un sous-système NVMe over TCP</h2>
 <ol><li>Dans <strong>Partages › iSCSI / NVMe</strong>, créez un sous-système NVMe.</li><li>Associez le volume bloc et autorisez l'hôte du client.</li><li>Relisez le plan, puis appliquez-le.</li></ol>
 <h2 id="verifier">Vérifier</h2>
 <p>Sur le client, lancez une découverte vers l'adresse de kstore : la cible ou le sous-système apparaît, et le disque se présente après connexion.</p>
-<figure><img src="/assets/medias/kstore-bloc-fr.png" alt="Partages › iSCSI / NVMe : une cible iSCSI avec sa LUN" loading="lazy"><figcaption>Partages › iSCSI / NVMe : une cible iSCSI avec sa LUN</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-bloc-clair-fr.png" alt="Partages › iSCSI / NVMe : une cible iSCSI avec sa LUN" loading="lazy"><img class="im-d" src="/assets/medias/kstore-bloc-sombre-fr.png" alt="Partages › iSCSI / NVMe : une cible iSCSI avec sa LUN" loading="lazy"><figcaption>Partages › iSCSI / NVMe : une cible iSCSI avec sa LUN</figcaption></figure>
 <h2 id="agreger-la-capacite-de-plusieurs-machines">Agréger la capacité de plusieurs machines</h2>
 <p>Un nœud de tête peut regrouper ses propres disques avec des disques exportés en iSCSI par des nœuds membres, et servir le tout sur une seule adresse. Deux agrégats peuvent former une grappe actif / passif. Ce réglage se trouve dans <strong>Réseau et cluster › Agrégation</strong>.</p>
-<figure><img src="/assets/medias/kstore-agregation-fr.png" alt="Réseau et cluster › Agrégation" loading="lazy"><figcaption>Réseau et cluster › Agrégation</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-agregation-clair-fr.png" alt="Réseau et cluster › Agrégation" loading="lazy"><img class="im-d" src="/assets/medias/kstore-agregation-sombre-fr.png" alt="Réseau et cluster › Agrégation" loading="lazy"><figcaption>Réseau et cluster › Agrégation</figcaption></figure>
 <div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/kstore/creer-volume/">Créer un volume</a><a href="/fr/manuels/kstore/haute-disponibilite/">Haute disponibilité</a></div><div class="pn"><a href="/fr/manuels/kstore/partager-nfs-smb/"><span>Précédent</span>Partager en NFS et SMB</a><a href="/fr/manuels/kstore/replication-s3/" style="text-align:right"><span>Suivant</span>Stockage objet S3 et réplication hors site</a></div></article></div>
 </div>
 <footer><div class="w">

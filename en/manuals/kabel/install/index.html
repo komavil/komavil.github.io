@@ -20,7 +20,7 @@
 <meta property="og:description" content="Install kabel on Windows or Android, or host the web app.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kabel/install/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kabel-premier-lancement-maj-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kabel-premier-lancement-maj-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -54,10 +54,10 @@
 <ol><li>Download <code>kabel-0.0.1-alpha-android.apk</code> to the phone. Android 8.0 or later, arm64 or armv7.</li><li>Allow installs from unknown sources.</li><li>Open the APK and install it.</li><li>On the first tap on <strong>Connect</strong>, grant the <strong>Nearby devices</strong> permission.</li></ol>
 <h2 id="on-first-launch">On first launch</h2>
 <p>kabel asks whether it may check for updates every 24 hours. Answer <strong>Yes</strong> or <strong>No</strong>; you can change the choice later in <strong>About</strong>.</p>
-<figure><img src="/assets/medias/kabel-premier-lancement-maj-en.png" alt="Question asked on first launch" loading="lazy"><figcaption>Question asked on first launch</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kabel-premier-lancement-maj-clair-en.png" alt="Question asked on first launch" loading="lazy"><img class="im-d" src="/assets/medias/kabel-premier-lancement-maj-sombre-en.png" alt="Question asked on first launch" loading="lazy"><figcaption>Question asked on first launch</figcaption></figure>
 <h2 id="web-app">Web app</h2>
 <p>Host <code>kabel-0.0.1-alpha-web.tar.gz</code>, or the Docker image built from the repository, behind HTTPS. Web Bluetooth requires HTTPS. In a browser without Web Bluetooth, a banner says so: the preview and PNG export stay available.</p>
-<figure><img src="/assets/medias/kabel-sans-bluetooth-en.png" alt="Browser without Web Bluetooth: warning banner" loading="lazy"><figcaption>Browser without Web Bluetooth: warning banner</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kabel-sans-bluetooth-clair-en.png" alt="Browser without Web Bluetooth: warning banner" loading="lazy"><img class="im-d" src="/assets/medias/kabel-sans-bluetooth-sombre-en.png" alt="Browser without Web Bluetooth: warning banner" loading="lazy"><figcaption>Browser without Web Bluetooth: warning banner</figcaption></figure>
 <h2 id="check-the-downloaded-file">Check the downloaded file</h2>
 <p>On Linux: <code>sha256sum -c SHA256SUMS-windows</code>. On Windows: <code>Get-FileHash -Algorithm SHA256 &lt;file&gt;</code>, then compare with the <code>SHA256SUMS</code> file.</p>
 <div class="note w"><b>Important</b>Until code signing is granted, Windows executables are not Authenticode-signed. Check the SHA-256 checksum.</div>

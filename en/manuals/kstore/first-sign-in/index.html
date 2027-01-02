@@ -20,7 +20,7 @@
 <meta property="og:description" content="Create the local admin account with the code shown on the console.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kstore/first-sign-in/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-enrolement-code-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-enrolement-code-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,15 +47,15 @@
 <ul><li>The machine console shows an <code>https://&lt;address&gt;/</code> address and, when no administrator password was given at deployment, a first access code.</li><li>A TOTP authenticator app on your phone, if you turn on two-factor authentication (recommended).</li></ul>
 <h2 id="enroll-the-administrator">Enroll the administrator</h2>
 <ol><li>Open the address shown in a browser.</li><li>Accept the machine certificate. kstore generates its own certificate at installation.</li><li>The <strong>First boot wizard</strong> opens. Enter the first access code shown on the console.</li></ol>
-<figure><img src="/assets/medias/kstore-enrolement-code-en.png" alt="&quot;First access code&quot; step" loading="lazy"><figcaption>"First access code" step</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-enrolement-code-clair-en.png" alt="&quot;First access code&quot; step" loading="lazy"><img class="im-d" src="/assets/medias/kstore-enrolement-code-sombre-en.png" alt="&quot;First access code&quot; step" loading="lazy"><figcaption>"First access code" step</figcaption></figure>
 <ol start="4" style="counter-reset:s 3"><li><strong>Administrator account</strong>: keep the user name (<code>kstore-admin</code>) or change it, enter the password (12 characters minimum) and its confirmation. <strong>Enable two-factor authentication (TOTP)</strong> is recommended; unticked, the account signs in with user name and password. Click <strong>Continue</strong>.</li><li><strong>Two-factor authentication</strong>, if ticked: scan the QR code with your authenticator app, or type the secret shown next to it, then the 6-digit code.</li><li><strong>Machine</strong>: check the machine name and the time zone, then click <strong>Save</strong> or <strong>Keep these values</strong>. The <strong>Backup</strong> and <strong>Central access</strong> (Keycloak, Active Directory) steps can be skipped and set later.</li></ol>
-<figure><img src="/assets/medias/kstore-apres-enrolement-en.png" alt="&quot;Machine&quot; step: hostname and time zone" loading="lazy"><figcaption>"Machine" step: hostname and time zone</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-apres-enrolement-clair-en.png" alt="&quot;Machine&quot; step: hostname and time zone" loading="lazy"><img class="im-d" src="/assets/medias/kstore-apres-enrolement-sombre-en.png" alt="&quot;Machine&quot; step: hostname and time zone" loading="lazy"><figcaption>"Machine" step: hostname and time zone</figcaption></figure>
 <div class="note"><b>Note</b>To put a backed-up machine back in place, click <strong>Restore a backup</strong> at the <strong>Administrator account</strong> step, after the code: see <strong>Back up and restore kstore</strong>.</div>
 <p>With an account prepared at deployment (OVA properties or configuration file), the code step does not appear: enter the account's user name and password, then turn on two-factor authentication if the matching property is ticked.</p>
 <div class="note w"><b>Important</b>The hostname becomes the NetBIOS name when joining a domain: 15 characters maximum. Set it now.</div>
 <h2 id="check-that-it-worked">Check that it worked</h2>
 <p>The sign-in screen asks for the user name and password, then the 6-digit TOTP code when two-factor authentication is on. Once signed in, the <strong>Dashboard</strong> appears.</p>
-<figure><img src="/assets/medias/kstore-connexion-en.png" alt="kstore sign-in screen" loading="lazy"><figcaption>kstore sign-in screen</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-connexion-clair-en.png" alt="kstore sign-in screen" loading="lazy"><img class="im-d" src="/assets/medias/kstore-connexion-sombre-en.png" alt="kstore sign-in screen" loading="lazy"><figcaption>kstore sign-in screen</figcaption></figure>
 <h2 id="the-break-glass-account">The break-glass account</h2>
 <p>This local account is always available, even when Keycloak or Active Directory are configured. It is your break-glass account.</p>
 <div class="note w"><b>Important</b>Lost account: on the machine's screen, press <strong>Enter</strong>, log in as <code>root</code>, then choose <strong>Reset administrator access</strong>.</div>

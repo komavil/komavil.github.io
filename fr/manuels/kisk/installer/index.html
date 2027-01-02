@@ -20,7 +20,7 @@
 <meta property="og:description" content="Installez le serveur kisk sur un hôte Docker.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kisk/installer/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-premier-demarrage-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-premier-demarrage-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -56,7 +56,7 @@ cd kisk/deploiement</code></pre>
 <p><code>installer.sh</code> crée <code>.env</code> (droits 0600) depuis <code>.env.exemple</code>, avec <code>KISK_URL</code> à <code>http://&lt;IP de l&#x27;hôte&gt;:8099</code> par défaut et un <code>KISK_TOKEN</code> aléatoire. Il télécharge l'image <code>ghcr.io/komavil/kisk</code> et démarre la pile.</p>
 <h2 id="verifier">Vérifier</h2>
 <p>Ouvrez l'URL affichée : l'assistant de premier démarrage demande le code de premier accès.</p>
-<figure><img src="/assets/medias/kisk-premier-demarrage-fr.png" alt="Assistant de premier démarrage, étape « Code de premier accès »" loading="lazy"><figcaption>Assistant de premier démarrage, étape « Code de premier accès »</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kisk-premier-demarrage-clair-fr.png" alt="Assistant de premier démarrage, étape « Code de premier accès »" loading="lazy"><img class="im-d" src="/assets/medias/kisk-premier-demarrage-sombre-fr.png" alt="Assistant de premier démarrage, étape « Code de premier accès »" loading="lazy"><figcaption>Assistant de premier démarrage, étape « Code de premier accès »</figcaption></figure>
 <h2 id="sans-le-script">Sans le script</h2>
 <ol><li>Copiez <code>deploiement/docker-compose.yml</code> et <code>.env.exemple</code>, renommé en <code>.env</code>.</li><li>Renseignez <code>KISK_URL</code> et <code>KISK_TOKEN</code>.</li><li>Lancez <code>docker compose up -d</code>. Le code de premier accès est dans <code>docker logs kisk</code>, ligne « Code de premier accès / First access code ».</li></ol>
 <p>Pour construire l'image depuis les sources : <code>./installer.sh --source</code>.</p>

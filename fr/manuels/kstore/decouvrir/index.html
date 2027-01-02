@@ -20,7 +20,7 @@
 <meta property="og:description" content="Ce que fait kstore, comment il est construit et par où commencer.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kstore/decouvrir/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-tableau-de-bord-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-tableau-de-bord-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,7 +47,7 @@
 <h2 id="le-principe-plan-puis-application">Le principe : plan, puis application</h2>
 <p>Chaque modification suit le même chemin : vous décrivez l'état voulu, kstore calcule un <strong>plan</strong>, vous le relisez, puis vous l'<strong>appliquez</strong>. Si une étape échoue, kstore défait tout ce qui a déjà été fait.</p>
 <div class="note"><b>Remarque</b>Les étapes destructives demandent de saisir le nom de l'objet, et parfois un code TOTP.</div>
-<figure><img src="/assets/medias/kstore-tableau-de-bord-fr.png" alt="Tableau de bord de kstore : capacité, santé, disques et services de partage" loading="lazy"><figcaption>Tableau de bord de kstore : capacité, santé, disques et services de partage</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-tableau-de-bord-clair-fr.png" alt="Tableau de bord de kstore : capacité, santé, disques et services de partage" loading="lazy"><img class="im-d" src="/assets/medias/kstore-tableau-de-bord-sombre-fr.png" alt="Tableau de bord de kstore : capacité, santé, disques et services de partage" loading="lazy"><figcaption>Tableau de bord de kstore : capacité, santé, disques et services de partage</figcaption></figure>
 <h2 id="ce-que-contient-kstore">Ce que contient kstore</h2>
 <div class="tw"><table><thead><tr><th>Domaine</th><th>Fonctions</th></tr></thead><tbody><tr><td>Stockage</td><td>SMART, LVM avec pools fins, ext4 et XFS, RAID mdadm, ZFS, instantanés, quotas, compression, déduplication, cache SSD</td></tr><tr><td>Partages</td><td>NFS v3 et v4.2, SMB, iSCSI (LIO), NVMe over TCP, passerelle compatible S3, réplication hors site</td></tr><tr><td>Accès</td><td>Utilisateurs et groupes locaux, Active Directory, Keycloak / OpenID Connect, jetons d'API, journal d'audit</td></tr><tr><td>Haute disponibilité</td><td>Actif / passif, actif / actif avec témoin, trois nœuds</td></tr><tr><td>Exploitation</td><td>Mises à jour, journaux, alertes par e-mail, métriques Prometheus, matériel QNAP</td></tr></tbody></table></div>
 <h2 id="comment-kstore-est-construit">Comment kstore est construit</h2>

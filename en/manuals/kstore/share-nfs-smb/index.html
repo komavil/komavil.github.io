@@ -20,7 +20,7 @@
 <meta property="og:description" content="Make a volume available to Linux servers and Windows workstations.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kstore/share-nfs-smb/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-partage-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-partage-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,13 +47,13 @@
 <ul><li>A mounted file volume.</li><li>For SMB with directory accounts: kstore joined to Active Directory.</li></ul>
 <h2 id="create-a-share">Create a share</h2>
 <ol><li>Open <strong>Shares › NFS / SMB shares</strong>.</li><li>Click <strong>New share</strong>, choose <strong>SMB share</strong> or <strong>NFS export</strong>, then the volume.</li></ol>
-<figure><img src="/assets/medias/kstore-dlg-partage-en.png" alt="&quot;New share&quot; wizard, Type step" loading="lazy"><figcaption>"New share" wizard, Type step</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-dlg-partage-clair-en.png" alt="&quot;New share&quot; wizard, Type step" loading="lazy"><img class="im-d" src="/assets/medias/kstore-dlg-partage-sombre-en.png" alt="&quot;New share&quot; wizard, Type step" loading="lazy"><figcaption>"New share" wizard, Type step</figcaption></figure>
 <ol start="3" style="counter-reset:s 2"><li>For NFS, enter the allowed clients and the version: v3 or v4.2.</li><li>For SMB, name the share and set permissions: local users or Active Directory groups, through POSIX ACLs.</li><li>Review the plan, then apply it.</li></ol>
 <h2 id="check-that-it-worked">Check that it worked</h2>
 <p>From a Linux client, mount the NFS export:</p>
 <pre><code>sudo mount -t nfs &lt;address&gt;:/srv/kstore/&lt;volume&gt; /mnt</code></pre>
 <p>From Windows, open <code>\\&lt;address&gt;\&lt;share&gt;</code> in Explorer.</p>
-<figure><img src="/assets/medias/kstore-partages-en.png" alt="Shares › NFS / SMB shares: one SMB share and one NFS export" loading="lazy"><figcaption>Shares › NFS / SMB shares: one SMB share and one NFS export</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-partages-clair-en.png" alt="Shares › NFS / SMB shares: one SMB share and one NFS export" loading="lazy"><img class="im-d" src="/assets/medias/kstore-partages-sombre-en.png" alt="Shares › NFS / SMB shares: one SMB share and one NFS export" loading="lazy"><figcaption>Shares › NFS / SMB shares: one SMB share and one NFS export</figcaption></figure>
 <h2 id="share-a-subfolder">Share a subfolder</h2>
 <p>The <strong>Subfolder</strong> field of the wizard limits a share or an export to one folder of the volume; it is created if it does not exist. Left empty, the share covers the whole volume.</p>
 <ul><li><strong>NFS export of a subfolder</strong>: the client cannot reach the rest of the volume. In return, a file that is open and then moved to another folder gives the "Stale file handle" error.</li><li><strong>SMB share of a subfolder</strong>: at every connection, kstore checks that the shared folder really is a folder of the volume and not a link put in its place; otherwise the connection is refused and the refusal is written to the machine's log (<code>kstore-partage</code>). Links that lead out of the share are never followed.</li></ul>

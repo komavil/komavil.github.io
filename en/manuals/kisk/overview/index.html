@@ -20,7 +20,7 @@
 <meta property="og:description" content="What kisk does and how the scanner, the server and the interface work together.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kisk/overview/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-tableau-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-tableau-de-bord-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,7 +47,7 @@
 <h2 id="how-it-works">How it works</h2>
 <pre><code>USB drive / SD card ──► scanner (on the PC where the drive is plugged in) ──► kisk ──► web interface</code></pre>
 <ol><li><strong>The scanner</strong> finds the plugged-in USB and SD drives, reads their partitions <strong>read-only</strong>, lists files and folders (path, size, date) and sends the compressed report. Nothing is ever written to the scanned drives.</li><li><strong>The server</strong> identifies the drive (transport, vendor, model and <strong>serial number</strong>, otherwise file-system UUIDs), gives it a permanent <code>KD-0001</code> code the first time, and replaces the index on every new scan. The name, location, notes, tags and colour set in the interface are kept.</li><li><strong>The web interface</strong> shows the dashboard, the drive list, each drive's record, search, labels and scanner help.</li></ol>
-<figure><img src="/assets/medias/kisk-tableau-en.png" alt="Dashboard: listed disks, indexed files, breakdown by category and latest scans" loading="lazy"><figcaption>Dashboard: listed disks, indexed files, breakdown by category and latest scans</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kisk-tableau-de-bord-clair-en.png" alt="Dashboard: listed disks, indexed files, breakdown by category and latest scans" loading="lazy"><img class="im-d" src="/assets/medias/kisk-tableau-de-bord-sombre-en.png" alt="Dashboard: listed disks, indexed files, breakdown by category and latest scans" loading="lazy"><figcaption>Dashboard: listed disks, indexed files, breakdown by category and latest scans</figcaption></figure>
 <h2 id="measured-performance">Measured performance</h2>
 <p>On a small virtual machine, importing a drive with <strong>one million files</strong> takes about 29 s (350 MB RAM peak, 165 MB database). A search takes about 0.3 s.</p>
 <div class="seealso"><h2>See also</h2><a href="/en/manuals/kisk/install/">Install with Docker Compose</a><a href="/en/manuals/kisk/scan-drive/">Scan a drive</a><a href="/en/manuals/kisk/labels/">Print labels</a></div><div class="pn"><span></span><a href="/en/manuals/kisk/install/" style="text-align:right"><span>Next</span>Install with Docker Compose</a></div></article></div>

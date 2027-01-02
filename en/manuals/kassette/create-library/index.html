@@ -20,7 +20,7 @@
 <meta property="og:description" content="A library, its drives, its cartridges and its iSCSI target in a single form.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kassette/create-library/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kassette-bibliotheques.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kassette-bibliotheques-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,13 +47,13 @@
 <ul><li>Note the IQN of the initiator of each backup server. On Windows, it is shown under <strong>iSCSI Initiator › Configuration</strong>.</li></ul>
 <h2 id="create">Create</h2>
 <ol><li>On the <strong>Dashboard</strong> or the <strong>Libraries</strong> tab, click <strong>New library</strong>.</li></ol>
-<figure><img src="/assets/medias/kassette-bibliotheques.png" alt="Libraries tab and New library button" loading="lazy"><figcaption>Libraries tab and New library button</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kassette-bibliotheques-clair-en.png" alt="Libraries tab and New library button" loading="lazy"><img class="im-d" src="/assets/medias/kassette-bibliotheques-sombre-en.png" alt="Libraries tab and New library button" loading="lazy"><figcaption>Libraries tab and New library button</figcaption></figure>
 <ol start="2" style="counter-reset:s 1"><li>Enter the <strong>Name</strong>: lowercase letters, digits and hyphens.</li><li>Choose the <strong>Profile</strong>: <strong>IBM TS3500 (03584L32) + IBM ULT3580 drives</strong> or <strong>Generic changer + IBM ULT3580 drives</strong>.</li><li>Choose the <strong>LTO generation</strong> and the number of <strong>Drives</strong>, <strong>Storage slots</strong> and <strong>I/E slots</strong>.</li><li>Set the <strong>Cartridge capacity (MB)</strong> and the <strong>Compression</strong>.</li><li>For data cartridges, enter the <strong>Barcode prefix</strong>, the <strong>First number</strong> and the <strong>Count</strong>. Add <strong>Cleaning cartridges</strong> if needed.</li><li>Under <strong>iSCSI initiators</strong>, click <strong>Add an initiator</strong>, enter the <strong>Initiator name (IQN)</strong> and tick <strong>CHAP</strong>.</li><li>Click <strong>Create</strong>.</li><li>Write down the <strong>New CHAP secrets</strong> shown: they are needed to configure the initiator of each backup server.</li></ol>
 <div class="note"><b>Note</b>The generated CHAP secrets (16 characters) are shown only once. Afterwards, <strong>Show CHAP secrets</strong> displays them again after the TOTP code (or the password).</div>
 <div class="note w"><b>Important</b>A library without an initiator is not exported: the interface shows <strong>not exported (no initiator)</strong>.</div>
 <h2 id="check">Check</h2>
 <ul><li>The library page shows the robot view. While starting, it shows <strong>Starting the library…</strong> with a progress bar (running daemons, then the iSCSI export).</li><li>The <strong>iSCSI export</strong> section gives the target name (<code>&lt;base name&gt;.&lt;name&gt;</code>), the LUNs (changer on LUN 0, drives on LUN 1 to n) and the session state of each initiator.</li></ul>
-<figure><img src="/assets/medias/kassette-robot-en.png" alt="Library page: robot view, identity and iSCSI export with the session of each initiator" loading="lazy"><figcaption>Library page: robot view, identity and iSCSI export with the session of each initiator</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kassette-robot-clair-en.png" alt="Library page: robot view, identity and iSCSI export with the session of each initiator" loading="lazy"><img class="im-d" src="/assets/medias/kassette-robot-sombre-en.png" alt="Library page: robot view, identity and iSCSI export with the session of each initiator" loading="lazy"><figcaption>Library page: robot view, identity and iSCSI export with the session of each initiator</figcaption></figure>
 <p>Creating a library starts only its own daemons and target: other libraries and their sessions carry on without interruption.</p>
 <h2 id="barcodes">Barcodes</h2>
 <p>A barcode is 8 characters long, for example <code>KAS001L9</code>. The suffix depends on the generation and the type:</p>

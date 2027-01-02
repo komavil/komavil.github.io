@@ -20,7 +20,7 @@
 <meta property="og:description" content="Create the administrator account with the first access code.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kyslog/first-sign-in/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-premier-demarrage-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-premier-demarrage-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,14 +47,14 @@
 <ul><li>The first access code, printed by <code>installer.sh</code>, in <code>docker logs kyslog</code> or in the <code>secrets/enroll-code</code> file of the data folder.</li><li>A TOTP authenticator app, if you turn on two-factor authentication.</li></ul>
 <h2 id="the-wizard-steps">The wizard steps</h2>
 <ol><li>Open <code>http://&lt;host&gt;:8080</code>. Pick the language and theme at the top of the wizard if needed.</li><li><strong>First access code</strong>: enter the code, then click <strong>Continue</strong>. The code proves that you administer the host running kyslog.</li></ol>
-<figure><img src="/assets/medias/kyslog-premier-demarrage-en.png" alt="Step 1: the first access code" loading="lazy"><figcaption>Step 1: the first access code</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kyslog-premier-demarrage-clair-en.png" alt="Step 1: the first access code" loading="lazy"><img class="im-d" src="/assets/medias/kyslog-premier-demarrage-sombre-en.png" alt="Step 1: the first access code" loading="lazy"><figcaption>Step 1: the first access code</figcaption></figure>
 <ol start="3" style="counter-reset:s 2"><li><strong>Administrator account</strong>: keep the suggested user name (<code>kyslog-admin</code>) or change it, then enter the password (12 characters minimum) and its confirmation. This local account stays usable if Keycloak or the directory is unavailable.</li><li><strong>Two-factor authentication</strong>: optional, recommended. Scan the QR code with your authenticator app or type the secret key shown next to it, then the 6-digit code. Untick <strong>Enable two-factor authentication (TOTP)</strong> for a password only: you can turn it on later in <strong>My account</strong>.</li><li><strong>Central access</strong>: optional. Connect kyslog to Keycloak or Active Directory, or click <strong>Skip</strong>.</li><li><strong>Done</strong>: the wizard sums up the account, two-factor authentication and the recovery command.</li></ol>
 <div class="note w"><b>Important</b>The TOTP secret key is shown only during the wizard. Keep the password and the authenticator app somewhere safe.</div>
 <h2 id="restore-instead-of-creating">Restore instead of creating</h2>
 <p>The wizard also offers <strong>Restore a backup</strong>: pick a <code>.kbak</code> file or a backup destination, enter the passphrase, and kyslog starts again from the saved state (see <strong>Application backup</strong>).</p>
 <h2 id="check-that-it-worked">Check that it worked</h2>
 <p>You land on the <strong>Dashboard</strong>. The top banner shows the address, the listening ports and the service state. On later sign-ins, the sign-in screen asks for the user name and password, then the TOTP code when two-factor authentication is on.</p>
-<figure><img src="/assets/medias/kyslog-connexion-en.png" alt="kyslog sign-in screen" loading="lazy"><figcaption>kyslog sign-in screen</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kyslog-connexion-clair-en.png" alt="kyslog sign-in screen" loading="lazy"><img class="im-d" src="/assets/medias/kyslog-connexion-sombre-en.png" alt="kyslog sign-in screen" loading="lazy"><figcaption>kyslog sign-in screen</figcaption></figure>
 <h2 id="next-step">Next step</h2>
 <p>Add Keycloak or Active Directory in <strong>Administration › Access &amp; security</strong>, then configure log sending.</p>
 <div class="seealso"><h2>See also</h2><a href="/en/manuals/kyslog/access/">Configure access</a><a href="/en/manuals/kyslog/send-logs/">Send logs to kyslog</a></div><div class="pn"><a href="/en/manuals/kyslog/install/"><span>Previous</span>Install with Docker Compose</a><a href="/en/manuals/kyslog/send-logs/" style="text-align:right"><span>Next</span>Send logs to kyslog</a></div></article></div>

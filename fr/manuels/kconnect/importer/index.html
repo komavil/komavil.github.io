@@ -20,7 +20,7 @@
 <meta property="og:description" content="Reprenez vos sessions PuTTY et vos sites FileZilla en quelques clics.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kconnect/importer/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-importer-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-importer-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,7 +47,7 @@
 <div class="tw"><table><thead><tr><th>Source</th><th>Fichier à choisir</th></tr></thead><tbody><tr><td>PuTTY sous Windows</td><td>Export du registre : <code>reg export &quot;HKCU\Software\SimonTatham\PuTTY\Sessions&quot; putty-sessions.reg</code></td></tr><tr><td>PuTTY sous Linux</td><td>Dossier <code>~/.putty/sessions</code></td></tr><tr><td>FileZilla</td><td><code>sitemanager.xml</code> : <code>%APPDATA%\FileZilla\</code> sous Windows, <code>~/.config/filezilla/</code> sous Linux</td></tr></tbody></table></div>
 <h2 id="importer">Importer</h2>
 <ol><li>Ouvrez <strong>Importer</strong>.</li><li>Choisissez la source et saisissez le <strong>chemin</strong>.</li><li>Cliquez sur <strong>Analyser</strong> : kconnect liste ce qui sera créé (hôte, port, protocole, utilisateur, dossier, redirections, mandataire, clé) et les entrées ignorées avec leur raison.</li><li>Cliquez sur <strong>Importer</strong>.</li></ol>
-<figure><img src="/assets/medias/kconnect-importer-fr.png" alt="Analyse avant import" loading="lazy"><figcaption>Analyse avant import</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kconnect-importer-clair-fr.png" alt="Analyse avant import" loading="lazy"><img class="im-d" src="/assets/medias/kconnect-importer-sombre-fr.png" alt="Analyse avant import" loading="lazy"><figcaption>Analyse avant import</figcaption></figure>
 <h2 id="verifier">Vérifier</h2>
 <p>kconnect affiche le nombre de connexions, d'identifiants et de clés importés. Les nouvelles connexions apparaissent dans l'arbre.</p>
 <p>Les mots de passe trouvés dans <code>sitemanager.xml</code> vont dans le coffre ou le trousseau, jamais dans le fichier des connexions.</p>

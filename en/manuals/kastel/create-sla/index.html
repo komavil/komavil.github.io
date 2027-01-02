@@ -20,7 +20,7 @@
 <meta property="og:description" content="An SLA says when to back up, how many points to keep, where to write them and how often to test them.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kastel/create-sla/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kastel-sla.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kastel-sla-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -51,7 +51,7 @@
 <ol start="4" style="counter-reset:s 3"><li>Click <strong>Create</strong>.</li></ol>
 <h2 id="verify">Verify</h2>
 <p>The SLA appears in the list. It does not protect any VM yet: assign it.</p>
-<figure><img src="/assets/medias/kastel-sla.png" alt="Protection › SLA: the SLA list and the details of the selected SLA, with its assignments" loading="lazy"><figcaption>Protection › SLA: the SLA list and the details of the selected SLA, with its assignments</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kastel-sla-clair-en.png" alt="Protection › SLA: the SLA list and the details of the selected SLA, with its assignments" loading="lazy"><img class="im-d" src="/assets/medias/kastel-sla-sombre-en.png" alt="Protection › SLA: the SLA list and the details of the selected SLA, with its assignments" loading="lazy"><figcaption>Protection › SLA: the SLA list and the details of the selected SLA, with its assignments</figcaption></figure>
 <div class="note"><b>Note</b>The last verified point is never deleted by retention.</div>
 <div class="note a"><b>Caution</b><strong>SQL Server log truncation — Only enable this if kastel is the only tool backing up SQL Server on this VM: truncation breaks the log backup chain of any other tool (maintenance plan, Veeam…) and point-in-time restore is only possible at kastel points.</strong> Default: disabled (VSS copy, no truncation). Ticking the box shows the same warning in a confirmation window.</div>
 <div class="seealso"><h2>See also</h2><a href="/en/manuals/kastel/assign-sla/">Assign an SLA</a><a href="/en/manuals/kastel/test-restore/">Test the restore</a></div><div class="pn"><a href="/en/manuals/kastel/add-repository/"><span>Previous</span>Add an NFS repository</a><a href="/en/manuals/kastel/assign-sla/" style="text-align:right"><span>Next</span>Assign an SLA</a></div></article></div>

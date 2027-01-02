@@ -20,7 +20,7 @@
 <meta property="og:description" content="Les problèmes connus et les réponses courtes.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kyslog/depannage/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-sources-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-sources-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -48,7 +48,7 @@
 <p><strong>Solution</strong> : configurez l'équipement en TCP.</p>
 <h2 id="un-equipement-n-apparait-pas-dans-sources">Un équipement n'apparaît pas dans Sources</h2>
 <p><strong>Solution</strong> : vérifiez l'adresse et le port configurés sur l'équipement (port 514 par défaut), et que le pare-feu de l'hôte laisse passer UDP et TCP 514. Utilisez les commandes de <strong>Administration › Réglages</strong>, qui reprennent l'adresse annoncée. Dans <strong>Sources</strong>, un équipement qui s'est tu passe en orange puis en rouge.</p>
-<figure><img src="/assets/medias/kyslog-sources-fr.png" alt="Sources : dernier message de chaque équipement" loading="lazy"><figcaption>Sources : dernier message de chaque équipement</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kyslog-sources-clair-fr.png" alt="Sources : dernier message de chaque équipement" loading="lazy"><img class="im-d" src="/assets/medias/kyslog-sources-sombre-fr.png" alt="Sources : dernier message de chaque équipement" loading="lazy"><figcaption>Sources : dernier message de chaque équipement</figcaption></figure>
 <h2 id="le-code-de-premier-acces-est-perdu">Le code de premier accès est perdu</h2>
 <p><strong>Solution</strong> : affichez-le avec <code>docker exec kyslog kyslog-ctl enroll-code</code>, ou lisez-le dans <code>docker logs kyslog</code> (ligne « Code de premier accès / First access code ») ou dans le fichier <code>secrets/enroll-code</code> du dossier de données. <code>kyslog-ctl enroll-code --new</code> en crée un nouveau.</p>
 <h2 id="le-mot-de-passe-administrateur-est-perdu">Le mot de passe administrateur est perdu</h2>

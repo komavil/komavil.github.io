@@ -20,7 +20,7 @@
 <meta property="og:description" content="Chaque BMC et chaque hyperviseur est une cible, dont le certificat est approuvé avant tout envoi d&#x27;identifiants.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kuvago/cibles/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kuvago-cible-approbation-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kuvago-cible-approbation-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,7 +47,7 @@
 <div class="tw"><table><thead><tr><th>Type</th><th>Rôle</th><th>Port par défaut</th></tr></thead><tbody><tr><td>BMC Redfish</td><td>contrôleur de gestion d'un serveur (iDRAC, iLO, XCC…)</td><td>443</td></tr><tr><td>VMware vSphere</td><td>vCenter ou ESXi</td><td>443</td></tr><tr><td>Proxmox VE</td><td>cluster ou nœud</td><td>8006</td></tr><tr><td>Hyper-V (WinRM)</td><td>nœud d'un cluster de basculement</td><td>5986</td></tr></tbody></table></div>
 <h2 id="approuver-l-identite">Approuver l'identité</h2>
 <p><strong>Relever l'identité</strong> se connecte sans envoyer d'identifiant et affiche l'empreinte SHA-256 du certificat TLS présenté.</p>
-<figure><img src="/assets/medias/kuvago-cible-approbation-fr.png" alt="Approbation du certificat d&#x27;une cible avant tout identifiant" loading="lazy"><figcaption>Approbation du certificat d'une cible avant tout identifiant</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kuvago-cible-approbation-clair-fr.png" alt="Approbation du certificat d&#x27;une cible avant tout identifiant" loading="lazy"><img class="im-d" src="/assets/medias/kuvago-cible-approbation-sombre-fr.png" alt="Approbation du certificat d&#x27;une cible avant tout identifiant" loading="lazy"><figcaption>Approbation du certificat d'une cible avant tout identifiant</figcaption></figure>
 <ol><li>Comparez l'empreinte à celle lue sur l'équipement lui-même (console du BMC ou de l'hyperviseur).</li><li>Approuvez-la, puis saisissez les identifiants.</li></ol>
 <p>Deux modes de confiance : <strong>épingler le certificat présenté</strong> (conseillé) ou <strong>faire confiance à une autorité interne</strong> (certificats PEM de l'autorité). Sans empreinte approuvée en mode épinglé, la cible est refusée.</p>
 <div class="note w"><b>Important</b>Modifier l'hôte, le port ou la confiance d'une cible efface ses identifiants enregistrés, sauf s'ils sont redonnés dans la même modification.</div>

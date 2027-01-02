@@ -20,7 +20,7 @@
 <meta property="og:description" content="Create a file volume or a block volume on LVM, RAID or ZFS.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kstore/create-volume/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-volume-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-volume-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -48,11 +48,11 @@
 <ul><li>At least one free data disk.</li><li>Choose the technology: LVM (with a thin pool), mdadm RAID or ZFS.</li></ul>
 <h2 id="create-the-volume">Create the volume</h2>
 <ol><li>Open <strong>Storage › Volumes</strong>.</li><li>Click <strong>New volume</strong>.</li><li>Enter the name and choose the usage: <strong>File sharing</strong>, <strong>Large files</strong>, <strong>ZFS dataset</strong> or <strong>Block LUN</strong>.</li></ol>
-<figure><img src="/assets/medias/kstore-dlg-volume-en.png" alt="&quot;New volume&quot; wizard, Name and usage step" loading="lazy"><figcaption>"New volume" wizard, Name and usage step</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-dlg-volume-clair-en.png" alt="&quot;New volume&quot; wizard, Name and usage step" loading="lazy"><img class="im-d" src="/assets/medias/kstore-dlg-volume-sombre-en.png" alt="&quot;New volume&quot; wizard, Name and usage step" loading="lazy"><figcaption>"New volume" wizard, Name and usage step</figcaption></figure>
 <ol start="4" style="counter-reset:s 3"><li>Choose the volume group or pool, the name and the size.</li><li>For a file volume, choose the file system: ext4 or XFS on LVM, a dataset on ZFS.</li><li>Set compression and deduplication if needed.</li><li>Review the plan, then apply it.</li></ol>
 <h2 id="check-that-it-worked">Check that it worked</h2>
 <p>The volume appears in the list with the <strong>mounted</strong> status, its size and its usage.</p>
-<figure><img src="/assets/medias/kstore-volumes-en.png" alt="Storage › Volumes: mounted volumes, size and usage" loading="lazy"><figcaption>Storage › Volumes: mounted volumes, size and usage</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-volumes-clair-en.png" alt="Storage › Volumes: mounted volumes, size and usage" loading="lazy"><img class="im-d" src="/assets/medias/kstore-volumes-sombre-en.png" alt="Storage › Volumes: mounted volumes, size and usage" loading="lazy"><figcaption>Storage › Volumes: mounted volumes, size and usage</figcaption></figure>
 <h2 id="compression-and-deduplication">Compression and deduplication</h2>
 <div class="tw"><table><thead><tr><th>Technology</th><th>Compression</th><th>Deduplication</th></tr></thead><tbody><tr><td>ZFS</td><td>lz4 or zstd</td><td>Yes</td></tr><tr><td>LVM</td><td>Through VDO</td><td>Through VDO</td></tr></tbody></table></div>
 <h2 id="quotas">Quotas</h2>

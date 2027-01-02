@@ -20,7 +20,7 @@
 <meta property="og:description" content="The scheduler backs up each VM according to its SLA; a backup can also be started by hand.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kastel/back-up/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kastel-journal-session.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kastel-journal-session-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -49,10 +49,10 @@
 <ol><li>Leftover <code>kastel-*</code> snapshots are removed.</li><li>CBT is enabled if needed.</li><li>A snapshot is taken with VMware Tools quiescing. If quiescing fails, the snapshot is taken without it (crash consistency) and an alert is raised. A powered-off VM gives power-off consistency.</li><li>The first point is full (allocated areas). The following ones are incremental (areas changed since the parent point). Each point stays self-contained in the repository: there is no chain to rebuild.</li><li>The point's files are indexed if the SLA asks for it, then retention and repository clean-up run.</li></ol>
 <h2 id="verify">Verify</h2>
 <ol><li>Choose <strong>Monitoring › Sessions</strong>: the session shows its progress and log, then its final state.</li></ol>
-<figure><img src="/assets/medias/kastel-journal-session.png" alt="Log of a completed backup session" loading="lazy"><figcaption>Log of a completed backup session</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kastel-journal-session-clair-en.png" alt="Log of a completed backup session" loading="lazy"><img class="im-d" src="/assets/medias/kastel-journal-session-sombre-en.png" alt="Log of a completed backup session" loading="lazy"><figcaption>Log of a completed backup session</figcaption></figure>
 <ol start="2" style="counter-reset:s 1"><li>Choose <strong>Protection › Restore points</strong>: the new point appears with its type, its consistency, the data read and stored.</li></ol>
 <p>On the dashboard, a VM is <strong>protected</strong>, <strong>pending</strong> (no point yet), <strong>RPO exceeded</strong> (last point older than two SLA periods) or <strong>failed</strong> (last session failed).</p>
-<figure><img src="/assets/medias/kastel-tableau-de-bord.png" alt="Dashboard: VM protection, sessions, alerts and repositories" loading="lazy"><figcaption>Dashboard: VM protection, sessions, alerts and repositories</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kastel-tableau-de-bord-clair-en.png" alt="Dashboard: VM protection, sessions, alerts and repositories" loading="lazy"><img class="im-d" src="/assets/medias/kastel-tableau-de-bord-sombre-en.png" alt="Dashboard: VM protection, sessions, alerts and repositories" loading="lazy"><figcaption>Dashboard: VM protection, sessions, alerts and repositories</figcaption></figure>
 <div class="note w"><b>Important</b>A VM that carries snapshots other than kastel's is refused. Remove those snapshots before the backup.</div>
 <div class="seealso"><h2>See also</h2><a href="/en/manuals/kastel/test-restore/">Test the restore</a><a href="/en/manuals/kastel/restore-vm/">Restore a full VM</a></div><div class="pn"><a href="/en/manuals/kastel/assign-sla/"><span>Previous</span>Assign an SLA</a><a href="/en/manuals/kastel/test-restore/" style="text-align:right"><span>Next</span>Test the restore</a></div></article></div>
 </div>

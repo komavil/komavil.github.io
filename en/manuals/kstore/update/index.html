@@ -20,7 +20,7 @@
 <meta property="og:description" content="Install a new kstore version as an image, with automatic return on failure.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kstore/update/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-mises-a-jour-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-mises-a-jour-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -48,7 +48,7 @@
 <h2 id="update-kstore">Update kstore</h2>
 <ol><li>Open <strong>Administration › Updates</strong>.</li><li>Click <strong>Check now</strong>.</li><li>Compare <strong>kstore installed</strong> with <strong>Latest published</strong>. If a newer version exists, click <strong>Update kstore</strong>.</li><li>Read the steps: the base and kstore are updated separately, one image and one restart at a time. Type the machine name (<strong>Copy</strong> button) and your password or TOTP code, then confirm.</li><li>Wait until the image is written and waiting for a reboot. Nothing restarts by itself.</li><li>Restart when you choose: <strong>Administration › Immutable system</strong>, <strong>Reboot now (cleanup)…</strong>.</li><li>If a step remains, start again.</li></ol>
 <p>kstore downloads the image published on GitHub, verifies its signature and checksums, then writes it to its free slot. Nothing changes before the restart. If the new image does not boot healthy, the machine returns to the previous version on its own.</p>
-<figure><img src="/assets/medias/kstore-mises-a-jour-en.png" alt="Administration › Updates" loading="lazy"><figcaption>Administration › Updates</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-mises-a-jour-clair-en.png" alt="Administration › Updates" loading="lazy"><img class="im-d" src="/assets/medias/kstore-mises-a-jour-sombre-en.png" alt="Administration › Updates" loading="lazy"><figcaption>Administration › Updates</figcaption></figure>
 <h2 id="high-availability-one-node-at-a-time">High availability: one node at a time</h2>
 <div class="note a"><b>Caution</b><strong>Update only one node at a time.</strong> Start with the passive node, in maintenance; restart it, take it out of maintenance and wait until replication is <strong>up to date</strong> on both sides before updating the second node.</div>
 <p>The confirmation dialog reminds you of this. It also warns when the node is active or when replication is not up to date.</p>

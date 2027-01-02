@@ -20,7 +20,7 @@
 <meta property="og:description" content="Create the first administrator account with the first access code.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kisk/first-sign-in/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-premier-demarrage-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-premier-demarrage-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,12 +47,12 @@
 <ul><li>The first access code: printed by <code>installer.sh</code>, in <code>docker logs kisk</code>, or in the file <code>&lt;data&gt;/secrets/enroll-code</code>.</li><li>A TOTP authenticator app, if you turn on two-factor authentication.</li></ul>
 <h2 id="the-wizard-steps">The wizard steps</h2>
 <ol><li>Open the kisk URL. Pick the language and theme at the top of the wizard if needed.</li><li><strong>First access code</strong>: enter the code, then click <strong>Continue</strong>.</li></ol>
-<figure><img src="/assets/medias/kisk-premier-demarrage-en.png" alt="Step 1: the first access code" loading="lazy"><figcaption>Step 1: the first access code</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kisk-premier-demarrage-clair-en.png" alt="Step 1: the first access code" loading="lazy"><img class="im-d" src="/assets/medias/kisk-premier-demarrage-sombre-en.png" alt="Step 1: the first access code" loading="lazy"><figcaption>Step 1: the first access code</figcaption></figure>
 <ol start="3" style="counter-reset:s 2"><li><strong>Administrator account</strong>: keep the suggested user name (<code>kisk-admin</code>) or change it, then enter the password (12 characters minimum) and its confirmation.</li><li><strong>Two-factor authentication</strong>: optional, recommended. Scan the QR code or type the secret key shown next to it, then the 6-digit code. Untick <strong>Enable two-factor authentication (TOTP)</strong> for a password only: you can turn it on later in <strong>My account</strong>.</li><li><strong>Central access</strong>: optional. Connect kisk to Keycloak or Active Directory, or click <strong>Skip</strong>.</li><li><strong>Done</strong>: the wizard sums up the account and the recovery command.</li></ol>
 <p>The wizard also offers <strong>Restore a backup</strong>: a <code>.kbak</code> file or a backup destination, with its passphrase.</p>
 <h2 id="check-that-it-worked">Check that it worked</h2>
 <p>Sign-in asks for the user name and password, then the TOTP code when two-factor authentication is on. The dashboard then opens.</p>
-<figure><img src="/assets/medias/kisk-connexion-en.png" alt="kisk sign-in screen" loading="lazy"><figcaption>kisk sign-in screen</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kisk-connexion-clair-en.png" alt="kisk sign-in screen" loading="lazy"><img class="im-d" src="/assets/medias/kisk-connexion-sombre-en.png" alt="kisk sign-in screen" loading="lazy"><figcaption>kisk sign-in screen</figcaption></figure>
 <h2 id="language">Language</h2>
 <p>Choose French or English from the user menu or the sign-in screen. By default, kisk follows the browser language.</p>
 <h2 id="lost-password">Lost password</h2>

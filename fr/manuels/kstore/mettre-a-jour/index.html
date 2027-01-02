@@ -20,7 +20,7 @@
 <meta property="og:description" content="Installez une nouvelle version de kstore par image, avec retour automatique en cas d&#x27;échec.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kstore/mettre-a-jour/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-mises-a-jour-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-mises-a-jour-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -48,7 +48,7 @@
 <h2 id="mettre-a-jour-kstore">Mettre à jour kstore</h2>
 <ol><li>Ouvrez <strong>Administration › Mises à jour</strong>.</li><li>Cliquez sur <strong>Vérifier maintenant</strong>.</li><li>Comparez <strong>kstore installé</strong> et <strong>Dernière publiée</strong>. Si une version plus récente existe, cliquez sur <strong>Mettre à jour kstore</strong>.</li><li>Lisez les étapes : le socle et kstore se mettent à jour séparément, une image et un redémarrage à la fois. Saisissez le nom de la machine (bouton <strong>Copier</strong>) et votre mot de passe ou code TOTP, puis confirmez.</li><li>Attendez <strong>Image écrite, en attente de redémarrage</strong>. Rien ne redémarre tout seul.</li><li>Redémarrez quand vous le souhaitez : <strong>Administration › Système immuable</strong>, <strong>Redémarrer maintenant (nettoyage)…</strong>.</li><li>S'il reste une étape, recommencez.</li></ol>
 <p>kstore télécharge l'image publiée sur GitHub, vérifie sa signature et ses empreintes, puis l'écrit dans son emplacement libre. Rien ne change avant le redémarrage. Si la nouvelle image ne démarre pas saine, la machine revient seule sur la version précédente.</p>
-<figure><img src="/assets/medias/kstore-mises-a-jour-fr.png" alt="Administration › Mises à jour" loading="lazy"><figcaption>Administration › Mises à jour</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-mises-a-jour-clair-fr.png" alt="Administration › Mises à jour" loading="lazy"><img class="im-d" src="/assets/medias/kstore-mises-a-jour-sombre-fr.png" alt="Administration › Mises à jour" loading="lazy"><figcaption>Administration › Mises à jour</figcaption></figure>
 <h2 id="haute-disponibilite-un-nud-a-la-fois">Haute disponibilité : un nœud à la fois</h2>
 <div class="note a"><b>Attention</b><strong>Mettez à jour un seul nœud à la fois.</strong> Commencez par le nœud passif, mis en maintenance ; redémarrez-le, sortez-le de maintenance et attendez la réplication <strong>à jour</strong> des deux côtés avant de mettre à jour le second nœud.</div>
 <p>La fenêtre de confirmation le rappelle. Elle avertit aussi si le nœud est actif ou si la réplication n'est pas à jour.</p>

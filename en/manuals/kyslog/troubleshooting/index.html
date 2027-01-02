@@ -20,7 +20,7 @@
 <meta property="og:description" content="Known problems and short answers.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kyslog/troubleshooting/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-sources-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-sources-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -48,7 +48,7 @@
 <p><strong>Fix</strong>: configure the device to send over TCP.</p>
 <h2 id="a-device-does-not-appear-in-sources">A device does not appear in Sources</h2>
 <p><strong>Fix</strong>: check the address and port set on the device (port 514 by default), and that the host firewall lets UDP and TCP 514 through. Use the commands in <strong>Administration › Settings</strong>, which carry the advertised address. In <strong>Sources</strong>, a device that went silent turns orange, then red.</p>
-<figure><img src="/assets/medias/kyslog-sources-en.png" alt="Sources: last message of each device" loading="lazy"><figcaption>Sources: last message of each device</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kyslog-sources-clair-en.png" alt="Sources: last message of each device" loading="lazy"><img class="im-d" src="/assets/medias/kyslog-sources-sombre-en.png" alt="Sources: last message of each device" loading="lazy"><figcaption>Sources: last message of each device</figcaption></figure>
 <h2 id="the-first-access-code-is-lost">The first access code is lost</h2>
 <p><strong>Fix</strong>: show it with <code>docker exec kyslog kyslog-ctl enroll-code</code>, or read it in <code>docker logs kyslog</code> (line "Code de premier accès / First access code") or in the <code>secrets/enroll-code</code> file of the data folder. <code>kyslog-ctl enroll-code --new</code> creates a new one.</p>
 <h2 id="the-administrator-password-is-lost">The administrator password is lost</h2>

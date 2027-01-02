@@ -20,7 +20,7 @@
 <meta property="og:description" content="Créez le compte administrateur local avec le code affiché sur la console.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kstore/premiere-connexion/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-enrolement-code-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-enrolement-code-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,17 +47,17 @@
 <ul><li>La console de la machine affiche une adresse <code>https://&lt;adresse&gt;/</code> et, si aucun mot de passe administrateur n'a été fourni au déploiement, un code de premier accès.</li><li>Une application d'authentification TOTP sur votre téléphone, si vous activez la double authentification (recommandé).</li></ul>
 <h2 id="enroler-l-administrateur">Enrôler l'administrateur</h2>
 <ol><li>Ouvrez l'adresse affichée dans un navigateur.</li><li>Acceptez le certificat de la machine. kstore génère son propre certificat à l'installation.</li><li>L'<strong>Assistant de premier démarrage</strong> s'ouvre. Saisissez le code de premier accès affiché sur la console.</li></ol>
-<figure><img src="/assets/medias/kstore-enrolement-code-fr.png" alt="Étape « Code de premier accès »" loading="lazy"><figcaption>Étape « Code de premier accès »</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-enrolement-code-clair-fr.png" alt="Étape « Code de premier accès »" loading="lazy"><img class="im-d" src="/assets/medias/kstore-enrolement-code-sombre-fr.png" alt="Étape « Code de premier accès »" loading="lazy"><figcaption>Étape « Code de premier accès »</figcaption></figure>
 <ol start="4" style="counter-reset:s 3"><li><strong>Compte administrateur</strong> : gardez l'identifiant (<code>kstore-admin</code>) ou changez-le, saisissez le mot de passe (12 caractères minimum) et sa confirmation. La case <strong>Activer la double authentification (TOTP)</strong> est recommandée ; décochée, le compte se connecte par identifiant et mot de passe. Cliquez sur <strong>Continuer</strong>.</li></ol>
-<figure><img src="/assets/medias/kstore-compte-administrateur-fr.png" alt="Étape « Compte administrateur »" loading="lazy"><figcaption>Étape « Compte administrateur »</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-compte-administrateur-clair-fr.png" alt="Étape « Compte administrateur »" loading="lazy"><img class="im-d" src="/assets/medias/kstore-compte-administrateur-sombre-fr.png" alt="Étape « Compte administrateur »" loading="lazy"><figcaption>Étape « Compte administrateur »</figcaption></figure>
 <ol start="5" style="counter-reset:s 4"><li><strong>Double authentification</strong>, si la case est cochée : scannez le QR code avec votre application d'authentification, ou saisissez le secret affiché à côté, puis le code à 6 chiffres.</li><li><strong>Machine</strong> : vérifiez le nom de la machine et le fuseau horaire, puis cliquez sur <strong>Enregistrer</strong> ou <strong>Garder ces valeurs</strong>. Les étapes <strong>Sauvegarde</strong> et <strong>Accès centralisé</strong> (Keycloak, Active Directory) peuvent être passées et réglées plus tard.</li></ol>
-<figure><img src="/assets/medias/kstore-apres-enrolement-fr.png" alt="Étape « Machine » : nom d&#x27;hôte et fuseau horaire" loading="lazy"><figcaption>Étape « Machine » : nom d'hôte et fuseau horaire</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-apres-enrolement-clair-fr.png" alt="Étape « Machine » : nom d&#x27;hôte et fuseau horaire" loading="lazy"><img class="im-d" src="/assets/medias/kstore-apres-enrolement-sombre-fr.png" alt="Étape « Machine » : nom d&#x27;hôte et fuseau horaire" loading="lazy"><figcaption>Étape « Machine » : nom d'hôte et fuseau horaire</figcaption></figure>
 <div class="note"><b>Remarque</b>Pour remettre en place une machine sauvegardée, cliquez sur <strong>Restaurer une sauvegarde</strong> à l'étape <strong>Compte administrateur</strong>, après le code : voir <strong>Sauvegarder et restaurer kstore</strong>.</div>
 <p>Avec un compte préparé au déploiement (propriétés de l'OVA ou fichier de configuration), l'étape du code n'apparaît pas : saisissez l'identifiant et le mot de passe du compte, puis activez la double authentification si la propriété correspondante est cochée.</p>
 <div class="note w"><b>Important</b>Le nom d'hôte devient le nom NetBIOS en cas de jonction à un domaine : 15 caractères au maximum. Réglez-le maintenant.</div>
 <h2 id="verifier">Vérifier</h2>
 <p>L'écran de connexion demande l'identifiant et le mot de passe, puis le code TOTP à 6 chiffres si la double authentification est active. Une fois connecté, le <strong>Tableau de bord</strong> s'affiche.</p>
-<figure><img src="/assets/medias/kstore-connexion-fr.png" alt="Écran de connexion de kstore" loading="lazy"><figcaption>Écran de connexion de kstore</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-connexion-clair-fr.png" alt="Écran de connexion de kstore" loading="lazy"><img class="im-d" src="/assets/medias/kstore-connexion-sombre-fr.png" alt="Écran de connexion de kstore" loading="lazy"><figcaption>Écran de connexion de kstore</figcaption></figure>
 <h2 id="le-compte-de-secours">Le compte de secours</h2>
 <p>Ce compte local reste toujours disponible, même quand Keycloak ou Active Directory sont configurés. Il sert de compte de secours.</p>
 <div class="note w"><b>Important</b>Compte perdu : sur l'écran de la machine, appuyez sur <strong>Entrée</strong>, connectez-vous avec <code>root</code>, puis choisissez <strong>Réinitialiser l'accès administrateur</strong>.</div>

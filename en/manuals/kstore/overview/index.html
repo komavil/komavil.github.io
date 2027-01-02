@@ -20,7 +20,7 @@
 <meta property="og:description" content="What kstore does, how it is built and where to start.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kstore/overview/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-tableau-de-bord-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-tableau-de-bord-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,7 +47,7 @@
 <h2 id="the-principle-plan-then-apply">The principle: plan, then apply</h2>
 <p>Every change follows the same path: you describe the state you want, kstore computes a <strong>plan</strong>, you review it, then you <strong>apply</strong> it. If a step fails, kstore undoes everything already done.</p>
 <div class="note"><b>Note</b>Destructive steps ask you to type the object name, and sometimes a TOTP code.</div>
-<figure><img src="/assets/medias/kstore-tableau-de-bord-en.png" alt="kstore dashboard: capacity, health, disks and sharing services" loading="lazy"><figcaption>kstore dashboard: capacity, health, disks and sharing services</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-tableau-de-bord-clair-en.png" alt="kstore dashboard: capacity, health, disks and sharing services" loading="lazy"><img class="im-d" src="/assets/medias/kstore-tableau-de-bord-sombre-en.png" alt="kstore dashboard: capacity, health, disks and sharing services" loading="lazy"><figcaption>kstore dashboard: capacity, health, disks and sharing services</figcaption></figure>
 <h2 id="what-kstore-includes">What kstore includes</h2>
 <div class="tw"><table><thead><tr><th>Area</th><th>Features</th></tr></thead><tbody><tr><td>Storage</td><td>SMART, LVM with thin pools, ext4 and XFS, mdadm RAID, ZFS, snapshots, quotas, compression, deduplication, SSD cache</td></tr><tr><td>Shares</td><td>NFS v3 and v4.2, SMB, iSCSI (LIO), NVMe over TCP, S3-compatible gateway, off-site replication</td></tr><tr><td>Access</td><td>Local users and groups, Active Directory, Keycloak / OpenID Connect, API tokens, audit log</td></tr><tr><td>High availability</td><td>Active / passive, active / active with witness, three nodes</td></tr><tr><td>Operations</td><td>Updates, logs, e-mail alerts, Prometheus metrics, QNAP hardware</td></tr></tbody></table></div>
 <h2 id="how-kstore-is-built">How kstore is built</h2>

@@ -20,7 +20,7 @@
 <meta property="og:description" content="Créez le compte administrateur avec le code de premier accès.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kyslog/premiere-connexion/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-premier-demarrage-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-premier-demarrage-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,14 +47,14 @@
 <ul><li>Le code de premier accès, affiché par <code>installer.sh</code>, dans <code>docker logs kyslog</code> ou dans le fichier <code>secrets/enroll-code</code> du dossier de données.</li><li>Une application d'authentification TOTP, si vous activez la double authentification.</li></ul>
 <h2 id="les-etapes-de-l-assistant">Les étapes de l'assistant</h2>
 <ol><li>Ouvrez <code>http://&lt;hôte&gt;:8080</code>. Choisissez la langue et le thème en haut de l'assistant si besoin.</li><li><strong>Code de premier accès</strong> : saisissez le code, puis cliquez sur <strong>Continuer</strong>. Ce code prouve que vous administrez l'hôte qui fait tourner kyslog.</li></ol>
-<figure><img src="/assets/medias/kyslog-premier-demarrage-fr.png" alt="Étape 1 : le code de premier accès" loading="lazy"><figcaption>Étape 1 : le code de premier accès</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kyslog-premier-demarrage-clair-fr.png" alt="Étape 1 : le code de premier accès" loading="lazy"><img class="im-d" src="/assets/medias/kyslog-premier-demarrage-sombre-fr.png" alt="Étape 1 : le code de premier accès" loading="lazy"><figcaption>Étape 1 : le code de premier accès</figcaption></figure>
 <ol start="3" style="counter-reset:s 2"><li><strong>Compte administrateur</strong> : gardez l'identifiant proposé (<code>kyslog-admin</code>) ou changez-le, puis saisissez le mot de passe (12 caractères minimum) et sa confirmation. Ce compte local reste utilisable si Keycloak ou l'annuaire sont indisponibles.</li><li><strong>Double authentification</strong> : facultative, recommandée. Scannez le QR code avec votre application d'authentification ou saisissez la clé secrète affichée à côté, puis le code à 6 chiffres. Décochez <strong>Activer la double authentification (TOTP)</strong> pour un mot de passe seul : vous pourrez l'activer plus tard dans <strong>Mon compte</strong>.</li><li><strong>Accès centralisé</strong> : facultatif. Reliez kyslog à Keycloak ou à Active Directory, ou cliquez sur <strong>Passer</strong>.</li><li><strong>Terminé</strong> : l'assistant récapitule le compte, la double authentification et la commande de secours.</li></ol>
 <div class="note w"><b>Important</b>La clé secrète TOTP n'est montrée que pendant l'assistant. Gardez le mot de passe et l'application d'authentification en lieu sûr.</div>
 <h2 id="restaurer-au-lieu-de-creer">Restaurer au lieu de créer</h2>
 <p>L'assistant propose aussi <strong>Restaurer une sauvegarde</strong> : choisissez un fichier <code>.kbak</code> ou une destination de sauvegarde, saisissez la phrase de passe, et kyslog repart sur l'état sauvegardé (voir <strong>Sauvegarde de l'application</strong>).</p>
 <h2 id="verifier">Vérifier</h2>
 <p>Vous arrivez sur le <strong>Tableau de bord</strong>. Le bandeau du haut indique l'adresse et les ports d'écoute, et l'état du service. Aux connexions suivantes, l'écran de connexion demande l'identifiant et le mot de passe, puis le code TOTP si la double authentification est active.</p>
-<figure><img src="/assets/medias/kyslog-connexion-fr.png" alt="Écran de connexion de kyslog" loading="lazy"><figcaption>Écran de connexion de kyslog</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kyslog-connexion-clair-fr.png" alt="Écran de connexion de kyslog" loading="lazy"><img class="im-d" src="/assets/medias/kyslog-connexion-sombre-fr.png" alt="Écran de connexion de kyslog" loading="lazy"><figcaption>Écran de connexion de kyslog</figcaption></figure>
 <h2 id="etape-suivante">Étape suivante</h2>
 <p>Ajoutez Keycloak ou Active Directory dans <strong>Administration › Accès &amp; sécurité</strong>, puis configurez l'envoi des journaux.</p>
 <div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/kyslog/acces/">Configurer l&#x27;accès</a><a href="/fr/manuels/kyslog/envoyer-journaux/">Envoyer les journaux à kyslog</a></div><div class="pn"><a href="/fr/manuels/kyslog/installer/"><span>Précédent</span>Installer avec Docker Compose</a><a href="/fr/manuels/kyslog/envoyer-journaux/" style="text-align:right"><span>Suivant</span>Envoyer les journaux à kyslog</a></div></article></div>

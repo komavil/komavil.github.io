@@ -20,7 +20,7 @@
 <meta property="og:description" content="Un SLA décrit quand sauvegarder, combien de points garder, où les écrire et à quelle fréquence les tester.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kastel/creer-sla/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kastel-sla.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kastel-sla-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -51,7 +51,7 @@
 <ol start="4" style="counter-reset:s 3"><li>Cliquez sur <strong>Créer</strong>.</li></ol>
 <h2 id="verifier">Vérifier</h2>
 <p>Le SLA apparaît dans la liste. Il ne protège encore aucune VM : affectez-le.</p>
-<figure><img src="/assets/medias/kastel-sla.png" alt="Protection › SLA : la liste des SLA et le détail du SLA sélectionné, avec ses affectations" loading="lazy"><figcaption>Protection › SLA : la liste des SLA et le détail du SLA sélectionné, avec ses affectations</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kastel-sla-clair-fr.png" alt="Protection › SLA : la liste des SLA et le détail du SLA sélectionné, avec ses affectations" loading="lazy"><img class="im-d" src="/assets/medias/kastel-sla-sombre-fr.png" alt="Protection › SLA : la liste des SLA et le détail du SLA sélectionné, avec ses affectations" loading="lazy"><figcaption>Protection › SLA : la liste des SLA et le détail du SLA sélectionné, avec ses affectations</figcaption></figure>
 <div class="note"><b>Remarque</b>Le dernier point vérifié n'est jamais supprimé par la rétention.</div>
 <div class="note a"><b>Attention</b><strong>Troncature des journaux SQL Server — À n'activer que si kastel est le seul à sauvegarder SQL Server sur cette VM : la troncature casse la chaîne des sauvegardes de journaux de tout autre outil (plan de maintenance, Veeam…) et la restauration à une heure précise n'est possible qu'aux points kastel.</strong> Par défaut : désactivée (VSS copie, pas de troncature). Cocher la case affiche ce même avertissement dans une fenêtre de confirmation.</div>
 <div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/kastel/affecter-sla/">Affecter un SLA</a><a href="/fr/manuels/kastel/tester-restauration/">Tester la restauration</a></div><div class="pn"><a href="/fr/manuels/kastel/ajouter-depot/"><span>Précédent</span>Ajouter un dépôt NFS</a><a href="/fr/manuels/kastel/affecter-sla/" style="text-align:right"><span>Suivant</span>Affecter un SLA</a></div></article></div>

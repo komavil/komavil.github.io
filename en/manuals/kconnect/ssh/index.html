@@ -20,7 +20,7 @@
 <meta property="og:description" content="Open a terminal, check the host key, forward ports and go through a proxy.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kconnect/ssh/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-cle-hote-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-cle-hote-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -49,7 +49,7 @@
 <p>On first contact, kconnect shows <strong>Unknown host key</strong>, with the <strong>Algorithm</strong> and the SHA-256 <strong>Fingerprint</strong> of the server's key.</p>
 <div class="note w"><b>Important</b>Check the fingerprint with the server administrator before accepting.</div>
 <div class="tw"><table><thead><tr><th>Button</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Accept and save</strong></td><td>The key is added to kconnect's <code>known_hosts</code> file</td></tr><tr><td><strong>Accept once</strong></td><td>Connects this time, nothing is saved</td></tr><tr><td><strong>Reject</strong></td><td>The connection is abandoned</td></tr></tbody></table></div>
-<figure><img src="/assets/medias/kconnect-cle-hote-en.png" alt="Unknown host key: algorithm and fingerprint" loading="lazy"><figcaption>Unknown host key: algorithm and fingerprint</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kconnect-cle-hote-clair-en.png" alt="Unknown host key: algorithm and fingerprint" loading="lazy"><img class="im-d" src="/assets/medias/kconnect-cle-hote-sombre-en.png" alt="Unknown host key: algorithm and fingerprint" loading="lazy"><figcaption>Unknown host key: algorithm and fingerprint</figcaption></figure>
 <p>If the key of a known server changes, kconnect refuses the connection. See <a href="../troubleshooting/">Troubleshooting</a>.</p>
 <h2 id="ssh-settings-of-the-connection">SSH settings of the connection</h2>
 <div class="tw"><table><thead><tr><th>Field</th><th>Role</th></tr></thead><tbody><tr><td><strong>Terminal type</strong></td><td>Value announced to the server</td></tr><tr><td><strong>Keepalive (s, 0 = off)</strong></td><td>Interval of the messages that keep the session alive</td></tr><tr><td><strong>Agent forwarding</strong></td><td>The server can use the keys loaded into the built-in SSH agent</td></tr><tr><td><strong>Port forwarding</strong></td><td>One per line, see below</td></tr><tr><td><strong>Use a proxy (SOCKS4/5, HTTP CONNECT)</strong></td><td>Proxy host and port</td></tr></tbody></table></div>

@@ -20,7 +20,7 @@
 <meta property="og:description" content="Rendez un volume accessible aux serveurs Linux et aux postes Windows.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kstore/partager-nfs-smb/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-partage-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-partage-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,13 +47,13 @@
 <ul><li>Un volume de fichiers monté.</li><li>Pour SMB avec des comptes d'annuaire : kstore joint à Active Directory.</li></ul>
 <h2 id="creer-un-partage">Créer un partage</h2>
 <ol><li>Ouvrez <strong>Partages › Partages NFS / SMB</strong>.</li><li>Cliquez sur <strong>Nouveau partage</strong>, choisissez <strong>Partage SMB</strong> ou <strong>Export NFS</strong>, puis le volume.</li></ol>
-<figure><img src="/assets/medias/kstore-dlg-partage-fr.png" alt="Assistant « Nouveau partage », étape Type" loading="lazy"><figcaption>Assistant « Nouveau partage », étape Type</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-dlg-partage-clair-fr.png" alt="Assistant « Nouveau partage », étape Type" loading="lazy"><img class="im-d" src="/assets/medias/kstore-dlg-partage-sombre-fr.png" alt="Assistant « Nouveau partage », étape Type" loading="lazy"><figcaption>Assistant « Nouveau partage », étape Type</figcaption></figure>
 <ol start="3" style="counter-reset:s 2"><li>Pour NFS, indiquez les clients autorisés et la version : v3 ou v4.2.</li><li>Pour SMB, donnez un nom au partage et les droits : utilisateurs locaux ou groupes Active Directory, par ACL POSIX.</li><li>Relisez le plan, puis appliquez-le.</li></ol>
 <h2 id="verifier">Vérifier</h2>
 <p>Depuis un client Linux, montez l'export NFS :</p>
 <pre><code>sudo mount -t nfs &lt;adresse&gt;:/srv/kstore/&lt;volume&gt; /mnt</code></pre>
 <p>Depuis Windows, ouvrez <code>\\&lt;adresse&gt;\&lt;partage&gt;</code> dans l'Explorateur.</p>
-<figure><img src="/assets/medias/kstore-partages-fr.png" alt="Partages › Partages NFS / SMB : un partage SMB et un export NFS" loading="lazy"><figcaption>Partages › Partages NFS / SMB : un partage SMB et un export NFS</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-partages-clair-fr.png" alt="Partages › Partages NFS / SMB : un partage SMB et un export NFS" loading="lazy"><img class="im-d" src="/assets/medias/kstore-partages-sombre-fr.png" alt="Partages › Partages NFS / SMB : un partage SMB et un export NFS" loading="lazy"><figcaption>Partages › Partages NFS / SMB : un partage SMB et un export NFS</figcaption></figure>
 <h2 id="partager-un-sous-dossier">Partager un sous-dossier</h2>
 <p>Le champ <strong>Sous-dossier</strong> de l'assistant limite un partage ou un export à un dossier du volume ; il est créé s'il n'existe pas. Vide, le partage porte sur le volume entier.</p>
 <ul><li><strong>Export NFS d'un sous-dossier</strong> : le client ne peut pas atteindre le reste du volume. En contrepartie, un fichier ouvert puis déplacé dans un autre dossier donne l'erreur « Stale file handle ».</li><li><strong>Partage SMB d'un sous-dossier</strong> : à chaque connexion, kstore vérifie que le dossier partagé est bien un dossier du volume et non un lien posé à sa place ; sinon la connexion est refusée et le refus est inscrit au journal de la machine (<code>kstore-partage</code>). Les liens qui sortent du partage ne sont jamais suivis.</li></ul>

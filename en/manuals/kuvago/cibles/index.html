@@ -20,7 +20,7 @@
 <meta property="og:description" content="Each BMC and each hypervisor is a target whose certificate is approved before any credential is sent.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kuvago/cibles/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kuvago-cible-approbation-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kuvago-cible-approbation-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,7 +47,7 @@
 <div class="tw"><table><thead><tr><th>Type</th><th>Role</th><th>Default port</th></tr></thead><tbody><tr><td>Redfish BMC</td><td>management controller of a server (iDRAC, iLO, XCC…)</td><td>443</td></tr><tr><td>VMware vSphere</td><td>vCenter or ESXi</td><td>443</td></tr><tr><td>Proxmox VE</td><td>cluster or node</td><td>8006</td></tr><tr><td>Hyper-V (WinRM)</td><td>node of a failover cluster</td><td>5986</td></tr></tbody></table></div>
 <h2 id="approve-the-identity">Approve the identity</h2>
 <p><strong>Read identity</strong> connects without sending any credential and shows the SHA-256 fingerprint of the presented TLS certificate.</p>
-<figure><img src="/assets/medias/kuvago-cible-approbation-en.png" alt="Approving the certificate of a target before any credential" loading="lazy"><figcaption>Approving the certificate of a target before any credential</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kuvago-cible-approbation-clair-en.png" alt="Approving the certificate of a target before any credential" loading="lazy"><img class="im-d" src="/assets/medias/kuvago-cible-approbation-sombre-en.png" alt="Approving the certificate of a target before any credential" loading="lazy"><figcaption>Approving the certificate of a target before any credential</figcaption></figure>
 <ol><li>Compare the fingerprint with the one read on the device itself (BMC or hypervisor console).</li><li>Approve it, then enter the credentials.</li></ol>
 <p>Two trust modes: <strong>pin the presented certificate</strong> (recommended) or <strong>trust an internal authority</strong> (PEM certificates of the authority). Without an approved fingerprint in pinned mode, the target is refused.</p>
 <div class="note w"><b>Important</b>Changing the host, port or trust of a target erases its saved credentials, unless they are given again in the same change.</div>

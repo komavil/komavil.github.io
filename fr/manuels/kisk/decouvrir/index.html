@@ -20,7 +20,7 @@
 <meta property="og:description" content="Ce que fait kisk et comment le scanner, le serveur et l&#x27;interface travaillent ensemble.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kisk/decouvrir/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-tableau-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-tableau-de-bord-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,7 +47,7 @@
 <h2 id="le-fonctionnement">Le fonctionnement</h2>
 <pre><code>disque USB / carte SD ──► scanner (sur le PC où le disque est branché) ──► kisk ──► interface web</code></pre>
 <ol><li><strong>Le scanner</strong> trouve les disques USB et SD branchés, lit leurs partitions <strong>en lecture seule</strong>, liste fichiers et dossiers (chemin, taille, date) et envoie le rapport compressé. Rien n'est jamais écrit sur les disques analysés.</li><li><strong>Le serveur</strong> identifie le disque (transport, fabricant, modèle et <strong>numéro de série</strong>, sinon UUID des systèmes de fichiers), lui donne un code définitif <code>KD-0001</code> la première fois, et remplace l'index à chaque nouvelle analyse. Le nom, l'emplacement, les notes, les étiquettes et la couleur saisis dans l'interface sont conservés.</li><li><strong>L'interface web</strong> affiche le tableau de bord, la liste des disques, la fiche de chaque disque, la recherche, les étiquettes et l'aide du scanner.</li></ol>
-<figure><img src="/assets/medias/kisk-tableau-fr.png" alt="Tableau de bord : disques répertoriés, fichiers indexés, répartition par catégorie et derniers scans" loading="lazy"><figcaption>Tableau de bord : disques répertoriés, fichiers indexés, répartition par catégorie et derniers scans</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kisk-tableau-de-bord-clair-fr.png" alt="Tableau de bord : disques répertoriés, fichiers indexés, répartition par catégorie et derniers scans" loading="lazy"><img class="im-d" src="/assets/medias/kisk-tableau-de-bord-sombre-fr.png" alt="Tableau de bord : disques répertoriés, fichiers indexés, répartition par catégorie et derniers scans" loading="lazy"><figcaption>Tableau de bord : disques répertoriés, fichiers indexés, répartition par catégorie et derniers scans</figcaption></figure>
 <h2 id="performances-mesurees">Performances mesurées</h2>
 <p>Sur une petite machine virtuelle, l'import d'un disque d'<strong>un million de fichiers</strong> prend environ 29 s (pic de 350 Mo de mémoire, base de 165 Mo). Une recherche prend environ 0,3 s.</p>
 <div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/kisk/installer/">Installer avec Docker Compose</a><a href="/fr/manuels/kisk/scanner-disque/">Analyser un disque</a><a href="/fr/manuels/kisk/etiquettes/">Imprimer des étiquettes</a></div><div class="pn"><span></span><a href="/fr/manuels/kisk/installer/" style="text-align:right"><span>Suivant</span>Installer avec Docker Compose</a></div></article></div>

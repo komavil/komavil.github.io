@@ -20,7 +20,7 @@
 <meta property="og:description" content="Le planificateur sauvegarde chaque VM selon son SLA ; une sauvegarde peut aussi se lancer à la main.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kastel/sauvegarder/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kastel-journal-session.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kastel-journal-session-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -49,10 +49,10 @@
 <ol><li>Les snapshots <code>kastel-*</code> résiduels sont supprimés.</li><li>Le CBT est activé si besoin.</li><li>Un snapshot est pris avec quiescence VMware Tools. Si la quiescence échoue, le snapshot est pris sans elle (cohérence « brute ») et une alerte est levée. Une VM éteinte donne une cohérence « arrêt ».</li><li>Le premier point est complet (zones allouées). Les suivants sont incrémentaux (zones modifiées depuis le point parent). Chaque point reste autonome dans le dépôt : aucune chaîne à reconstruire.</li><li>Les fichiers du point sont indexés si le SLA le demande, puis la rétention et le nettoyage du dépôt s'appliquent.</li></ol>
 <h2 id="verifier">Vérifier</h2>
 <ol><li>Choisissez <strong>Suivi › Sessions</strong> : la session affiche sa progression et son journal, puis son état final.</li></ol>
-<figure><img src="/assets/medias/kastel-journal-session.png" alt="Journal d&#x27;une session de sauvegarde terminée" loading="lazy"><figcaption>Journal d'une session de sauvegarde terminée</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kastel-journal-session-clair-fr.png" alt="Journal d&#x27;une session de sauvegarde terminée" loading="lazy"><img class="im-d" src="/assets/medias/kastel-journal-session-sombre-fr.png" alt="Journal d&#x27;une session de sauvegarde terminée" loading="lazy"><figcaption>Journal d'une session de sauvegarde terminée</figcaption></figure>
 <ol start="2" style="counter-reset:s 1"><li>Choisissez <strong>Protection › Points de restauration</strong> : le nouveau point apparaît avec son type, sa cohérence, les données lues et stockées.</li></ol>
 <p>Sur le tableau de bord, une VM est <strong>protégée</strong>, <strong>en attente</strong> (aucun point), en <strong>RPO dépassé</strong> (dernier point plus vieux que deux périodes du SLA) ou en <strong>échec</strong> (dernière session en échec).</p>
-<figure><img src="/assets/medias/kastel-tableau-de-bord.png" alt="Tableau de bord : protection des VM, sessions, alertes et dépôts" loading="lazy"><figcaption>Tableau de bord : protection des VM, sessions, alertes et dépôts</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kastel-tableau-de-bord-clair-fr.png" alt="Tableau de bord : protection des VM, sessions, alertes et dépôts" loading="lazy"><img class="im-d" src="/assets/medias/kastel-tableau-de-bord-sombre-fr.png" alt="Tableau de bord : protection des VM, sessions, alertes et dépôts" loading="lazy"><figcaption>Tableau de bord : protection des VM, sessions, alertes et dépôts</figcaption></figure>
 <div class="note w"><b>Important</b>Une VM qui porte d'autres snapshots que ceux de kastel est refusée. Supprimez ces snapshots avant la sauvegarde.</div>
 <div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/kastel/tester-restauration/">Tester la restauration</a><a href="/fr/manuels/kastel/restaurer-vm/">Restaurer une VM complète</a></div><div class="pn"><a href="/fr/manuels/kastel/affecter-sla/"><span>Précédent</span>Affecter un SLA</a><a href="/fr/manuels/kastel/tester-restauration/" style="text-align:right"><span>Suivant</span>Tester la restauration</a></div></article></div>
 </div>

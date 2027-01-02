@@ -20,7 +20,7 @@
 <meta property="og:description" content="Créez un volume de fichiers ou un volume bloc sur LVM, RAID ou ZFS.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kstore/creer-volume/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-volume-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kstore-dlg-volume-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -48,11 +48,11 @@
 <ul><li>Au moins un disque de données libre.</li><li>Choisissez la technologie : LVM (avec pool fin), RAID mdadm ou ZFS.</li></ul>
 <h2 id="creer-le-volume">Créer le volume</h2>
 <ol><li>Ouvrez <strong>Stockage › Volumes</strong>.</li><li>Cliquez sur <strong>Nouveau volume</strong>.</li><li>Saisissez le nom et choisissez l'usage : <strong>Partage de fichiers</strong>, <strong>Gros fichiers</strong>, <strong>Dataset ZFS</strong> ou <strong>LUN bloc</strong>.</li></ol>
-<figure><img src="/assets/medias/kstore-dlg-volume-fr.png" alt="Assistant « Nouveau volume », étape Nom et usage" loading="lazy"><figcaption>Assistant « Nouveau volume », étape Nom et usage</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-dlg-volume-clair-fr.png" alt="Assistant « Nouveau volume », étape Nom et usage" loading="lazy"><img class="im-d" src="/assets/medias/kstore-dlg-volume-sombre-fr.png" alt="Assistant « Nouveau volume », étape Nom et usage" loading="lazy"><figcaption>Assistant « Nouveau volume », étape Nom et usage</figcaption></figure>
 <ol start="4" style="counter-reset:s 3"><li>Choisissez le groupe de volumes ou le pool, le nom et la taille.</li><li>Pour un volume de fichiers, choisissez le système de fichiers : ext4 ou XFS sur LVM, jeu de données sur ZFS.</li><li>Réglez, si besoin, la compression et la déduplication.</li><li>Relisez le plan, puis appliquez-le.</li></ol>
 <h2 id="verifier">Vérifier</h2>
 <p>Le volume apparaît dans la liste avec l'état <strong>monté</strong>, sa taille et son occupation.</p>
-<figure><img src="/assets/medias/kstore-volumes-fr.png" alt="Stockage › Volumes : volumes montés, taille et occupation" loading="lazy"><figcaption>Stockage › Volumes : volumes montés, taille et occupation</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kstore-volumes-clair-fr.png" alt="Stockage › Volumes : volumes montés, taille et occupation" loading="lazy"><img class="im-d" src="/assets/medias/kstore-volumes-sombre-fr.png" alt="Stockage › Volumes : volumes montés, taille et occupation" loading="lazy"><figcaption>Stockage › Volumes : volumes montés, taille et occupation</figcaption></figure>
 <h2 id="compression-et-deduplication">Compression et déduplication</h2>
 <div class="tw"><table><thead><tr><th>Technologie</th><th>Compression</th><th>Déduplication</th></tr></thead><tbody><tr><td>ZFS</td><td>lz4 ou zstd</td><td>Oui</td></tr><tr><td>LVM</td><td>Par VDO</td><td>Par VDO</td></tr></tbody></table></div>
 <h2 id="quotas">Quotas</h2>

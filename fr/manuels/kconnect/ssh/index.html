@@ -20,7 +20,7 @@
 <meta property="og:description" content="Ouvrez un terminal, vérifiez la clé de l&#x27;hôte, redirigez des ports et passez par un mandataire.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kconnect/ssh/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-cle-hote-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-cle-hote-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -49,7 +49,7 @@
 <p>Au premier contact, kconnect affiche <strong>Clé d'hôte inconnue</strong>, avec l'<strong>Algorithme</strong> et l'<strong>Empreinte</strong> SHA-256 de la clé du serveur.</p>
 <div class="note w"><b>Important</b>Vérifiez l'empreinte auprès de l'administrateur du serveur avant d'accepter.</div>
 <div class="tw"><table><thead><tr><th>Bouton</th><th>Effet</th></tr></thead><tbody><tr><td><strong>Accepter et enregistrer</strong></td><td>La clé est ajoutée au fichier <code>known_hosts</code> de kconnect</td></tr><tr><td><strong>Accepter une fois</strong></td><td>Connexion pour cette fois, rien n'est enregistré</td></tr><tr><td><strong>Refuser</strong></td><td>Connexion abandonnée</td></tr></tbody></table></div>
-<figure><img src="/assets/medias/kconnect-cle-hote-fr.png" alt="Clé d&#x27;hôte inconnue : algorithme et empreinte" loading="lazy"><figcaption>Clé d'hôte inconnue : algorithme et empreinte</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kconnect-cle-hote-clair-fr.png" alt="Clé d&#x27;hôte inconnue : algorithme et empreinte" loading="lazy"><img class="im-d" src="/assets/medias/kconnect-cle-hote-sombre-fr.png" alt="Clé d&#x27;hôte inconnue : algorithme et empreinte" loading="lazy"><figcaption>Clé d'hôte inconnue : algorithme et empreinte</figcaption></figure>
 <p>Si la clé d'un serveur connu change, kconnect refuse la connexion. Voir <a href="../depannage/">Dépannage</a>.</p>
 <h2 id="reglages-ssh-de-la-connexion">Réglages SSH de la connexion</h2>
 <div class="tw"><table><thead><tr><th>Champ</th><th>Rôle</th></tr></thead><tbody><tr><td><strong>Type de terminal</strong></td><td>Valeur annoncée au serveur</td></tr><tr><td><strong>Keepalive (s, 0 = non)</strong></td><td>Intervalle des messages qui maintiennent la session</td></tr><tr><td><strong>Transfert d'agent</strong></td><td>Le serveur peut utiliser les clés chargées dans l'agent SSH intégré</td></tr><tr><td><strong>Redirections</strong></td><td>Une par ligne, voir ci-dessous</td></tr><tr><td><strong>Passer par un mandataire (SOCKS4/5, HTTP CONNECT)</strong></td><td>Hôte et port du mandataire</td></tr></tbody></table></div>

@@ -20,7 +20,7 @@
 <meta property="og:description" content="Les mêmes favoris sur chaque poste, par un dossier que vous synchronisez déjà, chiffrés de bout en bout.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/ksignet/synchro/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/ksignet-synchro-assistant-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/ksignet-synchro-assistant-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -49,14 +49,14 @@
 <p>Le chiffrement est fait par ksignet : phrase de passe (12 caractères au moins), dérivée par Argon2id (64 Mio, 3 passes) en une clé de 256 bits, chiffrement XChaCha20-Poly1305. Le service de synchro ne voit que la taille, le nom et la date des fichiers.</p>
 <h2 id="creer-le-groupe-premier-appareil">Créer le groupe (premier appareil)</h2>
 <ol><li>Menu <strong>≡ › Synchronisation</strong>.</li><li><strong>Dossier synchronisé</strong> : saisissez le chemin ou cliquez sur <strong>Choisir…</strong>. Un dossier sans <code>ksignet.cle</code> affiche <strong>Nouveau groupe</strong>.</li><li><strong>Phrase de passe</strong> : saisissez-la deux fois. La jauge passe au vert à 20 caractères.</li><li><strong>Nom de cet appareil</strong> : proposé d'après le nom du poste, modifiable.</li><li>Cliquez sur <strong>Créer le groupe et synchroniser</strong>.</li></ol>
-<figure><img src="/assets/medias/ksignet-synchro-assistant-fr.png" alt="Assistant de synchronisation : dossier, phrase de passe, nom de l&#x27;appareil" loading="lazy"><figcaption>Assistant de synchronisation : dossier, phrase de passe, nom de l'appareil</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/ksignet-synchro-assistant-clair-fr.png" alt="Assistant de synchronisation : dossier, phrase de passe, nom de l&#x27;appareil" loading="lazy"><img class="im-d" src="/assets/medias/ksignet-synchro-assistant-sombre-fr.png" alt="Assistant de synchronisation : dossier, phrase de passe, nom de l&#x27;appareil" loading="lazy"><figcaption>Assistant de synchronisation : dossier, phrase de passe, nom de l'appareil</figcaption></figure>
 <div class="note w"><b>Important</b>Une phrase de passe perdue ne se récupère pas : elle n'est enregistrée nulle part. Notez-la en lieu sûr.</div>
 <h2 id="rejoindre-le-groupe-autres-appareils">Rejoindre le groupe (autres appareils)</h2>
 <ol><li>Sur l'autre poste, menu <strong>≡ › Synchronisation</strong>, puis le même dossier : <strong>Groupe existant trouvé</strong>.</li><li>Saisissez la phrase de passe une fois, puis <strong>Rejoindre le groupe</strong>.</li></ol>
 <p>Une phrase fausse affiche une erreur ; recommencez.</p>
 <h2 id="quand-la-synchro-a-lieu">Quand la synchro a lieu</h2>
 <p>Après chaque modification du carnet, à chaque ouverture du panneau et toutes les minutes. <strong>Synchroniser maintenant</strong> relit tout le dossier. L'icône à deux flèches de la barre du haut donne l'état : point vert à jour, point rouge en erreur, pastille avec le nombre de conflits.</p>
-<figure><img src="/assets/medias/ksignet-synchro-active-fr.png" alt="Onglet État : cet appareil, conflits à examiner, fichier refusé" loading="lazy"><figcaption>Onglet État : cet appareil, conflits à examiner, fichier refusé</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/ksignet-synchro-active-clair-fr.png" alt="Onglet État : cet appareil, conflits à examiner, fichier refusé" loading="lazy"><img class="im-d" src="/assets/medias/ksignet-synchro-active-sombre-fr.png" alt="Onglet État : cet appareil, conflits à examiner, fichier refusé" loading="lazy"><figcaption>Onglet État : cet appareil, conflits à examiner, fichier refusé</figcaption></figure>
 <div class="note a"><b>Attention</b>Le dossier synchronisé ne doit ni contenir le dossier de données de ksignet ni se trouver dedans : ksignet le refuse, car la clé du groupe et vos favoris en clair partiraient avec la synchro.</div>
 <div class="seealso"><h2>Voir aussi</h2><a href="/fr/manuels/ksignet/conflits/">Conflits, appareils et arrêt de la synchro</a><a href="/fr/manuels/ksignet/donnees/">Données, sauvegarde et mode portable</a></div><div class="pn"><a href="/fr/manuels/ksignet/importer/"><span>Précédent</span>Importer et exporter</a><a href="/fr/manuels/ksignet/conflits/" style="text-align:right"><span>Suivant</span>Conflits, appareils et arrêt de la synchro</a></div></article></div>
 </div>

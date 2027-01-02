@@ -20,7 +20,7 @@
 <meta property="og:description" content="Install kyslog on a Docker host in a few commands.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kyslog/install/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-premier-demarrage-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-premier-demarrage-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -56,7 +56,7 @@ cd kyslog/deploiement</code></pre>
 <p><code>installer.sh</code> creates the <code>.env</code> file from <code>.env.exemple</code>, pulls the image, starts the stack and waits for the health check to answer.</p>
 <h2 id="check-that-it-worked">Check that it worked</h2>
 <p>Open <code>http://&lt;host&gt;:8080</code>: the first-start wizard asks for the first access code.</p>
-<figure><img src="/assets/medias/kyslog-premier-demarrage-en.png" alt="First-start wizard, &quot;First access code&quot; step" loading="lazy"><figcaption>First-start wizard, "First access code" step</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kyslog-premier-demarrage-clair-en.png" alt="First-start wizard, &quot;First access code&quot; step" loading="lazy"><img class="im-d" src="/assets/medias/kyslog-premier-demarrage-sombre-en.png" alt="First-start wizard, &quot;First access code&quot; step" loading="lazy"><figcaption>First-start wizard, "First access code" step</figcaption></figure>
 <h2 id="without-the-script">Without the script</h2>
 <ol><li>Copy <code>deploiement/docker-compose.yml</code> and <code>.env.exemple</code>, renamed <code>.env</code>.</li><li>Run <code>docker compose up -d</code>.</li><li>Read the first access code in <code>docker logs kyslog</code>, on the "Code de premier accès / First access code" line.</li></ol>
 <p>To build the image from source instead of pulling it: <code>./installer.sh --source</code>.</p>

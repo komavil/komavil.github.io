@@ -20,7 +20,7 @@
 <meta property="og:description" content="The same bookmarks on every computer, through a folder you already sync, end-to-end encrypted.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/ksignet/synchro/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/ksignet-synchro-assistant-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/ksignet-synchro-assistant-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -49,14 +49,14 @@
 <p>Encryption is done by ksignet: passphrase (12 characters at least), derived with Argon2id (64 MiB, 3 passes) into a 256-bit key, XChaCha20-Poly1305 encryption. The sync service only sees the name, size and date of the files.</p>
 <h2 id="create-the-group-first-device">Create the group (first device)</h2>
 <ol><li>Menu <strong>≡ › Sync</strong>.</li><li><strong>Synced folder</strong>: enter the path or click <strong>Choose…</strong>. A folder without <code>ksignet.cle</code> shows <strong>New group</strong>.</li><li><strong>Passphrase</strong>: enter it twice. The gauge turns green at 20 characters.</li><li><strong>Name of this device</strong>: suggested from the computer name, editable.</li><li>Click <strong>Create the group and sync</strong>.</li></ol>
-<figure><img src="/assets/medias/ksignet-synchro-assistant-en.png" alt="Sync wizard: folder, passphrase, device name" loading="lazy"><figcaption>Sync wizard: folder, passphrase, device name</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/ksignet-synchro-assistant-clair-en.png" alt="Sync wizard: folder, passphrase, device name" loading="lazy"><img class="im-d" src="/assets/medias/ksignet-synchro-assistant-sombre-en.png" alt="Sync wizard: folder, passphrase, device name" loading="lazy"><figcaption>Sync wizard: folder, passphrase, device name</figcaption></figure>
 <div class="note w"><b>Important</b>A lost passphrase cannot be recovered: it is stored nowhere. Write it down somewhere safe.</div>
 <h2 id="join-the-group-other-devices">Join the group (other devices)</h2>
 <ol><li>On the other computer, menu <strong>≡ › Sync</strong>, then the same folder: <strong>Existing group found</strong>.</li><li>Enter the passphrase once, then <strong>Join the group</strong>.</li></ol>
 <p>A wrong passphrase shows an error; try again.</p>
 <h2 id="when-sync-happens">When sync happens</h2>
 <p>After each change to the collection, each time the panel opens and every minute. <strong>Sync now</strong> rereads the whole folder. The two-arrow icon in the top bar shows the state: green dot up to date, red dot on error, badge with the number of conflicts.</p>
-<figure><img src="/assets/medias/ksignet-synchro-active-en.png" alt="Overview tab: this device, conflicts to review, refused file" loading="lazy"><figcaption>Overview tab: this device, conflicts to review, refused file</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/ksignet-synchro-active-clair-en.png" alt="Overview tab: this device, conflicts to review, refused file" loading="lazy"><img class="im-d" src="/assets/medias/ksignet-synchro-active-sombre-en.png" alt="Overview tab: this device, conflicts to review, refused file" loading="lazy"><figcaption>Overview tab: this device, conflicts to review, refused file</figcaption></figure>
 <div class="note a"><b>Caution</b>The synced folder must neither contain ksignet's data folder nor be inside it: ksignet refuses it, because the group key and your plain-text bookmarks would leave with the sync.</div>
 <div class="seealso"><h2>See also</h2><a href="/en/manuals/ksignet/conflits/">Conflicts, devices and stopping sync</a><a href="/en/manuals/ksignet/donnees/">Data, backup and portable mode</a></div><div class="pn"><a href="/en/manuals/ksignet/importer/"><span>Previous</span>Import and export</a><a href="/en/manuals/ksignet/conflits/" style="text-align:right"><span>Next</span>Conflicts, devices and stopping sync</a></div></article></div>
 </div>

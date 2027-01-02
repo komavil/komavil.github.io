@@ -20,7 +20,7 @@
 <meta property="og:description" content="Bring in your PuTTY sessions and FileZilla sites in a few clicks.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kconnect/import/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-importer-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-importer-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,7 +47,7 @@
 <div class="tw"><table><thead><tr><th>Source</th><th>File to choose</th></tr></thead><tbody><tr><td>PuTTY on Windows</td><td>Registry export: <code>reg export &quot;HKCU\Software\SimonTatham\PuTTY\Sessions&quot; putty-sessions.reg</code></td></tr><tr><td>PuTTY on Linux</td><td>The <code>~/.putty/sessions</code> folder</td></tr><tr><td>FileZilla</td><td><code>sitemanager.xml</code>: <code>%APPDATA%\FileZilla\</code> on Windows, <code>~/.config/filezilla/</code> on Linux</td></tr></tbody></table></div>
 <h2 id="import">Import</h2>
 <ol><li>Open <strong>Import</strong>.</li><li>Choose the source and enter the <strong>path</strong>.</li><li>Click <strong>Analyze</strong>: kconnect lists what will be created (host, port, protocol, user, folder, forwards, proxy, key) and the skipped entries with their reason.</li><li>Click <strong>Import</strong>.</li></ol>
-<figure><img src="/assets/medias/kconnect-importer-en.png" alt="Analysis before import" loading="lazy"><figcaption>Analysis before import</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kconnect-importer-clair-en.png" alt="Analysis before import" loading="lazy"><img class="im-d" src="/assets/medias/kconnect-importer-sombre-en.png" alt="Analysis before import" loading="lazy"><figcaption>Analysis before import</figcaption></figure>
 <h2 id="check">Check</h2>
 <p>kconnect shows the number of connections, credentials and keys imported. The new connections appear in the tree.</p>
 <p>Passwords found in <code>sitemanager.xml</code> go to the vault or the keyring, never to the connections file.</p>

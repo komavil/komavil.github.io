@@ -20,7 +20,7 @@
 <meta property="og:description" content="Install the kisk server on a Docker host.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kisk/install/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-premier-demarrage-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kisk-premier-demarrage-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -56,7 +56,7 @@ cd kisk/deploiement</code></pre>
 <p><code>installer.sh</code> creates <code>.env</code> (mode 0600) from <code>.env.exemple</code>, with <code>KISK_URL</code> set to <code>http://&lt;host IP&gt;:8099</code> by default and a random <code>KISK_TOKEN</code>. It pulls the <code>ghcr.io/komavil/kisk</code> image and starts the stack.</p>
 <h2 id="check-that-it-worked">Check that it worked</h2>
 <p>Open the URL shown: the first-start wizard asks for the first access code.</p>
-<figure><img src="/assets/medias/kisk-premier-demarrage-en.png" alt="First-start wizard, &quot;First access code&quot; step" loading="lazy"><figcaption>First-start wizard, "First access code" step</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kisk-premier-demarrage-clair-en.png" alt="First-start wizard, &quot;First access code&quot; step" loading="lazy"><img class="im-d" src="/assets/medias/kisk-premier-demarrage-sombre-en.png" alt="First-start wizard, &quot;First access code&quot; step" loading="lazy"><figcaption>First-start wizard, "First access code" step</figcaption></figure>
 <h2 id="without-the-script">Without the script</h2>
 <ol><li>Copy <code>deploiement/docker-compose.yml</code> and <code>.env.exemple</code>, renamed <code>.env</code>.</li><li>Fill in <code>KISK_URL</code> and <code>KISK_TOKEN</code>.</li><li>Run <code>docker compose up -d</code>. The first access code is in <code>docker logs kisk</code>, on the "Code de premier accès / First access code" line.</li></ol>
 <p>To build the image from source: <code>./installer.sh --source</code>.</p>

@@ -20,7 +20,7 @@
 <meta property="og:description" content="Installez kabel sous Windows ou Android, ou hébergez l&#x27;application web.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kabel/installer/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kabel-premier-lancement-maj-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kabel-premier-lancement-maj-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -54,10 +54,10 @@
 <ol><li>Téléchargez <code>kabel-0.0.1-alpha-android.apk</code> sur le téléphone. Android 8.0 ou plus, arm64 ou armv7.</li><li>Autorisez l'installation depuis des sources inconnues.</li><li>Ouvrez l'APK et installez-le.</li><li>Au premier appui sur <strong>Connecter</strong>, accordez l'autorisation <strong>Appareils à proximité</strong>.</li></ol>
 <h2 id="au-premier-lancement">Au premier lancement</h2>
 <p>kabel demande s'il peut rechercher les mises à jour toutes les 24 heures. Répondez <strong>Oui</strong> ou <strong>Non</strong> ; le choix se change ensuite dans <strong>À propos</strong>.</p>
-<figure><img src="/assets/medias/kabel-premier-lancement-maj-fr.png" alt="Question posée au premier lancement" loading="lazy"><figcaption>Question posée au premier lancement</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kabel-premier-lancement-maj-clair-fr.png" alt="Question posée au premier lancement" loading="lazy"><img class="im-d" src="/assets/medias/kabel-premier-lancement-maj-sombre-fr.png" alt="Question posée au premier lancement" loading="lazy"><figcaption>Question posée au premier lancement</figcaption></figure>
 <h2 id="application-web">Application web</h2>
 <p>Hébergez <code>kabel-0.0.1-alpha-web.tar.gz</code>, ou l'image Docker construite depuis le dépôt, derrière HTTPS. Web Bluetooth exige HTTPS. Dans un navigateur sans Web Bluetooth, un bandeau le signale : l'aperçu et l'export PNG restent disponibles.</p>
-<figure><img src="/assets/medias/kabel-sans-bluetooth-fr.png" alt="Navigateur sans Web Bluetooth : bandeau d&#x27;avertissement" loading="lazy"><figcaption>Navigateur sans Web Bluetooth : bandeau d'avertissement</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kabel-sans-bluetooth-clair-fr.png" alt="Navigateur sans Web Bluetooth : bandeau d&#x27;avertissement" loading="lazy"><img class="im-d" src="/assets/medias/kabel-sans-bluetooth-sombre-fr.png" alt="Navigateur sans Web Bluetooth : bandeau d&#x27;avertissement" loading="lazy"><figcaption>Navigateur sans Web Bluetooth : bandeau d'avertissement</figcaption></figure>
 <h2 id="verifier-le-fichier-telecharge">Vérifier le fichier téléchargé</h2>
 <p>Sous Linux : <code>sha256sum -c SHA256SUMS-windows</code>. Sous Windows : <code>Get-FileHash -Algorithm SHA256 &lt;fichier&gt;</code>, puis comparez avec le fichier <code>SHA256SUMS</code>.</p>
 <div class="note w"><b>Important</b>Tant que la signature de code n'est pas accordée, les exécutables Windows ne sont pas signés Authenticode. Vérifiez la somme SHA-256.</div>

@@ -20,7 +20,7 @@
 <meta property="og:description" content="Installez kyslog sur un hôte Docker en quelques commandes.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kyslog/installer/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-premier-demarrage-fr.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kyslog-premier-demarrage-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -56,7 +56,7 @@ cd kyslog/deploiement</code></pre>
 <p><code>installer.sh</code> crée le fichier <code>.env</code> à partir de <code>.env.exemple</code>, télécharge l'image, démarre la pile et attend que le contrôle de santé réponde.</p>
 <h2 id="verifier">Vérifier</h2>
 <p>Ouvrez <code>http://&lt;hôte&gt;:8080</code> : l'assistant de premier démarrage demande le code de premier accès.</p>
-<figure><img src="/assets/medias/kyslog-premier-demarrage-fr.png" alt="Assistant de premier démarrage, étape « Code de premier accès »" loading="lazy"><figcaption>Assistant de premier démarrage, étape « Code de premier accès »</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kyslog-premier-demarrage-clair-fr.png" alt="Assistant de premier démarrage, étape « Code de premier accès »" loading="lazy"><img class="im-d" src="/assets/medias/kyslog-premier-demarrage-sombre-fr.png" alt="Assistant de premier démarrage, étape « Code de premier accès »" loading="lazy"><figcaption>Assistant de premier démarrage, étape « Code de premier accès »</figcaption></figure>
 <h2 id="sans-le-script">Sans le script</h2>
 <ol><li>Copiez <code>deploiement/docker-compose.yml</code> et <code>.env.exemple</code>, renommé en <code>.env</code>.</li><li>Lancez <code>docker compose up -d</code>.</li><li>Lisez le code de premier accès dans <code>docker logs kyslog</code>, ligne « Code de premier accès / First access code ».</li></ol>
 <p>Pour construire l'image depuis les sources au lieu de la télécharger : <code>./installer.sh --source</code>.</p>

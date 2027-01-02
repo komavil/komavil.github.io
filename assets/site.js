@@ -230,7 +230,12 @@
       z.setAttribute('role', 'dialog');
       z.setAttribute('aria-modal', 'true');
       z.setAttribute('aria-label', img.alt);
-      var g = document.createElement('img'); g.src = img.src; g.alt = img.alt;
+      var g = document.createDocumentFragment();          /* les deux versions : l'agrandissement suit aussi le thème */
+      img.parentNode.querySelectorAll(':scope > img').forEach(function (i) {
+        var c = document.createElement('img');
+        c.src = i.src; c.alt = i.alt; c.className = i.classList.contains('im-l') ? 'im-l' : i.classList.contains('im-d') ? 'im-d' : '';
+        g.append(c);
+      });
       var p = document.createElement('p'); p.textContent = img.alt;
       var b = document.createElement('button'); b.type = 'button'; b.textContent = '×';
       b.setAttribute('aria-label', document.documentElement.lang === 'en' ? 'Close' : 'Fermer');

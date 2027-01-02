@@ -20,7 +20,7 @@
 <meta property="og:description" content="Une bibliothèque, ses lecteurs, ses cartouches et sa cible iSCSI en un seul formulaire.">
 <meta property="og:url" content="https://komavil.eu/fr/manuels/kassette/creer-bibliotheque/">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kassette-bibliotheques.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kassette-bibliotheques-clair-fr.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -47,13 +47,13 @@
 <ul><li>Relevez le nom IQN de l'initiateur de chaque serveur de sauvegarde. Sous Windows, il est affiché dans <strong>Initiateur iSCSI › Configuration</strong>.</li></ul>
 <h2 id="creer">Créer</h2>
 <ol><li>Dans le <strong>Tableau de bord</strong> ou l'onglet <strong>Bibliothèques</strong>, cliquez sur <strong>Nouvelle bibliothèque</strong>.</li></ol>
-<figure><img src="/assets/medias/kassette-bibliotheques.png" alt="Onglet Bibliothèques et bouton Nouvelle bibliothèque" loading="lazy"><figcaption>Onglet Bibliothèques et bouton Nouvelle bibliothèque</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kassette-bibliotheques-clair-fr.png" alt="Onglet Bibliothèques et bouton Nouvelle bibliothèque" loading="lazy"><img class="im-d" src="/assets/medias/kassette-bibliotheques-sombre-fr.png" alt="Onglet Bibliothèques et bouton Nouvelle bibliothèque" loading="lazy"><figcaption>Onglet Bibliothèques et bouton Nouvelle bibliothèque</figcaption></figure>
 <ol start="2" style="counter-reset:s 1"><li>Saisissez le <strong>Nom</strong> : minuscules, chiffres et tiret.</li><li>Choisissez le <strong>Profil</strong> : <strong>IBM TS3500 (03584L32) + lecteurs IBM ULT3580</strong> ou <strong>Changeur générique + lecteurs IBM ULT3580</strong>.</li><li>Choisissez la <strong>Génération LTO</strong>, le nombre de <strong>Lecteurs</strong>, d'<strong>Emplacements</strong> et de <strong>Places de la porte</strong>.</li><li>Réglez la <strong>Capacité des cartouches (Mo)</strong> et la <strong>Compression</strong>.</li><li>Pour les cartouches de données, saisissez le <strong>Préfixe des codes-barres</strong>, le <strong>Premier numéro</strong> et le <strong>Nombre</strong>. Ajoutez au besoin des <strong>Cartouches de nettoyage</strong>.</li><li>Sous <strong>Initiateurs iSCSI</strong>, cliquez sur <strong>Ajouter un initiateur</strong>, saisissez le <strong>Nom d'initiateur (IQN)</strong> et cochez <strong>CHAP</strong>.</li><li>Cliquez sur <strong>Créer</strong>.</li><li>Notez les <strong>Nouveaux secrets CHAP</strong> affichés : ils servent à configurer l'initiateur de chaque serveur de sauvegarde.</li></ol>
 <div class="note"><b>Remarque</b>Les secrets CHAP générés (16 caractères) ne s'affichent qu'une fois. Ensuite, <strong>Afficher les secrets CHAP</strong> les réaffiche après le code TOTP (ou le mot de passe).</div>
 <div class="note w"><b>Important</b>Une bibliothèque sans initiateur n'est pas exportée : l'interface indique <strong>non exportée (aucun initiateur)</strong>.</div>
 <h2 id="verifier">Vérifier</h2>
 <ul><li>La page de la bibliothèque affiche la vue du robot. Pendant le démarrage, elle indique <strong>Démarrage de la bibliothèque…</strong> avec une barre de progression (démons actifs, puis export iSCSI).</li><li>La section <strong>Export iSCSI</strong> donne le nom de la cible (<code>&lt;nom de base&gt;.&lt;nom&gt;</code>), les LUN (changeur en LUN 0, lecteurs en LUN 1 à n) et l'état de la session de chaque initiateur.</li></ul>
-<figure><img src="/assets/medias/kassette-robot-fr.png" alt="Page de la bibliothèque : vue du robot, identité et export iSCSI avec la session de chaque initiateur" loading="lazy"><figcaption>Page de la bibliothèque : vue du robot, identité et export iSCSI avec la session de chaque initiateur</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kassette-robot-clair-fr.png" alt="Page de la bibliothèque : vue du robot, identité et export iSCSI avec la session de chaque initiateur" loading="lazy"><img class="im-d" src="/assets/medias/kassette-robot-sombre-fr.png" alt="Page de la bibliothèque : vue du robot, identité et export iSCSI avec la session de chaque initiateur" loading="lazy"><figcaption>Page de la bibliothèque : vue du robot, identité et export iSCSI avec la session de chaque initiateur</figcaption></figure>
 <p>La création ne démarre que les démons et la cible de la nouvelle bibliothèque : les autres bibliothèques et leurs sessions continuent sans coupure.</p>
 <h2 id="codes-barres">Codes-barres</h2>
 <p>Un code-barres fait 8 caractères, par exemple <code>KAS001L9</code>. Le suffixe dépend de la génération et du type :</p>

@@ -20,7 +20,7 @@
 <meta property="og:description" content="Generate, import, export and deploy your keys, then assign them to connections.">
 <meta property="og:url" content="https://komavil.eu/en/manuals/kconnect/ssh-keys/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-cles-en.png">
+<meta property="og:image" content="https://komavil.eu/assets/medias/kconnect-cles-clair-en.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -49,7 +49,7 @@
 <p>The private key is stored in the vault or the keyring.</p>
 <h2 id="import-a-key">Import a key</h2>
 <ol><li>In <strong>Import (OpenSSH, PPK v2/v3, PEM)</strong>, enter the <strong>private key file path</strong>.</li><li>If the key is encrypted, enter the <strong>passphrase (if encrypted)</strong>.</li><li>Click <strong>Import into vault</strong>, or <strong>Reference the file</strong> to leave the key in its file: the passphrase is then asked for when the key is used.</li></ol>
-<figure><img src="/assets/medias/kconnect-cles-en.png" alt="SSH key manager" loading="lazy"><figcaption>SSH key manager</figcaption></figure>
+<figure><img class="im-l" src="/assets/medias/kconnect-cles-clair-en.png" alt="SSH key manager" loading="lazy"><img class="im-d" src="/assets/medias/kconnect-cles-sombre-en.png" alt="SSH key manager" loading="lazy"><figcaption>SSH key manager</figcaption></figure>
 <h2 id="actions-on-a-key">Actions on a key</h2>
 <div class="tw"><table><thead><tr><th>Button</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Copy public key</strong></td><td>The public key goes to the clipboard</td></tr><tr><td><strong>Load into agent</strong></td><td>The key serves sessions and agent forwarding</td></tr><tr><td><strong>Export</strong></td><td>Writes the private key to a <strong>destination file</strong>, with or without a passphrase</td></tr><tr><td><strong>Change the file passphrase</strong></td><td>For a referenced key: <strong>current</strong>, <strong>new (empty = none)</strong>, <strong>Apply</strong></td></tr><tr><td><strong>Assign</strong></td><td>Reminds where to assign the key: a connection, a folder or a credential</td></tr></tbody></table></div>
 <h2 id="deploy-a-key-to-a-server">Deploy a key to a server</h2>
